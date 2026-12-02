@@ -2133,7 +2133,8 @@ def fetch_yahoo(code):
                         "vol": int(v or 0), "date": d}
             except Exception:
                 continue
-        tally("Yahoo報價", code)
+        # 不計入失敗：Yahoo 的 ETF／指數日 K 常晚一天，補抓時查不到 AS_OF 很正常，
+        # 價格會由交易所補上。真的兩邊都沒有，後面的覆蓋率檢查會警告。
         return None
     for suffix in [".TW", ".TWO"]:
         try:
