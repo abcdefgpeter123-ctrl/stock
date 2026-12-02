@@ -40,6 +40,50 @@ FAIL_COUNTS = {}       # {來源: 失敗檔數}
 FAIL_CODES  = {}       # {來源: {已計過的股票代號}}，避免同一檔重複計數
 
 
+# ── 指定日期模式（補抓過去某個交易日）────────────────────────────
+# AS_OF=2026/12/01 時，所有「最新」資料都改成「截至那一天」：
+# 證交所的端點帶日期查詢；Yahoo 的序列把那天之後的 K 棒切掉。
+# 用途：排程被 GitHub 延遲／跳過時，隔天盤中也能補當天收盤，不會混進盤中價。
+AS_OF = (os.environ.get("AS_OF") or "").strip() or None
+
+
+def as_of_date():
+    """市場資料的「今天」：指定日期模式用 AS_OF，否則用台灣時間的今天（不是主機的 UTC）。"""
+    if AS_OF:
+        return datetime.datetime.strptime(AS_OF, "%Y/%m/%d").date()
+    return datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=8))).date()
+
+
+def bar_date(ts):
+    """Yahoo K 棒的時間戳 → 台灣日期字串"""
+    return datetime.datetime.fromtimestamp(
+        ts, tz=datetime.timezone(datetime.timedelta(hours=8))).strftime("%Y/%m/%d")
+
+
+def keep_bar(ts):
+    """指定日期模式下，AS_OF 之後的 K 棒一律不要"""
+    return AS_OF is None or bar_date(ts) <= AS_OF
+
+
+def yahoo_bars(symbol, rng="10d", timeout=15):
+    """
+    Yahoo 日 K，回傳 [(日期, open, high, low, close, volume)]，舊到新。
+    close 為 None 的略過；指定日期模式下 AS_OF 之後的切掉。
+    只在指定日期模式使用——一般模式的各函式維持原本的寫法，不動既有行為。
+    """
+    url = f"https://query1.finance.yahoo.com/v8/finance/chart/{symbol}?interval=1d&range={rng}"
+    res = requests.get(url, headers=HEADERS, timeout=timeout).json()["chart"]["result"][0]
+    q = res.get("indicators", {}).get("quote", [{}])[0]
+    n = len(res.get("timestamp") or [])
+    col = lambda k: (q.get(k) or []) + [None] * (n - len(q.get(k) or []))
+    out = []
+    for t, o, h, l, c, v in zip(res.get("timestamp") or [], col("open"), col("high"),
+                                col("low"), col("close"), col("volume")):
+        if c is not None and keep_bar(t):
+            out.append((bar_date(t), o, h, l, c, v))
+    return out
+
+
 def warn(msg, level="warn"):
     """記一筆警告，同時即時印出來（Actions log 裡看得到）"""
     WARNINGS.append((level, msg))
@@ -892,7 +936,7 @@ def fetch_price_history(code):
             triples = [
                 (t, c, v)
                 for t, c, v in zip(timestamps, closes_raw, volumes_raw)
-                if c is not None
+                if c is not None and keep_bar(t)
             ]
             if len(triples) >= 6:
                 closes  = [c for _, c, _ in triples]
@@ -1139,7 +1183,7 @@ def fetch_twii_history():
         result = r.json()["chart"]["result"][0]
         timestamps = result.get("timestamp", [])
         closes_raw = result["indicators"]["quote"][0].get("close", [])
-        pairs = [(t, c) for t, c in zip(timestamps, closes_raw) if c is not None]
+        pairs = [(t, c) for t, c in zip(timestamps, closes_raw) if c is not None and keep_bar(t)]
         if len(pairs) >= 10:
             closes = [round(c, 1) for c in [c for _, c in pairs]]
             tz_tw  = datetime.timezone(datetime.timedelta(hours=8))
@@ -1176,7 +1220,7 @@ def _generate_twii_summary(closes, dates, cur_price, api_key):
     drop_from_high = round((high3 - low3) / high3 * 100, 1) if high3 else 0
     rally         = round((cur - low3) / low3 * 100, 1) if low3 else 0
 
-    today_str = datetime.date.today().strftime("%Y年%m月%d日")
+    today_str = as_of_date().strftime("%Y年%m月%d日")
     prompt = (
         f"今天是 {today_str}，台灣加權指數（^TWII）目前 {cur:,.0f} 點。\n"
         f"近三個月：起點 {p3_base:,.0f} 點（{dates[idx_base]}），"
@@ -1490,6 +1534,11 @@ def fetch_margin_summary():
     從 TWSE OpenAPI MI_MARGN 抓全市場融資餘額（加總所有個股，單位：張）。
     回傳 {balance_today, balance_prev, change_lots, change_pct} 或 None。
     """
+    if AS_OF:
+        # 這個端點只給最新一天、也沒有日期欄位，無法確認是不是 AS_OF 那天。
+        # 回 None 讓主程式沿用前次資料，不冒險寫入日期不明的數字。
+        print(f"   ⏭️ 指定日期模式：融資餘額無法指定日期，沿用前次資料")
+        return None
     try:
         url = "https://openapi.twse.com.tw/v1/exchangeReport/MI_MARGN"
         r = requests.get(url, headers=HEADERS, timeout=25)
@@ -1515,7 +1564,7 @@ def fetch_margin_summary():
             "balance_prev":  prev,
             "change_lots":   change_lots,
             "change_pct":    change_pct,
-            "date": datetime.date.today().strftime("%Y/%m/%d"),
+            "date": as_of_date().strftime("%Y/%m/%d"),
         }
     except Exception as e:
         print(f"   ⚠️ 融資餘額: {e}")
@@ -1526,6 +1575,26 @@ def fetch_margin_summary():
 
 def fetch_twii():
     """Yahoo Finance — 境外可用"""
+    if AS_OF:
+        # 用證交所 FMTQIK（每日市場成交資訊，含官方加權指數收盤與漲跌點數），可指定月份查詢。
+        # 不用 Yahoo ^TWII：它的日 K 比個股晚一天，2026/12/02 補抓 12/01 時只拿得到 11/30。
+        try:
+            url = ("https://www.twse.com.tw/rwd/zh/afterTrading/FMTQIK"
+                   f"?date={AS_OF.replace('/', '')}&response=json")
+            j = requests.get(url, headers={**HEADERS, "Referer": "https://www.twse.com.tw/"}, timeout=20).json()
+            f = j.get("fields", [])
+            for row in j.get("data", []):
+                if roc_to_ad_date(str(row[0]), None) == AS_OF:
+                    price = safe_float(row[f.index("發行量加權股價指數")])
+                    chg = safe_float(row[f.index("漲跌點數")])
+                    prev = price - chg
+                    return {"price": round(price, 2), "chg": round(chg, 2),
+                            "chgP": round(chg / prev * 100, 2) if prev else 0.0,
+                            "vol": 0, "date": AS_OF}
+            print(f"❌ 加權指數：證交所查無 {AS_OF} 的資料")
+        except Exception as e:
+            print(f"❌ 加權指數（{AS_OF}）: {e}")
+        return None
     try:
         url = "https://query1.finance.yahoo.com/v8/finance/chart/%5ETWII?interval=1d&range=2d"
         r = requests.get(url, headers=HEADERS, timeout=15)
@@ -1549,6 +1618,14 @@ def fetch_twii():
 
 def fetch_usdtwd():
     """Yahoo Finance — USD/TWD 匯率"""
+    if AS_OF:
+        try:
+            b = yahoo_bars("USDTWD%3DX")
+            price, prev = round(b[-1][4], 3), round(b[-2][4], 3)
+            return {"price": price, "chg": round(price - prev, 3), "chgP": round((price - prev) / prev * 100, 2)}
+        except Exception as e:
+            print(f"   ⚠️ USD/TWD（{AS_OF}）: {e}")
+            return None
     try:
         url = "https://query1.finance.yahoo.com/v8/finance/chart/USDTWD%3DX?interval=1d&range=5d"
         r = requests.get(url, headers=HEADERS, timeout=10)
@@ -1568,6 +1645,15 @@ def fetch_usdtwd():
 
 def fetch_vix():
     """Yahoo Finance — ^VIX，境外可用"""
+    if AS_OF:
+        try:
+            b = yahoo_bars("%5EVIX")
+            price, prev = b[-1][4], b[-2][4]
+            return {"price": round(price, 2), "chg": round(price - prev, 2),
+                    "chgP": round((price - prev) / prev * 100, 2)}
+        except Exception as e:
+            print(f"   ⚠️ VIX（{AS_OF}）: {e}")
+            return None
     try:
         url = "https://query1.finance.yahoo.com/v8/finance/chart/%5EVIX?interval=1d&range=2d"
         r = requests.get(url, headers=HEADERS, timeout=10)
@@ -1598,7 +1684,7 @@ def fetch_market_turnover(target_date=None):
     回傳 {"amount": 成交金額, "date": "YYYY/MM/DD"}；找不到回 None。
     """
     headers = {**HEADERS, "Referer": "https://www.twse.com.tw/"}
-    base = target_date or datetime.date.today()
+    base = target_date or as_of_date()
 
     for back in range(8):
         d = base - datetime.timedelta(days=back)
@@ -1636,7 +1722,7 @@ def fetch_institutional():
     往前最多找 8 個日曆日。
     """
     for i in range(8):
-        d = datetime.date.today() - datetime.timedelta(days=i)
+        d = as_of_date() - datetime.timedelta(days=i)
         ad  = d.strftime("%Y%m%d")                            # 20260519
         roc = f"{d.year-1911}{d.month:02d}{d.day:02d}"       # 1150519
 
@@ -1927,6 +2013,8 @@ def fetch_all_twse_stocks(expected_roc=None):
     # ── 端點 3：rwd MI_INDEX ──
     try:
         url = "https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?response=json&type=ALLBUT0999"
+        if AS_OF:   # 指定日期模式：直接查那一天
+            url += "&date=" + AS_OF.replace("/", "")
         r = requests.get(url, headers=headers_rwd, timeout=45)
         resp = r.json()
         if resp.get("stat") == "OK":
@@ -2031,6 +2119,22 @@ def prev_close_before(timestamps, closes, mkt_date):
 
 def fetch_yahoo(code):
     """Yahoo Finance — 境外可用，逐支抓"""
+    if AS_OF:
+        for suffix in [".TW", ".TWO"]:
+            try:
+                b = yahoo_bars(f"{code}{suffix}", timeout=10)
+                if len(b) < 2 or b[-1][0] != AS_OF:
+                    continue          # 那天沒有交易紀錄（停牌等），不要拿更早的價格充數
+                d, o, h, l, c, v = b[-1]
+                prev = b[-2][4]
+                return {"name": WATCH_NAMES.get(code, ""), "price": round(c, 2),
+                        "change": round(c - prev, 2), "changeP": round((c - prev) / prev * 100, 2),
+                        "open": round(o or 0, 2), "high": round(h or 0, 2), "low": round(l or 0, 2),
+                        "vol": int(v or 0), "date": d}
+            except Exception:
+                continue
+        tally("Yahoo報價", code)
+        return None
     for suffix in [".TW", ".TWO"]:
         try:
             url = (f"https://query1.finance.yahoo.com/v8/finance/chart/"
@@ -2415,7 +2519,7 @@ def fetch_foreign_holding():
     對台積電是雜訊，對小型股可能是 1% 股本。有發行股數才能換算成比例。
     """
     headers = {**HEADERS, "Referer": "https://www.twse.com.tw/"}
-    today = datetime.date.today()
+    today = as_of_date()
 
     for back in range(7):                      # 假日往前找最近有資料的一天
         d = today - datetime.timedelta(days=back)
@@ -2464,7 +2568,7 @@ def fetch_inst_stocks(all_prices, target_days=5):
     for i in range(14):                # 往回最多找 14 個日曆日
         if collected >= target_days:
             break
-        d = datetime.date.today() - datetime.timedelta(days=i)
+        d = as_of_date() - datetime.timedelta(days=i)
         date_str = d.strftime("%Y%m%d")
 
         # 先試 openapi，再試 rwd
@@ -2564,7 +2668,7 @@ def fetch_inst_stocks(all_prices, target_days=5):
     for i in range(14):
         if tpex_collected >= target_days:
             break
-        d = datetime.date.today() - datetime.timedelta(days=i)
+        d = as_of_date() - datetime.timedelta(days=i)
         # TPEX 日期格式：民國年/月/日
         tw_date = f"{d.year - 1911}/{d.month:02d}/{d.day:02d}"
         url = (f"https://www.tpex.org.tw/web/stock/3insti/daily_trade/"
@@ -2657,7 +2761,7 @@ def record_target_snapshots(merged, all_prices):
         warn(f"targets_history.json 讀取失敗（{e}），本次快照未寫入", "error")
         return None
 
-    today = datetime.date.today().strftime("%Y/%m/%d")
+    today = as_of_date().strftime("%Y/%m/%d")
     added = below = 0
     for code, t in merged.items():
         low = t.get("low")
@@ -2917,7 +3021,9 @@ def main():
 
     # 盤中不跑：抓到的是盤中價，會被當成收盤寫進去。
     # 真的要在盤中跑（例如測試），設 FORCE_RUN=1。
-    if in_tw_trading_hours() and os.environ.get("FORCE_RUN") != "1":
+    if AS_OF:
+        print(f"📅 指定日期模式：補抓 {AS_OF} 收盤（所有來源截至這一天，不會混入之後的盤中價）")
+    elif in_tw_trading_hours() and os.environ.get("FORCE_RUN") != "1":
         print("⏸️ 現在是台股盤中（08:30–14:30），跳過本次抓取，不寫入任何檔案。")
         print("   排程被延遲到盤中時會發生；收盤後的下一個排程會補上。")
         return
@@ -2930,7 +3036,7 @@ def main():
 
     # 排程有好幾個備援時段（GitHub 的排程常延遲或跳過），第一次成功之後的就不必重抓。
     # 只看排程觸發的；手動觸發與 push 觸發一律照跑。
-    if (os.environ.get("GITHUB_EVENT_NAME") == "schedule"
+    if (not AS_OF and os.environ.get("GITHUB_EVENT_NAME") == "schedule"
             and data.get("prices_date") == latest_session_date()):
         print(f"✅ {data['prices_date']} 的資料已經更新過，這次排程略過。")
         return
@@ -3055,7 +3161,7 @@ def main():
     print("📊 TWSE 開放 API — 上市股票（補全市場）...")
     # 最近交易日以 Yahoo 回報為準（含連假，Yahoo 的市場日期就是最後一個有交易的日子）
     _dates = sorted({v["date"] for v in yf_prices.values() if v.get("date")})
-    session_date = _dates[-1] if _dates else tw_now().strftime("%Y/%m/%d")
+    session_date = AS_OF or (_dates[-1] if _dates else tw_now().strftime("%Y/%m/%d"))
     session_roc = to_roc(session_date)
     print(f"   🗓️ 最近交易日：{session_date}")
     twse = fetch_all_twse_stocks(session_roc)
@@ -3303,7 +3409,7 @@ def main():
     prev_targets = data.get("analyst_targets", {})
     new_targets  = fetch_analyst_targets(target_codes)
     # 計算每支股票目標價變化（與前次比較）
-    today_str = datetime.date.today().strftime("%Y/%m/%d")
+    today_str = as_of_date().strftime("%Y/%m/%d")
     merged = dict(prev_targets)          # 先保留舊資料，再逐筆覆蓋
     for code, t in new_targets.items():
         # covered=None 代表這次查詢失敗（非「沒人追蹤」），沿用前次結果，

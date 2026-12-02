@@ -23,6 +23,11 @@ on:
       - 'build_daily_summary.js'
       - 'market_status.js'
   workflow_dispatch:  # 允許手動觸發
+    inputs:
+      as_of:
+        description: '補抓指定交易日的收盤（YYYY/MM/DD，例如 2026/12/01）。留空＝抓最新'
+        required: false
+        default: ''
 
 permissions:
   contents: write
@@ -57,6 +62,8 @@ jobs:
       - name: Fetch Taiwan stock data
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          # 手動觸發時可指定日期（排程被延遲到隔天盤中時，用這個補前一天收盤）
+          AS_OF: ${{ inputs.as_of }}
         run: python3 fetch_data_full.py
 
       - name: Generate weekly report (Fridays only)
