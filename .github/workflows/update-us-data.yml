@@ -5,7 +5,9 @@ on:
     # 每天台灣時間 07:00 執行（UTC 前一日 23:00），週一到週五
     # 美股收盤約台灣時間 04:00-05:00，07:00 抓取有 2-3 小時緩衝確保資料穩定
     # 目的：讓台股開盤（09:00）前就能參考美股走勢
-    - cron: '0 23 * * 0-4'
+    # 避開整點尖峰（原本 23:00 整點，2026/11 實測延遲到 12 小時以上），並加一個備援。
+    - cron: '13 23 * * 0-4'
+    - cron: '43 1 * * 1-5'
   push:
     branches: [main]
     paths:
@@ -15,6 +17,10 @@ on:
 permissions:
   contents: write
   issues: write
+
+concurrency:
+  group: update-us-data
+  cancel-in-progress: false
 
 jobs:
   update-us-data:

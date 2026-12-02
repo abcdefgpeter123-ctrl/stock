@@ -216,10 +216,34 @@ def test_parse_twse_rwd_direction():
     eq(p['9999']['changeP'], 0.0, "X（不比價）當作 0")
 
 
+# ── 盤中判斷與交易日換算（排程延遲的防護）─────────────────────────
+def test_trading_hours_and_roc():
+    """
+    2026/11：GitHub 排程延遲 9–13 小時，18:30 的排程拖到隔天。
+    盤中不可抓（會把盤中價當收盤）；日期要用台灣時間與實際交易日，不能用主機的 UTC 日期。
+    """
+    from fetch_data_full import in_tw_trading_hours, to_roc, TW_TZ
+    print("盤中判斷 / 民國日期")
+    t = lambda y, m, d, h, mi: datetime.datetime(y, m, d, h, mi, tzinfo=TW_TZ)
+    eq(in_tw_trading_hours(t(2026, 12, 2, 9, 15)), True,  "週三 09:15 盤中")
+    eq(in_tw_trading_hours(t(2026, 12, 2, 8, 29)), False, "週三 08:29 開盤前可跑")
+    eq(in_tw_trading_hours(t(2026, 12, 2, 14, 30)), False, "週三 14:30 收盤後可跑")
+    eq(in_tw_trading_hours(t(2026, 12, 1, 7, 30)), False, "延遲到隔天 07:30（11/30 實際情況）可跑")
+    eq(in_tw_trading_hours(t(2026, 12, 5, 10, 0)), False, "週六不算盤中")
+    eq(to_roc("2026/12/01"), "1151201", "西元轉民國")
+    from fetch_data_full import latest_session_date
+    eq(latest_session_date(t(2026, 12, 2, 19, 0)), "2026/12/02", "週三晚上 → 當天")
+    eq(latest_session_date(t(2026, 12, 2, 9, 0)),  "2026/12/01", "週三盤中 → 前一天")
+    eq(latest_session_date(t(2026, 12, 1, 0, 23)), "2026/11/30", "週二凌晨（延遲的週一排程）→ 週一")
+    eq(latest_session_date(t(2026, 12, 7, 7, 0)),  "2026/12/04", "週一早上 → 上週五")
+    eq(latest_session_date(t(2026, 12, 5, 12, 0)), "2026/12/04", "週六 → 週五")
+
+
 def main():
     for fn in [test_roc_to_ad_date, test_safe_float, test_merge_eps_history,
                test_split_heavy_payloads, test_weekdays_between, test_prev_close_before,
                test_parse_twse_rwd_direction,
+               test_trading_hours_and_roc,
                test_stocks_json]:
         fn()
         print()

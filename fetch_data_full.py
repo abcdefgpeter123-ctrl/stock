@@ -1817,7 +1817,49 @@ def _parse_twse_rwd_rows(resp):
     return prices
 
 
-def fetch_all_twse_stocks():
+TW_TZ = datetime.timezone(datetime.timedelta(hours=8))
+
+
+def tw_now():
+    return datetime.datetime.now(TW_TZ)
+
+
+def to_roc(date_str):
+    """'2026/12/01' → '1151201'"""
+    y, m, d = date_str.split("/")
+    return f"{int(y) - 1911}{m}{d}"
+
+
+def in_tw_trading_hours(now=None):
+    """
+    台股盤中（週一到五 08:30–14:30，含盤前與收盤後撮合緩衝）。
+    這段時間抓到的是盤中價，會被當成「今天收盤」寫進去，所以不跑。
+    排程被 GitHub 延遲 13 小時以上時（2026/11 實際發生），18:30 的排程會拖到隔天盤中。
+    """
+    now = now or tw_now()
+    if now.weekday() >= 5:
+        return False
+    hm = now.hour * 60 + now.minute
+    return 8 * 60 + 30 <= hm < 14 * 60 + 30
+
+
+def latest_session_date(now=None):
+    """
+    依台灣時間推算「最近一個已收盤的交易日」（只排除週末，不認得國定假日）。
+    收盤（14:30）前算前一個平日。用來判斷排程這次要不要跑。
+    """
+    now = now or tw_now()
+    d = now.date()
+    if now.weekday() < 5 and now.hour * 60 + now.minute >= 14 * 60 + 30:
+        pass
+    else:
+        d -= datetime.timedelta(days=1)
+    while d.weekday() >= 5:
+        d -= datetime.timedelta(days=1)
+    return d.strftime("%Y/%m/%d")
+
+
+def fetch_all_twse_stocks(expected_roc=None):
     """
     全部上市股票收盤價，依序嘗試三個端點：
     1. TWSE openapi（開放資料，境外友善）
@@ -1826,8 +1868,11 @@ def fetch_all_twse_stocks():
     """
     headers_rwd = {**HEADERS, "Referer": "https://www.twse.com.tw/"}
 
-    # 今天的 ROC 日期字串，例如 "1150713"
-    today_roc = str(datetime.date.today().year - 1911) + datetime.date.today().strftime("%m%d")
+    # 應該要拿到的交易日（ROC，例如 "1151201"）。
+    # 不能用 date.today()：GitHub 主機是 UTC，排程延遲到台灣早上 8 點以後才跑時
+    # UTC 已經是隔天，交易所的資料會被誤判成「不是今天」整批丟掉。
+    # 由呼叫端傳入 Yahoo 回報的最近交易日；沒有才退回台灣時間的今天。
+    today_roc = expected_roc or to_roc(tw_now().strftime("%Y/%m/%d"))
 
     # ── 端點 1：openapi.twse.com.tw ──
     for url in [
@@ -1923,7 +1968,7 @@ def fetch_all_twse_stocks():
     return {}
 
 
-def fetch_all_otc_openapi():
+def fetch_all_otc_openapi(expected_roc=None):
     """
     TPEX 開放資料 — 全部上櫃股票當日收盤
     https://www.tpex.org.tw/openapi/v1/tpex_mainboard_quotes
@@ -1935,12 +1980,12 @@ def fetch_all_otc_openapi():
         prices = {}
         # 和上市端一樣只收「今天」的資料。TPEX 盤後更新前會回前一天，
         # 現在交易所報價優先於 Yahoo，沒擋的話會用昨天的舊價蓋掉今天的。
-        today_roc = str(datetime.date.today().year - 1911) + datetime.date.today().strftime("%m%d")
+        today_roc = expected_roc or to_roc(tw_now().strftime("%Y/%m/%d"))
         dates = {str(x.get("Date", "")).strip() for x in rows[:50] if isinstance(x, dict)}
         if dates and today_roc not in dates:
             print(f"   ⚠️ TPEX 資料日期 {sorted(dates)} 非今天 {today_roc}，略過")
             return {}
-        today_s = datetime.date.today().strftime("%Y/%m/%d")
+        today_s = f"{int(today_roc[:3]) + 1911}/{today_roc[3:5]}/{today_roc[5:]}"
         for row in rows:
             code  = str(row.get("SecuritiesCompanyCode",
                         row.get("code", ""))).strip()
@@ -2868,13 +2913,27 @@ def compact_histories(data):
 
 def main():
     print("🚀 台股資料抓取 v3 開始...")
-    print(f"   時間: {datetime.datetime.now()}")
+    print(f"   時間: {datetime.datetime.now()}（台灣 {tw_now():%Y/%m/%d %H:%M}）")
+
+    # 盤中不跑：抓到的是盤中價，會被當成收盤寫進去。
+    # 真的要在盤中跑（例如測試），設 FORCE_RUN=1。
+    if in_tw_trading_hours() and os.environ.get("FORCE_RUN") != "1":
+        print("⏸️ 現在是台股盤中（08:30–14:30），跳過本次抓取，不寫入任何檔案。")
+        print("   排程被延遲到盤中時會發生；收盤後的下一個排程會補上。")
+        return
 
     try:
         with open("data.json", "r", encoding="utf-8") as f:
             data = json.load(f)
     except FileNotFoundError:
         data = {"twii": {}, "institutional": {}, "prices": {}}
+
+    # 排程有好幾個備援時段（GitHub 的排程常延遲或跳過），第一次成功之後的就不必重抓。
+    # 只看排程觸發的；手動觸發與 push 觸發一律照跑。
+    if (os.environ.get("GITHUB_EVENT_NAME") == "schedule"
+            and data.get("prices_date") == latest_session_date()):
+        print(f"✅ {data['prices_date']} 的資料已經更新過，這次排程略過。")
+        return
 
     # API Key（提前取得，供大盤摘要與 AI 功能使用）
     api_key = os.environ.get("ANTHROPIC_API_KEY", "")
@@ -2942,12 +3001,12 @@ def main():
         print(f"   ✅ 大盤歷史: {len(twii_closes)} 筆 ({twii_dates[0]} ~ {twii_dates[-1]})")
         # Yahoo 的歷史常晚一天，和個股歷史一樣用當日報價補上最後一根。
         # 少了這根，牛熊燈號的均線與逐日表都會落後一天（2026/10/29 指數 −1.42% 沒進歷史）。
-        tw_now = data.get("twii") or {}
-        if (tw_now.get("price") and tw_now.get("date")
-                and twii_dates and twii_dates[-1] < tw_now["date"]):
-            twii_dates.append(tw_now["date"])
-            twii_closes.append(round(tw_now["price"], 2))
-            print(f"   🗓️ 大盤歷史補上 {tw_now['date']}：{tw_now['price']}")
+        twii_now = data.get("twii") or {}
+        if (twii_now.get("price") and twii_now.get("date")
+                and twii_dates and twii_dates[-1] < twii_now["date"]):
+            twii_dates.append(twii_now["date"])
+            twii_closes.append(round(twii_now["price"], 2))
+            print(f"   🗓️ 大盤歷史補上 {twii_now['date']}：{twii_now['price']}")
 
     # 2. 三大法人
     inst = fetch_institutional()
@@ -2994,11 +3053,16 @@ def main():
     print(f"   Yahoo Finance: {len(yf_prices)} 支")
 
     print("📊 TWSE 開放 API — 上市股票（補全市場）...")
-    twse = fetch_all_twse_stocks()
+    # 最近交易日以 Yahoo 回報為準（含連假，Yahoo 的市場日期就是最後一個有交易的日子）
+    _dates = sorted({v["date"] for v in yf_prices.values() if v.get("date")})
+    session_date = _dates[-1] if _dates else tw_now().strftime("%Y/%m/%d")
+    session_roc = to_roc(session_date)
+    print(f"   🗓️ 最近交易日：{session_date}")
+    twse = fetch_all_twse_stocks(session_roc)
     print(f"   上市: {len(twse)} 支")
 
     print("📊 TPEX 開放 API — 上櫃股票（補全市場）...")
-    otc = fetch_all_otc_openapi()
+    otc = fetch_all_otc_openapi(session_roc)
     print(f"   上櫃: {len(otc)} 支")
 
     # 交易所（TWSE／TPEX）優先，Yahoo 只當備援。
@@ -3006,7 +3070,7 @@ def main():
     # 2026/10 之前是 Yahoo 優先。Yahoo 的「昨收」來自它自己的日 K 序列，序列晚一天
     # 時漲跌幅會變成「今天對前天」——16 個交易日裡有 7 天整片算錯。交易所給的是
     # 官方的漲跌價差，不必自己推算昨收。兩邊都只收「今天」的資料（各自有日期檢查）。
-    today_s = datetime.date.today().strftime("%Y/%m/%d")
+    today_s = session_date
     exch = {**otc, **twse}
     for v in exch.values():
         v.setdefault("date", today_s)

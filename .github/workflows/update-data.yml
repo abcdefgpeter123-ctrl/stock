@@ -2,9 +2,17 @@ name: Update Stock Data
 
 on:
   schedule:
-    # 每天台灣時間 18:30 執行（UTC 10:30），週一到週五
-    # 17:00 收盤後 TWSE 需要約 1 小時才會發布 ETF 申購買回清單
-    - cron: '30 10 * * 1-5'
+    # 週一到週五，台灣時間 18:17 為主，20:47、23:23 兩個備援。
+    #
+    # 為什麼不是原本的 18:30 一次：GitHub 的排程是盡力而為，整點／半點是全球尖峰，
+    # 2026/11 實測延遲 9–13 小時，12/01 那次甚至超過 15 小時都沒跑，儀表板停在前一天。
+    # 避開 :00/:30 並多排兩次；第一次成功後，後面的會看到資料已是當天而直接略過
+    # （fetch_data_full.py 的 latest_session_date）。延遲到隔天盤中的也會自己略過
+    # （in_tw_trading_hours），不會把盤中價當收盤寫進去。
+    # 17:00 收盤後 TWSE 約需 1 小時發布 ETF 申購買回清單，所以最早 18 點後。
+    - cron: '17 10 * * 1-5'
+    - cron: '47 12 * * 1-5'
+    - cron: '23 15 * * 1-5'
   push:
     branches: [main]
     paths:
@@ -19,6 +27,11 @@ on:
 permissions:
   contents: write
   issues: write
+
+# 多個排程被 GitHub 延遲後可能擠在一起跑，同時 push 會衝突。排隊一個一個來。
+concurrency:
+  group: update-data
+  cancel-in-progress: false
 
 jobs:
   update-data:

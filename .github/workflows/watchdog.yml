@@ -6,8 +6,8 @@ name: Data Freshness Watchdog
 
 on:
   schedule:
-    # 每天台灣時間 20:00（UTC 12:00）——兩支排程都該跑完了
-    - cron: '0 12 * * *'
+    # 每天台灣時間 21:07（UTC 13:07），避開整點尖峰；台股第一個排程 18:17、第二個 20:47
+    - cron: '7 13 * * *'
   workflow_dispatch:
 
 permissions:
