@@ -7,7 +7,7 @@
 - **主要檔案**：`index.html`（單頁 SPA）、`fetch_data_full.py`（資料抓取）、`data.json`（日更資料）、`company_info.json`（公司基本資料 + PE/EPS）
 - **部署**：**Vercel** — https://stock-pi-rose.vercel.app（接 GitHub repo，push 後自動部署）。
   GitHub Pages 是關閉的（`gh api .../pages` 回 404），別再誤記成 Pages。
-- **資料更新**：GitHub Actions 每天 18:30 TWN（台股）／07:00（美股），皆為 ubuntu-latest
+- **資料更新**：GitHub Actions 台股 18:17（另有兩個備援時段）／美股 07:13，皆為 ubuntu-latest
 - **Runner**：全部跑 GitHub-hosted。2026/09 移除 Podcast 後已**不再需要自架 runner**
 
 ---
@@ -131,14 +131,14 @@ ETF_ETFINFO_CODES = ["0050", "0056", "00929", "00891"]  # etfinfo.tw 自動抓�
 兩支獨立排程，分開跑台股／美股資料：
 
 **`.github/workflows/update-data.yml`**（台股）
-- **執行時間**：週一到週五，UTC 10:30（台灣 18:30）
+- **執行時間**：週一到週五，台灣 **18:17**，備援 20:47、23:23（2026/12 起；見下方「排程延遲」）
 - **runner**：`ubuntu-latest`（GitHub-hosted）
 - **依賴**：`requests yfinance anthropic beautifulsoup4`
 - **寫入檔案**：`data.json`、`company_info.json`、週五另產生 `weekly_report.html`
 - 選在 18:30 是因為 TWSE 盤後資料（尤其 ETF 申購買回清單）約 17:00 後才陸續發布完整，留緩衝時間
 
 **`.github/workflows/update-us-data.yml`**（美股）
-- **執行時間**：週一到週五，台灣時間 07:00（UTC 前一日 23:00，cron `0 23 * * 0-4`）
+- **執行時間**：週一到週五，台灣 **07:13**，備援 09:43（cron `13 23 * * 0-4`、`43 1 * * 1-5`）
 - **runner**：`ubuntu-latest`（GitHub-hosted，只打 Yahoo Finance，無需台灣 IP）
 - **依賴**：`requests yfinance pandas`
 - **寫入檔案**：`us_data.json`
@@ -1072,3 +1072,24 @@ node build_daily_summary.js
 * 首頁的快速跳轉列與目標價收合寫在 index.html（`buildMobileJump()`、`showAllTargets`），
   跳轉列用小標題文字找區塊，改區塊順序不用同步改。
 * 新頁面記得 `<link rel="stylesheet" href="mobile.css?v=1">`；改 mobile.css 要加版本號。
+
+
+---
+
+## 排程延遲：GitHub cron 不可靠（2026/12）
+
+儀表板停在 11/30。GitHub 的排程是盡力而為，整點／半點是全球尖峰：
+台股 18:30 的排程在 11/26–11/30 延遲 9–13 小時，12/01 那次超過 15 小時都沒跑。
+
+對策（都在 `update-data.yml` 與 `fetch_data_full.py`）：
+
+| 對策 | 為什麼 |
+|---|---|
+| 避開 :00/:30，改 18:17 | 降低撞上尖峰的機率 |
+| 加 20:47、23:23 兩個備援 | 一次被跳過還有下一次 |
+| `latest_session_date()`：資料已是最近交易日就略過 | 備援時段不會重複抓 |
+| `in_tw_trading_hours()`：08:30–14:30 不抓 | 延遲到隔天盤中時，盤中價會被當成收盤寫進去 |
+| 交易所日期比對改用 Yahoo 回報的交易日 | 原本用主機的 UTC 日期，延遲到台灣 08:00 後 UTC 已是隔天，交易所資料被整批丟掉 |
+| `concurrency` 排隊 | 被延遲的多個排程擠在一起跑時，同時 push 會衝突 |
+
+要在盤中強制跑（測試用）：環境變數 `FORCE_RUN=1`。
