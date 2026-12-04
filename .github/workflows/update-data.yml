@@ -28,6 +28,10 @@ on:
         description: '補抓指定交易日的收盤（YYYY/MM/DD，例如 2026/12/01）。留空＝抓最新'
         required: false
         default: ''
+      source:
+        description: '觸發來源（Vercel 排程會帶 vercel-cron；手動觸發留空）'
+        required: false
+        default: ''
 
 permissions:
   contents: write
@@ -71,7 +75,9 @@ jobs:
           # 判斷今天是否為週五（台灣時間，UTC+8）
           DAY=$(TZ=Asia/Taipei date +%u)
           EVENT="${{ github.event_name }}"
-          if [ "$DAY" = "5" ] || [ "$EVENT" = "workflow_dispatch" ]; then
+          SOURCE="${{ inputs.source }}"
+          # Vercel 排程也是 workflow_dispatch，但它每天都會觸發，不能每天重產週報
+          if [ "$DAY" = "5" ] || { [ "$EVENT" = "workflow_dispatch" ] && [ "$SOURCE" != "vercel-cron" ]; }; then
             echo "週五或手動觸發，產生週報..."
             python3 generate_report.py
           else
