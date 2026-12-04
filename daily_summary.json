@@ -1,52 +1,47 @@
 {
  "_readme": "給排程／自動化讀的精簡摘要。網頁上看得到的分析在這裡都已算好，不需要跑瀏覽器。由 build_daily_summary.js 在 GitHub Actions 中產生。",
- "generated_at": "2026-12-04T11:32:39.224Z",
+ "generated_at": "2026-12-04T18:43:04.106Z",
  "source": "https://github.com/abcdefgpeter123-ctrl/stock",
  "tw": {
-  "updated_at": "2026/12/03 20:44",
-  "prices_date": "2026/12/03",
-  "market_summary": "今日加權指數上漲 +1.92%，收 42,043 點（+791），外資買超 344 億，三大法人合計買超 508 億，資金動能偏多。 題材面以伺服器電源（+9.8%）、光通訊（+9.8%）、ABF載板（+9.4%）表現較強；金融（-1.1%）、電信（-0.7%）、航空（-0.6%）相對落後。 個股亮點為 采鈺(6789) +6.1%、世芯-KY(3661) +6.9%，漲幅顯著。 法人買盤持續，短線多方氣氛偏強，可留意強勢族群續漲機會。",
-  "weekly_summary": "本週加權指數收漲 +1.92%，收 42,043 點，多方氣氛延續。 題材面以ABF載板（平均+27.0%）、被動元件（平均+22.5%）、液冷散熱（平均+22.4%）表現最佳；金融（-1.9%）相對落後。外資本週買超 344 億。 本週個股亮點為高力(8996)（+40.2%）、穩懋(3105)（+37.7%）、信昌電(6173)（+30.7%）、華新科(2492)（+28.8%）、欣興(3037)（+28.5%）；跌幅較深者有華南金(2880)（-5.9%）、中信金(2891)（-5.4%）、中華電(2412)（-4.2%）、台新新光金(2887)（-4.1%）、國泰金(2882)（-3.8%）。",
+  "updated_at": "2026/12/05 02:43",
+  "prices_date": "2026/12/04",
+  "market_summary": "今日加權指數大跌 -2.57%，收 40,963 點（-1080），外資賣超 412 億，三大法人合計賣超 387 億，籌碼略顯鬆動。 題材面以電信（+0.7%）、IC設計（-1.0%）、海運（-1.1%）表現較強；光通訊（-7.9%）、伺服器機構件（-6.2%）、光學（-4.8%）相對落後。 留意 聯亞(3081) -8.7%、光聖(6442) -7.1% 等個股壓力。 法人持續調節，短線需注意支撐能否守穩，建議控管部位風險。",
+  "weekly_summary": "本週加權指數收跌 -2.57%，收 40,963 點，市場偏弱整理。 題材面以ABF載板（平均+23.0%）、被動元件（平均+19.8%）、光通訊（平均+18.8%）表現最佳；金融（-4.8%）、伺服器兼營廠（-1.9%）相對落後。外資本週賣超 412 億。 本週個股亮點為高力(8996)（+41.7%）、創意(3443)（+32.2%）、禾伸堂(3026)（+32.0%）、穩懋(3105)（+31.4%）、信昌電(6173)（+26.5%）；跌幅較深者有瑞昱(2379)（-7.8%）、中信金(2891)（-7.7%）、緯穎(6669)（-7.2%）、富邦金(2881)（-6.8%）、技嘉(2376)（-5.5%）。",
   "index": {
-   "price": 42043.09,
-   "chg": 791.08,
-   "chgP": 1.92,
+   "price": 40963.46,
+   "chg": -1079.63,
+   "chgP": -2.57,
    "vol": 0,
-   "date": "2026/12/03"
+   "date": "2026/12/04"
   },
   "institutional": {
-   "foreign": 34376843475,
-   "trust": 9232284681,
-   "dealer": 7230148792,
-   "date": "2026/12/03",
-   "turnover": 783412230305,
-   "foreignPct": 4.39,
-   "trustPct": 1.18,
-   "dealerPct": 0.92
+   "foreign": -41218359239,
+   "trust": 7405251221,
+   "dealer": -4921278086,
+   "date": "2026/12/04",
+   "turnover": 883371748830,
+   "foreignPct": -4.67,
+   "trustPct": 0.84,
+   "dealerPct": -0.56
   },
   "vix": {
-   "price": 21.62,
-   "chg": 3.24,
-   "chgP": 17.63
+   "price": 21.23,
+   "chg": 2.77,
+   "chgP": 15.01
   },
   "usdtwd": {
-   "price": 32.977,
+   "price": 33.039,
    "chg": 0.076,
    "chgP": 0.23
   },
   "margin": {
-   "balance_today": 8626386,
-   "balance_prev": 8706207,
-   "change_lots": -79821,
-   "change_pct": -0.92,
-   "date": "2026/12/03",
-   "ratio": null,
+   "balance_today": 8595094,
+   "balance_prev": 8626384,
+   "change_lots": -31290,
+   "change_pct": -0.36,
+   "date": "2026/12/05",
+   "ratio": 14,
    "history": [
-    {
-     "date": "2026/10/21",
-     "balance": 9600627,
-     "ratio": null
-    },
     {
      "date": "2026/10/22",
      "balance": 9632327,
@@ -191,6 +186,11 @@
      "date": "2026/12/03",
      "balance": 8626386,
      "ratio": null
+    },
+    {
+     "date": "2026/12/05",
+     "balance": 8595094,
+     "ratio": 14
     }
    ],
    "ratios": [
@@ -200,12 +200,13 @@
     17.3,
     4.2,
     8.7,
-    25.5
+    25.5,
+    14
    ]
   },
   "market_status": {
-   "score": 4.8,
-   "raw_score": 5,
+   "score": 4.5,
+   "raw_score": 4,
    "max": 10,
    "label": "橫盤",
    "desc": "縮小範圍，保持耐心觀望",
@@ -256,14 +257,14 @@
      "id": "idx_5ma",
      "name": "加權指數站上 5MA",
      "weight": 0.5,
-     "ok": true,
+     "ok": false,
      "hint": "短期動能，權重低（單日大漲就會翻正）"
     },
     {
      "id": "advance",
      "name": "觀察名單上漲家數 > 下跌家數",
      "weight": 0.5,
-     "ok": true,
+     "ok": false,
      "hint": "短期動能，權重低（只反映當天）"
     }
    ]
@@ -271,410 +272,365 @@
   "movers": {
    "2059": {
     "name": "川湖",
-    "changeP": 7.33,
-    "reason": "今日大漲 +7.3%，近30日已跌24% / 外資近5日賣超 64.1 億"
+    "changeP": -6.24,
+    "reason": "今日大跌 -6.2%，近30日已跌26% / 外資近5日賣超 42.8 億 / 下跌趨勢留意支撐"
    },
    "2301": {
     "name": "光寶科",
-    "changeP": 9.79,
-    "reason": "今日大漲 +9.8%，近30日已跌13% / 外資近5日賣超 1226.4 億"
-   },
-   "2308": {
-    "name": "台達電",
-    "changeP": 9.78,
-    "reason": "今日大漲 +9.8%，近30日已跌24% / 外資近5日買超 5.3 億"
-   },
-   "2327": {
-    "name": "國巨",
-    "changeP": 6.82,
-    "reason": "今日大漲 +6.8%，近30日已跌26% / 外資近5日買超 213.3 億"
-   },
-   "2344": {
-    "name": "華邦電",
-    "changeP": 5.26,
-    "reason": "今日大漲 +5.3%，近30日已跌25% / 外資近5日買超 1002.9 億"
-   },
-   "2345": {
-    "name": "智邦",
-    "changeP": 7.84,
-    "reason": "今日大漲 +7.8%，近30日已跌5% / 外資近5日賣超 171.0 億"
-   },
-   "2383": {
-    "name": "台光電",
-    "changeP": 9.93,
-    "reason": "今日大漲 +9.9%，近30日已跌8% / 外資近5日賣超 282.0 億"
-   },
-   "2449": {
-    "name": "京元電",
-    "changeP": 7.46,
-    "reason": "今日大漲 +7.5%，近30日已跌25% / 外資近5日買超 80.0 億"
+    "changeP": -5.22,
+    "reason": "今日大跌 -5.2%，近30日已跌15% / 外資近5日賣超 1643.0 億 / 下跌趨勢留意支撐"
    },
    "2472": {
     "name": "立隆電",
-    "changeP": 6.23,
-    "reason": "今日大漲 +6.2%，近30日已跌26% / 外資近5日買超 26.1 億"
-   },
-   "2492": {
-    "name": "華新科",
-    "changeP": 9.96,
-    "reason": "今日大漲 +10.0%，近30日已跌33% / 外資近5日賣超 12.1 億"
-   },
-   "2603": {
-    "name": "長榮",
-    "changeP": 5.27,
-    "reason": "今日大漲 +5.3%，近30日已漲5% / 外資近5日買超 7396.5 億"
+    "changeP": -5.25,
+    "reason": "今日大跌 -5.2%，近30日已跌24% / 外資近5日買超 32.2 億 / 下跌趨勢留意支撐"
    },
    "3017": {
     "name": "奇鋐",
-    "changeP": 7.6,
-    "reason": "今日大漲 +7.6%，近30日已跌6% / 外資近5日賣超 134.6 億"
-   },
-   "3026": {
-    "name": "禾伸堂",
-    "changeP": 9.93,
-    "reason": "今日大漲 +9.9%，近30日已跌44% / 外資近5日買超 82.2 億"
-   },
-   "3037": {
-    "name": "欣興",
-    "changeP": 8.83,
-    "reason": "今日大漲 +8.8%，近30日已跌25% / 外資近5日買超 177.7 億"
+    "changeP": -6.24,
+    "reason": "今日大跌 -6.2%，近30日已跌9% / 外資近5日賣超 100.6 億"
    },
    "3081": {
     "name": "聯亞",
-    "changeP": 9.91,
-    "reason": "今日大漲 +9.9%，近30日已跌30% / 外資近5日買超 48.9 億"
-   },
-   "3090": {
-    "name": "日電貿",
-    "changeP": 6.9,
-    "reason": "今日大漲 +6.9%，近30日已跌24% / 外資近5日買超 58.6 億"
-   },
-   "3105": {
-    "name": "穩懋",
-    "changeP": 8.51,
-    "reason": "今日大漲 +8.5%，近30日已漲20% / 外資近5日買超 1226.2 億"
-   },
-   "3374": {
-    "name": "精材",
-    "changeP": 5.25,
-    "reason": "今日大漲 +5.2%，近30日已跌19% / 外資近5日買超 490.5 億"
+    "changeP": -8.74,
+    "reason": "今日大跌 -8.7%，近30日已跌30% / 外資近5日買超 63.1 億 / 下跌趨勢留意支撐"
    },
    "3653": {
     "name": "健策",
-    "changeP": 5.04,
-    "reason": "今日大漲 +5.0%，近30日已跌17% / 外資近5日賣超 95.8 億"
-   },
-   "3661": {
-    "name": "世芯-KY",
-    "changeP": 6.87,
-    "reason": "今日大漲 +6.9%，近30日已漲13% / 外資近5日買超 121.3 億"
+    "changeP": -5.82,
+    "reason": "今日大跌 -5.8%，近30日已跌16% / 外資近5日賣超 127.5 億 / 下跌趨勢留意支撐"
    },
    "6173": {
     "name": "信昌電",
-    "changeP": 9.94,
-    "reason": "今日大漲 +9.9%，近30日已跌32% / 外資近5日買超 18.0 億"
-   },
-   "6223": {
-    "name": "旺矽",
-    "changeP": 10,
-    "reason": "今日大漲 +10.0%，近30日已漲1% / 外資近5日買超 30.3 億"
+    "changeP": -6.2,
+    "reason": "今日大跌 -6.2%，近30日已跌38% / 外資近5日賣超 291.8 億 / 下跌趨勢留意支撐"
    },
    "6442": {
     "name": "光聖",
-    "changeP": 9.59,
-    "reason": "今日大漲 +9.6%，近30日已跌20% / 外資近5日賣超 19.4 億"
-   },
-   "6488": {
-    "name": "環球晶",
-    "changeP": 6.55,
-    "reason": "今日大漲 +6.5%，近30日已跌32% / 外資近5日賣超 248.4 億"
-   },
-   "6505": {
-    "name": "台塑化",
-    "changeP": 5.13,
-    "reason": "今日大漲 +5.1%，近30日已跌18% / 外資近5日買超 955.8 億"
+    "changeP": -7.08,
+    "reason": "今日大跌 -7.1%，近30日已跌21% / 外資近5日賣超 46.8 億 / 下跌趨勢留意支撐"
    },
    "6669": {
     "name": "緯穎",
-    "changeP": 5.47,
-    "reason": "今日大漲 +5.5%，近30日已跌13% / 外資近5日買超 63.7 億"
-   },
-   "8996": {
-    "name": "高力",
-    "changeP": 9.84,
-    "reason": "今日大漲 +9.8%，近30日已跌19% / 外資近5日買超 12.4 億"
+    "changeP": -5.49,
+    "reason": "今日大跌 -5.5%，近30日已跌16% / 外資近5日買超 192.2 億 / 下跌趨勢留意支撐"
    }
   },
   "cheat_sheet": {
    "expert_below_low": {
-    "count": 27,
+    "count": 32,
     "stocks": [
      {
       "code": "2330",
       "name": "台積電",
-      "price": 2315,
+      "price": 2260,
       "low": 2700,
       "analysts": 35,
-      "gap_pct": 16.6,
+      "gap_pct": 19.5,
       "only_one_analyst": false
      },
      {
       "code": "2454",
       "name": "聯發科",
-      "price": 3995,
+      "price": 3850,
       "low": 4000,
       "analysts": 26,
-      "gap_pct": 0.1,
+      "gap_pct": 3.9,
       "only_one_analyst": false
      },
      {
       "code": "2308",
       "name": "台達電",
-      "price": 1235,
+      "price": 1200,
       "low": 1260,
       "analysts": 22,
-      "gap_pct": 2,
+      "gap_pct": 5,
       "only_one_analyst": false
      },
      {
       "code": "2317",
       "name": "鴻海",
-      "price": 228,
+      "price": 223,
       "low": 267,
       "analysts": 20,
-      "gap_pct": 17.1,
+      "gap_pct": 19.7,
       "only_one_analyst": false
      },
      {
       "code": "2383",
       "name": "台光電",
-      "price": 4595,
+      "price": 4470,
       "low": 5000,
       "analysts": 19,
-      "gap_pct": 8.8,
-      "only_one_analyst": false
-     },
-     {
-      "code": "6669",
-      "name": "緯穎",
-      "price": 1640,
-      "low": 1800,
-      "analysts": 19,
-      "gap_pct": 9.8,
+      "gap_pct": 11.9,
       "only_one_analyst": false
      },
      {
       "code": "3017",
       "name": "奇鋐",
-      "price": 3045,
+      "price": 2855,
       "low": 3200,
-      "analysts": 18,
-      "gap_pct": 5.1,
-      "only_one_analyst": false
-     },
-     {
-      "code": "3037",
-      "name": "欣興",
-      "price": 826,
-      "low": 930,
-      "analysts": 18,
-      "gap_pct": 12.6,
+      "analysts": 19,
+      "gap_pct": 12.1,
       "only_one_analyst": false
      },
      {
       "code": "3711",
       "name": "日月光投控",
-      "price": 588,
+      "price": 579,
       "low": 626,
+      "analysts": 19,
+      "gap_pct": 8.1,
+      "only_one_analyst": false
+     },
+     {
+      "code": "6669",
+      "name": "緯穎",
+      "price": 1550,
+      "low": 1800,
+      "analysts": 19,
+      "gap_pct": 16.1,
+      "only_one_analyst": false
+     },
+     {
+      "code": "3037",
+      "name": "欣興",
+      "price": 788,
+      "low": 930,
       "analysts": 18,
-      "gap_pct": 6.5,
+      "gap_pct": 18,
       "only_one_analyst": false
      },
      {
       "code": "2449",
       "name": "京元電",
-      "price": 209,
-      "low": 280,
-      "analysts": 16,
-      "gap_pct": 34,
+      "price": 201,
+      "low": 278,
+      "analysts": 17,
+      "gap_pct": 38.3,
       "only_one_analyst": false
      },
      {
       "code": "3231",
       "name": "緯創",
-      "price": 167,
+      "price": 164,
       "low": 188,
       "analysts": 16,
-      "gap_pct": 12.6,
+      "gap_pct": 14.6,
       "only_one_analyst": false
      },
      {
       "code": "2059",
       "name": "川湖",
-      "price": 7690,
+      "price": 7210,
       "low": 8390,
       "analysts": 14,
-      "gap_pct": 9.1,
+      "gap_pct": 16.4,
       "only_one_analyst": false
      },
      {
       "code": "2345",
       "name": "智邦",
-      "price": 1720,
+      "price": 1565,
       "low": 2000,
       "analysts": 14,
-      "gap_pct": 16.3,
+      "gap_pct": 27.8,
       "only_one_analyst": false
      },
      {
       "code": "2408",
       "name": "南亞科",
-      "price": 369,
-      "low": 447,
+      "price": 358.5,
+      "low": 399,
+      "analysts": 14,
+      "gap_pct": 11.3,
+      "only_one_analyst": false
+     },
+     {
+      "code": "3653",
+      "name": "健策",
+      "price": 5100,
+      "low": 5160,
       "analysts": 13,
-      "gap_pct": 21.1,
+      "gap_pct": 1.2,
       "only_one_analyst": false
      },
      {
       "code": "2301",
       "name": "光寶科",
-      "price": 230,
+      "price": 218,
       "low": 242,
       "analysts": 12,
-      "gap_pct": 5.2,
+      "gap_pct": 11,
       "only_one_analyst": false
      },
      {
       "code": "2376",
       "name": "技嘉",
-      "price": 270.5,
+      "price": 258.5,
       "low": 340,
       "analysts": 12,
-      "gap_pct": 25.7,
+      "gap_pct": 31.5,
+      "only_one_analyst": false
+     },
+     {
+      "code": "2891",
+      "name": "中信金",
+      "price": 63.6,
+      "low": 65,
+      "analysts": 12,
+      "gap_pct": 2.2,
       "only_one_analyst": false
      },
      {
       "code": "8210",
       "name": "勤誠",
-      "price": 512,
+      "price": 494,
       "low": 582,
       "analysts": 11,
-      "gap_pct": 13.7,
+      "gap_pct": 17.8,
       "only_one_analyst": false
      },
      {
       "code": "2356",
       "name": "英業達",
-      "price": 43,
+      "price": 41.85,
       "low": 54,
       "analysts": 10,
-      "gap_pct": 25.6,
+      "gap_pct": 29,
       "only_one_analyst": false
      },
      {
       "code": "2610",
       "name": "華航",
-      "price": 21.65,
+      "price": 21.15,
       "low": 22,
       "analysts": 9,
-      "gap_pct": 1.6,
+      "gap_pct": 4,
       "only_one_analyst": false
      },
      {
       "code": "2618",
       "name": "長榮航",
-      "price": 46.75,
+      "price": 44.85,
       "low": 48.9,
       "analysts": 9,
-      "gap_pct": 4.6,
+      "gap_pct": 9,
       "only_one_analyst": false
      },
      {
       "code": "6239",
       "name": "力成",
-      "price": 225.5,
+      "price": 217,
       "low": 265,
       "analysts": 9,
-      "gap_pct": 17.5,
+      "gap_pct": 22.1,
+      "only_one_analyst": false
+     },
+     {
+      "code": "2344",
+      "name": "華邦電",
+      "price": 118,
+      "low": 120,
+      "analysts": 8,
+      "gap_pct": 1.7,
+      "only_one_analyst": false
+     },
+     {
+      "code": "8996",
+      "name": "高力",
+      "price": 1305,
+      "low": 1320,
+      "analysts": 8,
+      "gap_pct": 1.1,
+      "only_one_analyst": false
+     },
+     {
+      "code": "6505",
+      "name": "台塑化",
+      "price": 85.9,
+      "low": 88,
+      "analysts": 6,
+      "gap_pct": 2.4,
       "only_one_analyst": false
      },
      {
       "code": "2609",
       "name": "陽明",
-      "price": 58.3,
+      "price": 57.7,
       "low": 65,
       "analysts": 5,
-      "gap_pct": 11.5,
+      "gap_pct": 12.7,
       "only_one_analyst": false
      },
      {
       "code": "1101",
       "name": "台泥",
-      "price": 25,
+      "price": 24.7,
       "low": 27.5,
       "analysts": 3,
-      "gap_pct": 10,
+      "gap_pct": 11.3,
       "only_one_analyst": false
      },
      {
       "code": "3583",
       "name": "辛耘",
-      "price": 480,
+      "price": 467,
       "low": 1100,
       "analysts": 3,
-      "gap_pct": 129.2,
+      "gap_pct": 135.5,
       "only_one_analyst": false
      },
      {
       "code": "3019",
       "name": "亞光",
-      "price": 124,
+      "price": 121,
       "low": 150,
       "analysts": 2,
-      "gap_pct": 21,
+      "gap_pct": 24,
       "only_one_analyst": false
      },
      {
       "code": "2492",
       "name": "華新科",
-      "price": 270.5,
+      "price": 261,
       "low": 480,
       "analysts": 1,
-      "gap_pct": 77.4,
+      "gap_pct": 83.9,
       "only_one_analyst": true
      },
      {
       "code": "6442",
       "name": "光聖",
-      "price": 1200,
+      "price": 1115,
       "low": 3333,
       "analysts": 1,
-      "gap_pct": 177.8,
+      "gap_pct": 198.9,
       "only_one_analyst": true
      }
     ],
     "note": "現價低於全體分析師最低目標；only_one_analyst 為真時「最低」其實是「唯一」，訊號份量較輕"
    },
    "trust_tsmc": {
-    "price": 2315,
+    "price": 2260,
     "ma": [
      {
       "period": 5,
-      "ma": 2273,
-      "broken": false
+      "ma": 2289,
+      "broken": true
      },
      {
       "period": 10,
-      "ma": 2192,
+      "ma": 2218,
       "broken": false
      },
      {
       "period": 20,
-      "ma": 2216,
+      "ma": 2222.3,
       "broken": false
      }
     ],
-    "broken_count": 0,
+    "broken_count": 1,
     "note": "台積電跌破均線＝龍頭回檔，broken 為真代表符合這個進場理由"
    },
    "theme_laggards": {
@@ -689,292 +645,292 @@
     {
      "code": "1101",
      "name": "台泥",
-     "upside": 20
+     "upside": 21.5
     },
     {
      "code": "1301",
      "name": "台塑",
-     "upside": 27
+     "upside": 30.3
     },
     {
      "code": "2002",
      "name": "中鋼",
-     "upside": 21.8
+     "upside": 23.6
     },
     {
      "code": "2059",
      "name": "川湖",
-     "upside": 76
+     "upside": 87.8
     },
     {
      "code": "2301",
      "name": "光寶科",
-     "upside": 27.2
+     "upside": 34.2
     },
     {
      "code": "2303",
      "name": "聯電",
-     "upside": 58.9
+     "upside": 64.5
     },
     {
      "code": "2308",
      "name": "台達電",
-     "upside": 75.3
+     "upside": 80.4
     },
     {
      "code": "2317",
      "name": "鴻海",
-     "upside": 45.4
+     "upside": 48.7
     },
     {
      "code": "2324",
      "name": "仁寶",
-     "upside": 30.4
+     "upside": 33.1
     },
     {
      "code": "2327",
      "name": "國巨",
-     "upside": 135.3
+     "upside": 144.8
     },
     {
      "code": "2330",
      "name": "台積電",
-     "upside": 43.4
+     "upside": 46.9
     },
     {
      "code": "2344",
      "name": "華邦電",
-     "upside": 84.6
+     "upside": 87.7
     },
     {
      "code": "2345",
      "name": "智邦",
-     "upside": 74.4
+     "upside": 91.7
     },
     {
      "code": "2356",
      "name": "英業達",
-     "upside": 36
+     "upside": 39.8
     },
     {
      "code": "2357",
      "name": "華碩",
-     "upside": 22.2
+     "upside": 25.3
     },
     {
      "code": "2376",
      "name": "技嘉",
-     "upside": 57.1
+     "upside": 64.4
     },
     {
      "code": "2379",
      "name": "瑞昱",
-     "upside": 12.8
+     "upside": 15.8
     },
     {
      "code": "2382",
      "name": "廣達",
-     "upside": 41.2
+     "upside": 45.4
     },
     {
      "code": "2383",
      "name": "台光電",
-     "upside": 85
+     "upside": 90.2
     },
     {
      "code": "2404",
      "name": "漢唐",
-     "upside": 30.4
+     "upside": 35.1
     },
     {
      "code": "2408",
      "name": "南亞科",
-     "upside": 78.9
+     "upside": 84.1
     },
     {
      "code": "2449",
      "name": "京元電",
-     "upside": 55.5
+     "upside": 61.7
     },
     {
      "code": "2454",
      "name": "聯發科",
-     "upside": 49.2
+     "upside": 54.8
     },
     {
      "code": "2455",
      "name": "全新",
-     "upside": 44
+     "upside": 49.4
     },
     {
      "code": "2492",
      "name": "華新科",
-     "upside": 77.4
+     "upside": 83.9
     },
     {
      "code": "2603",
      "name": "長榮",
-     "upside": 1.1
+     "upside": 2.3
     },
     {
      "code": "2609",
      "name": "陽明",
-     "upside": 20.1
+     "upside": 21.3
     },
     {
      "code": "2610",
      "name": "華航",
-     "upside": 18.7
+     "upside": 21.5
     },
     {
      "code": "2618",
      "name": "長榮航",
-     "upside": 11.2
+     "upside": 15.9
     },
     {
      "code": "2881",
      "name": "富邦金",
-     "upside": 6.6
+     "upside": 14.9
     },
     {
      "code": "2882",
      "name": "國泰金",
-     "upside": 21.9
+     "upside": 26.8
     },
     {
      "code": "2885",
      "name": "元大金",
-     "upside": 6.1
+     "upside": 9.9
     },
     {
      "code": "2891",
      "name": "中信金",
-     "upside": 18.1
+     "upside": 20.3
     },
     {
      "code": "3008",
      "name": "大立光",
-     "upside": 71
+     "upside": 79.7
     },
     {
      "code": "3017",
      "name": "奇鋐",
-     "upside": 40.4
+     "upside": 48.9
     },
     {
      "code": "3019",
      "name": "亞光",
-     "upside": 23
+     "upside": 26
     },
     {
      "code": "3034",
      "name": "聯詠",
-     "upside": 10.7
+     "upside": 11.4
     },
     {
      "code": "3037",
      "name": "欣興",
-     "upside": 69.5
+     "upside": 74.5
     },
     {
      "code": "3081",
      "name": "聯亞",
-     "upside": 72.1
+     "upside": 88.6
     },
     {
      "code": "3105",
      "name": "穩懋",
-     "upside": 1.3
+     "upside": 6.2
     },
     {
      "code": "3231",
      "name": "緯創",
-     "upside": 76.9
+     "upside": 75.3
     },
     {
      "code": "3443",
      "name": "創意",
-     "upside": 36
+     "upside": 33.7
     },
     {
      "code": "3481",
      "name": "群創",
-     "upside": 62.2
+     "upside": 67.8
     },
     {
      "code": "3583",
      "name": "辛耘",
-     "upside": 129.2
+     "upside": 135.5
     },
     {
      "code": "3653",
      "name": "健策",
-     "upside": 47.7
+     "upside": 56.9
     },
     {
      "code": "3661",
      "name": "世芯-KY",
-     "upside": 26.5
+     "upside": 33.4
     },
     {
      "code": "3711",
      "name": "日月光投控",
-     "upside": 51.4
+     "upside": 52
     },
     {
      "code": "4904",
      "name": "遠傳",
-     "upside": 12.2
+     "upside": 11.7
     },
     {
      "code": "5347",
      "name": "世界先進",
-     "upside": 26.8
+     "upside": 29.6
     },
     {
      "code": "6223",
      "name": "旺矽",
-     "upside": 41.2
+     "upside": 44.1
     },
     {
      "code": "6239",
      "name": "力成",
-     "upside": 35.3
+     "upside": 40.6
     },
     {
      "code": "6442",
      "name": "光聖",
-     "upside": 177.8
+     "upside": 198.9
     },
     {
      "code": "6488",
      "name": "環球晶",
-     "upside": 30.4
+     "upside": 33.2
     },
     {
      "code": "6505",
      "name": "台塑化",
-     "upside": 24.9
+     "upside": 31
     },
     {
      "code": "6669",
      "name": "緯穎",
-     "upside": 57.8
+     "upside": 67
     },
     {
      "code": "6789",
      "name": "采鈺",
-     "upside": 8.3
+     "upside": 13.6
     },
     {
      "code": "8210",
      "name": "勤誠",
-     "upside": 23
+     "upside": 27.5
     },
     {
      "code": "8996",
      "name": "高力",
-     "upside": 23.1
+     "upside": 26.4
     }
    ],
    "only_theme_lag": [],
@@ -985,868 +941,868 @@
    {
     "code": "6442",
     "name": "光聖",
-    "price": 1200,
+    "price": 1115,
     "target_median": 3333,
     "target_mean": 3333,
     "high": 3333,
     "low": 3333,
     "analysts": 1,
     "rating": "none",
-    "upside_pct": 177.8,
+    "upside_pct": 198.9,
     "mean_change": 0,
     "below_low": true
    },
    {
     "code": "2327",
     "name": "國巨",
-    "price": 399.5,
+    "price": 384,
     "target_median": 940,
     "target_mean": 893.5,
     "high": 1310,
     "low": 318,
     "analysts": 15,
     "rating": "strong_buy",
-    "upside_pct": 135.3,
+    "upside_pct": 144.8,
     "mean_change": -42.1,
     "below_low": false
    },
    {
     "code": "3583",
     "name": "辛耘",
-    "price": 480,
+    "price": 467,
     "target_median": 1100,
     "target_mean": 1196.7,
     "high": 1390,
     "low": 1100,
     "analysts": 3,
     "rating": "none",
-    "upside_pct": 129.2,
+    "upside_pct": 135.5,
     "mean_change": 49.2,
+    "below_low": true
+   },
+   {
+    "code": "2345",
+    "name": "智邦",
+    "price": 1565,
+    "target_median": 3000,
+    "target_mean": 2949.3,
+    "high": 3700,
+    "low": 2000,
+    "analysts": 14,
+    "rating": "strong_buy",
+    "upside_pct": 91.7,
+    "mean_change": -1.3,
     "below_low": true
    },
    {
     "code": "2383",
     "name": "台光電",
-    "price": 4595,
+    "price": 4470,
     "target_median": 8500,
     "target_mean": 8461.8,
     "high": 11700,
     "low": 5000,
     "analysts": 19,
-    "rating": "strong_buy",
-    "upside_pct": 85,
+    "rating": "none",
+    "upside_pct": 90.2,
     "mean_change": -192.4,
     "below_low": true
    },
    {
-    "code": "2344",
-    "name": "華邦電",
-    "price": 120,
-    "target_median": 221.5,
-    "target_mean": 219.6,
-    "high": 360,
-    "low": 120,
-    "analysts": 8,
+    "code": "3081",
+    "name": "聯亞",
+    "price": 1670,
+    "target_median": 3150,
+    "target_mean": 2951.8,
+    "high": 4800,
+    "low": 981.8,
+    "analysts": 10,
     "rating": "buy",
-    "upside_pct": 84.6,
-    "mean_change": -21,
+    "upside_pct": 88.6,
+    "mean_change": -12,
     "below_low": false
-   },
-   {
-    "code": "2408",
-    "name": "南亞科",
-    "price": 369,
-    "target_median": 660,
-    "target_mean": 654.9,
-    "high": 850,
-    "low": 447,
-    "analysts": 13,
-    "rating": "buy",
-    "upside_pct": 78.9,
-    "mean_change": -3.8,
-    "below_low": true
-   },
-   {
-    "code": "2492",
-    "name": "華新科",
-    "price": 270.5,
-    "target_median": 480,
-    "target_mean": 480,
-    "high": 480,
-    "low": 480,
-    "analysts": 1,
-    "rating": "none",
-    "upside_pct": 77.4,
-    "mean_change": 0,
-    "below_low": true
-   },
-   {
-    "code": "3231",
-    "name": "緯創",
-    "price": 167,
-    "target_median": 295.5,
-    "target_mean": 295.6,
-    "high": 400,
-    "low": 188,
-    "analysts": 16,
-    "rating": "strong_buy",
-    "upside_pct": 76.9,
-    "mean_change": -0.3,
-    "below_low": true
    },
    {
     "code": "2059",
     "name": "川湖",
-    "price": 7690,
+    "price": 7210,
     "target_median": 13537.5,
     "target_mean": 13194.9,
     "high": 18360,
     "low": 8390,
     "analysts": 14,
     "rating": "strong_buy",
-    "upside_pct": 76,
+    "upside_pct": 87.8,
     "mean_change": -336.9,
+    "below_low": true
+   },
+   {
+    "code": "2344",
+    "name": "華邦電",
+    "price": 118,
+    "target_median": 221.5,
+    "target_mean": 219.6,
+    "high": 360,
+    "low": 120,
+    "analysts": 8,
+    "rating": "buy",
+    "upside_pct": 87.7,
+    "mean_change": -21,
+    "below_low": true
+   },
+   {
+    "code": "2408",
+    "name": "南亞科",
+    "price": 358.5,
+    "target_median": 660,
+    "target_mean": 636.6,
+    "high": 850,
+    "low": 399,
+    "analysts": 14,
+    "rating": "buy",
+    "upside_pct": 84.1,
+    "mean_change": -18.3,
+    "below_low": true
+   },
+   {
+    "code": "2492",
+    "name": "華新科",
+    "price": 261,
+    "target_median": 480,
+    "target_mean": 480,
+    "high": 480,
+    "low": 480,
+    "analysts": 1,
+    "rating": "none",
+    "upside_pct": 83.9,
+    "mean_change": 0,
     "below_low": true
    },
    {
     "code": "2308",
     "name": "台達電",
-    "price": 1235,
+    "price": 1200,
     "target_median": 2165,
     "target_mean": 2245,
     "high": 4120,
     "low": 1260,
     "analysts": 22,
     "rating": "strong_buy",
-    "upside_pct": 75.3,
+    "upside_pct": 80.4,
     "mean_change": -16.3,
     "below_low": true
    },
    {
-    "code": "2345",
-    "name": "智邦",
-    "price": 1720,
-    "target_median": 3000,
-    "target_mean": 2950.6,
-    "high": 3700,
-    "low": 2000,
-    "analysts": 14,
-    "rating": "strong_buy",
-    "upside_pct": 74.4,
-    "mean_change": -82.3,
-    "below_low": true
-   },
-   {
-    "code": "3081",
-    "name": "聯亞",
-    "price": 1830,
-    "target_median": 3150,
-    "target_mean": 2963.8,
-    "high": 4800,
-    "low": 981.8,
-    "analysts": 10,
-    "rating": "buy",
-    "upside_pct": 72.1,
-    "mean_change": -270,
-    "below_low": false
-   },
-   {
     "code": "3008",
     "name": "大立光",
-    "price": 4650,
+    "price": 4425,
     "target_median": 7950,
     "target_mean": 7050.3,
     "high": 11830,
     "low": 3250,
     "analysts": 19,
     "rating": "buy",
-    "upside_pct": 71,
+    "upside_pct": 79.7,
     "mean_change": -226.3,
     "below_low": false
    },
    {
+    "code": "3231",
+    "name": "緯創",
+    "price": 164,
+    "target_median": 287.5,
+    "target_mean": 294.1,
+    "high": 400,
+    "low": 188,
+    "analysts": 16,
+    "rating": "strong_buy",
+    "upside_pct": 75.3,
+    "mean_change": -1.5,
+    "below_low": true
+   },
+   {
     "code": "3037",
     "name": "欣興",
-    "price": 826,
-    "target_median": 1400,
-    "target_mean": 1423.3,
+    "price": 788,
+    "target_median": 1375,
+    "target_mean": 1394.7,
     "high": 1820,
     "low": 930,
     "analysts": 18,
     "rating": "strong_buy",
-    "upside_pct": 69.5,
-    "mean_change": -16.7,
+    "upside_pct": 74.5,
+    "mean_change": -28.6,
     "below_low": true
    },
    {
     "code": "3481",
     "name": "群創",
-    "price": 37,
+    "price": 35.75,
     "target_median": 60,
     "target_mean": 56.4,
     "high": 85.3,
     "low": 28.8,
     "analysts": 5,
-    "rating": "hold",
-    "upside_pct": 62.2,
+    "rating": "none",
+    "upside_pct": 67.8,
     "mean_change": 0.5,
-    "below_low": false
-   },
-   {
-    "code": "2303",
-    "name": "聯電",
-    "price": 94.7,
-    "target_median": 150.5,
-    "target_mean": 147.4,
-    "high": 258,
-    "low": 41,
-    "analysts": 25,
-    "rating": "buy",
-    "upside_pct": 58.9,
-    "mean_change": 1.2,
     "below_low": false
    },
    {
     "code": "6669",
     "name": "緯穎",
-    "price": 1640,
+    "price": 1550,
     "target_median": 2588,
     "target_mean": 2679.9,
     "high": 4000,
     "low": 1800,
     "analysts": 19,
     "rating": "strong_buy",
-    "upside_pct": 57.8,
+    "upside_pct": 67,
     "mean_change": -32.7,
     "below_low": true
    },
    {
+    "code": "2303",
+    "name": "聯電",
+    "price": 91.5,
+    "target_median": 150.5,
+    "target_mean": 147.4,
+    "high": 258,
+    "low": 41,
+    "analysts": 25,
+    "rating": "buy",
+    "upside_pct": 64.5,
+    "mean_change": 1.2,
+    "below_low": false
+   },
+   {
     "code": "2376",
     "name": "技嘉",
-    "price": 270.5,
+    "price": 258.5,
     "target_median": 425,
     "target_mean": 418.3,
     "high": 492,
     "low": 340,
     "analysts": 12,
     "rating": "buy",
-    "upside_pct": 57.1,
+    "upside_pct": 64.4,
     "mean_change": -7.5,
     "below_low": true
    },
    {
     "code": "2449",
     "name": "京元電",
-    "price": 209,
+    "price": 201,
     "target_median": 325,
-    "target_mean": 318.5,
+    "target_mean": 316.2,
     "high": 360,
-    "low": 280,
-    "analysts": 16,
+    "low": 278,
+    "analysts": 17,
     "rating": "strong_buy",
-    "upside_pct": 55.5,
-    "mean_change": -1.9,
-    "below_low": true
-   },
-   {
-    "code": "3711",
-    "name": "日月光投控",
-    "price": 588,
-    "target_median": 890,
-    "target_mean": 852.8,
-    "high": 950,
-    "low": 626,
-    "analysts": 18,
-    "rating": "strong_buy",
-    "upside_pct": 51.4,
-    "mean_change": -13.1,
-    "below_low": true
-   },
-   {
-    "code": "2454",
-    "name": "聯發科",
-    "price": 3995,
-    "target_median": 5961,
-    "target_mean": 6132.7,
-    "high": 10400,
-    "low": 4000,
-    "analysts": 26,
-    "rating": "strong_buy",
-    "upside_pct": 49.2,
-    "mean_change": -30.7,
+    "upside_pct": 61.7,
+    "mean_change": -2.3,
     "below_low": true
    },
    {
     "code": "3653",
     "name": "健策",
-    "price": 5415,
+    "price": 5100,
     "target_median": 8000,
     "target_mean": 7962.3,
     "high": 10000,
     "low": 5160,
     "analysts": 13,
     "rating": "strong_buy",
-    "upside_pct": 47.7,
+    "upside_pct": 56.9,
     "mean_change": -3.9,
-    "below_low": false
+    "below_low": true
    },
    {
-    "code": "2317",
-    "name": "鴻海",
-    "price": 228,
-    "target_median": 331.5,
-    "target_mean": 340.9,
-    "high": 435,
-    "low": 267,
-    "analysts": 20,
+    "code": "2454",
+    "name": "聯發科",
+    "price": 3850,
+    "target_median": 5961,
+    "target_mean": 6132.7,
+    "high": 10400,
+    "low": 4000,
+    "analysts": 26,
     "rating": "strong_buy",
-    "upside_pct": 45.4,
-    "mean_change": 2.1,
+    "upside_pct": 54.8,
+    "mean_change": -30.7,
+    "below_low": true
+   },
+   {
+    "code": "3711",
+    "name": "日月光投控",
+    "price": 579,
+    "target_median": 880,
+    "target_mean": 845.1,
+    "high": 950,
+    "low": 626,
+    "analysts": 19,
+    "rating": "strong_buy",
+    "upside_pct": 52,
+    "mean_change": -7.7,
     "below_low": true
    },
    {
     "code": "2455",
     "name": "全新",
-    "price": 361,
+    "price": 348,
     "target_median": 520,
     "target_mean": 539.7,
     "high": 846,
     "low": 268,
     "analysts": 10,
     "rating": "none",
-    "upside_pct": 44,
+    "upside_pct": 49.4,
     "mean_change": -16,
     "below_low": false
    },
    {
+    "code": "3017",
+    "name": "奇鋐",
+    "price": 2855,
+    "target_median": 4250,
+    "target_mean": 4171.6,
+    "high": 5200,
+    "low": 3200,
+    "analysts": 19,
+    "rating": "strong_buy",
+    "upside_pct": 48.9,
+    "mean_change": -9.5,
+    "below_low": true
+   },
+   {
+    "code": "2317",
+    "name": "鴻海",
+    "price": 223,
+    "target_median": 331.5,
+    "target_mean": 340.9,
+    "high": 435,
+    "low": 267,
+    "analysts": 20,
+    "rating": "strong_buy",
+    "upside_pct": 48.7,
+    "mean_change": 2.1,
+    "below_low": true
+   },
+   {
     "code": "2330",
     "name": "台積電",
-    "price": 2315,
+    "price": 2260,
     "target_median": 3320,
     "target_mean": 3417,
     "high": 5000,
     "low": 2700,
     "analysts": 35,
     "rating": "strong_buy",
-    "upside_pct": 43.4,
+    "upside_pct": 46.9,
     "mean_change": 14.5,
     "below_low": true
    },
    {
     "code": "2382",
     "name": "廣達",
-    "price": 278,
+    "price": 270,
     "target_median": 392.5,
     "target_mean": 391.9,
     "high": 626,
     "low": 270,
     "analysts": 20,
     "rating": "buy",
-    "upside_pct": 41.2,
+    "upside_pct": 45.4,
     "mean_change": -1,
     "below_low": false
    },
    {
     "code": "6223",
     "name": "旺矽",
-    "price": 5060,
+    "price": 4955,
     "target_median": 7142.5,
     "target_mean": 7137.1,
     "high": 12000,
     "low": 4760,
     "analysts": 14,
     "rating": "strong_buy",
-    "upside_pct": 41.2,
+    "upside_pct": 44.1,
     "mean_change": -121.5,
-    "below_low": false
-   },
-   {
-    "code": "3017",
-    "name": "奇鋐",
-    "price": 3045,
-    "target_median": 4275,
-    "target_mean": 4181.1,
-    "high": 5200,
-    "low": 3200,
-    "analysts": 18,
-    "rating": "strong_buy",
-    "upside_pct": 40.4,
-    "mean_change": 1.1,
-    "below_low": true
-   },
-   {
-    "code": "2356",
-    "name": "英業達",
-    "price": 43,
-    "target_median": 58.5,
-    "target_mean": 58.9,
-    "high": 65,
-    "low": 54,
-    "analysts": 10,
-    "rating": "hold",
-    "upside_pct": 36,
-    "mean_change": -5.2,
-    "below_low": true
-   },
-   {
-    "code": "3443",
-    "name": "創意",
-    "price": 6620,
-    "target_median": 9000,
-    "target_mean": 8373.9,
-    "high": 12000,
-    "low": 3740,
-    "analysts": 19,
-    "rating": "strong_buy",
-    "upside_pct": 36,
-    "mean_change": 271.7,
     "below_low": false
    },
    {
     "code": "6239",
     "name": "力成",
-    "price": 225.5,
+    "price": 217,
     "target_median": 305,
     "target_mean": 329.1,
     "high": 500,
     "low": 265,
     "analysts": 9,
     "rating": "buy",
-    "upside_pct": 35.3,
+    "upside_pct": 40.6,
     "mean_change": -9.1,
     "below_low": true
    },
    {
-    "code": "2324",
-    "name": "仁寶",
-    "price": 26.85,
-    "target_median": 35,
-    "target_mean": 37.2,
-    "high": 55,
-    "low": 23,
-    "analysts": 11,
-    "rating": "none",
-    "upside_pct": 30.4,
-    "mean_change": -0.1,
-    "below_low": false
+    "code": "2356",
+    "name": "英業達",
+    "price": 41.85,
+    "target_median": 58.5,
+    "target_mean": 58.9,
+    "high": 65,
+    "low": 54,
+    "analysts": 10,
+    "rating": "hold",
+    "upside_pct": 39.8,
+    "mean_change": -5.2,
+    "below_low": true
    },
    {
     "code": "2404",
     "name": "漢唐",
-    "price": 1010,
+    "price": 975,
     "target_median": 1317,
     "target_mean": 1317,
     "high": 1690,
     "low": 944,
     "analysts": 2,
     "rating": "none",
-    "upside_pct": 30.4,
+    "upside_pct": 35.1,
     "mean_change": -110.5,
-    "below_low": false
-   },
-   {
-    "code": "6488",
-    "name": "環球晶",
-    "price": 602,
-    "target_median": 785,
-    "target_mean": 945.7,
-    "high": 1800,
-    "low": 473,
-    "analysts": 14,
-    "rating": "none",
-    "upside_pct": 30.4,
-    "mean_change": -43.6,
     "below_low": false
    },
    {
     "code": "2301",
     "name": "光寶科",
-    "price": 230,
+    "price": 218,
     "target_median": 292.5,
     "target_mean": 313.1,
     "high": 400,
     "low": 242,
     "analysts": 12,
     "rating": "none",
-    "upside_pct": 27.2,
+    "upside_pct": 34.2,
     "mean_change": 0.4,
     "below_low": true
    },
    {
-    "code": "1301",
-    "name": "台塑",
-    "price": 63,
-    "target_median": 80,
-    "target_mean": 74.2,
-    "high": 91,
-    "low": 32,
-    "analysts": 6,
-    "rating": "none",
-    "upside_pct": 27,
-    "mean_change": 1.8,
-    "below_low": false
-   },
-   {
-    "code": "5347",
-    "name": "世界先進",
-    "price": 127,
-    "target_median": 161,
-    "target_mean": 168.7,
-    "high": 250,
-    "low": 89,
-    "analysts": 18,
-    "rating": "buy",
-    "upside_pct": 26.8,
-    "mean_change": -3.6,
+    "code": "3443",
+    "name": "創意",
+    "price": 6730,
+    "target_median": 9000,
+    "target_mean": 8373.9,
+    "high": 12000,
+    "low": 3740,
+    "analysts": 19,
+    "rating": "strong_buy",
+    "upside_pct": 33.7,
+    "mean_change": 271.7,
     "below_low": false
    },
    {
     "code": "3661",
     "name": "世芯-KY",
-    "price": 4200,
-    "target_median": 5315,
-    "target_mean": 5494.5,
+    "price": 4220,
+    "target_median": 5630,
+    "target_mean": 5510.9,
     "high": 7699,
     "low": 3755,
-    "analysts": 16,
+    "analysts": 17,
     "rating": "strong_buy",
-    "upside_pct": 26.5,
-    "mean_change": 26.6,
+    "upside_pct": 33.4,
+    "mean_change": 16.4,
+    "below_low": false
+   },
+   {
+    "code": "6488",
+    "name": "環球晶",
+    "price": 578,
+    "target_median": 770,
+    "target_mean": 925.6,
+    "high": 1800,
+    "low": 473,
+    "analysts": 15,
+    "rating": "buy",
+    "upside_pct": 33.2,
+    "mean_change": -20.1,
+    "below_low": false
+   },
+   {
+    "code": "2324",
+    "name": "仁寶",
+    "price": 26.3,
+    "target_median": 35,
+    "target_mean": 37.2,
+    "high": 55,
+    "low": 23,
+    "analysts": 11,
+    "rating": "none",
+    "upside_pct": 33.1,
+    "mean_change": -0.1,
     "below_low": false
    },
    {
     "code": "6505",
     "name": "台塑化",
-    "price": 90.1,
+    "price": 85.9,
     "target_median": 112.5,
     "target_mean": 118.5,
     "high": 160,
     "low": 88,
     "analysts": 6,
     "rating": "buy",
-    "upside_pct": 24.9,
+    "upside_pct": 31,
     "mean_change": -2.5,
-    "below_low": false
-   },
-   {
-    "code": "8996",
-    "name": "高力",
-    "price": 1340,
-    "target_median": 1650,
-    "target_mean": 1781.2,
-    "high": 2750,
-    "low": 1320,
-    "analysts": 8,
-    "rating": "strong_buy",
-    "upside_pct": 23.1,
-    "mean_change": -52.4,
-    "below_low": false
-   },
-   {
-    "code": "3019",
-    "name": "亞光",
-    "price": 124,
-    "target_median": 152.5,
-    "target_mean": 152.5,
-    "high": 155,
-    "low": 150,
-    "analysts": 2,
-    "rating": "none",
-    "upside_pct": 23,
-    "mean_change": 0,
     "below_low": true
+   },
+   {
+    "code": "1301",
+    "name": "台塑",
+    "price": 61.4,
+    "target_median": 80,
+    "target_mean": 74.2,
+    "high": 91,
+    "low": 32,
+    "analysts": 6,
+    "rating": "none",
+    "upside_pct": 30.3,
+    "mean_change": 1.8,
+    "below_low": false
+   },
+   {
+    "code": "5347",
+    "name": "世界先進",
+    "price": 123.5,
+    "target_median": 160,
+    "target_mean": 166.6,
+    "high": 250,
+    "low": 89,
+    "analysts": 19,
+    "rating": "buy",
+    "upside_pct": 29.6,
+    "mean_change": -2.1,
+    "below_low": false
    },
    {
     "code": "8210",
     "name": "勤誠",
-    "price": 512,
+    "price": 494,
     "target_median": 630,
     "target_mean": 945,
     "high": 1723.4,
     "low": 582,
     "analysts": 11,
     "rating": "none",
-    "upside_pct": 23,
+    "upside_pct": 27.5,
     "mean_change": -17,
     "below_low": true
    },
    {
-    "code": "2357",
-    "name": "華碩",
-    "price": 818,
-    "target_median": 1000,
-    "target_mean": 1021.5,
-    "high": 1200,
-    "low": 750,
-    "analysts": 13,
-    "rating": "buy",
-    "upside_pct": 22.2,
-    "mean_change": -15,
-    "below_low": false
-   },
-   {
     "code": "2882",
     "name": "國泰金",
-    "price": 100.5,
+    "price": 96.6,
     "target_median": 122.5,
     "target_mean": 119.2,
     "high": 130,
     "low": 92,
     "analysts": 10,
     "rating": "buy",
-    "upside_pct": 21.9,
+    "upside_pct": 26.8,
     "mean_change": -1.3,
+    "below_low": false
+   },
+   {
+    "code": "8996",
+    "name": "高力",
+    "price": 1305,
+    "target_median": 1650,
+    "target_mean": 1781.2,
+    "high": 2750,
+    "low": 1320,
+    "analysts": 8,
+    "rating": "strong_buy",
+    "upside_pct": 26.4,
+    "mean_change": -52.4,
+    "below_low": true
+   },
+   {
+    "code": "3019",
+    "name": "亞光",
+    "price": 121,
+    "target_median": 152.5,
+    "target_mean": 152.5,
+    "high": 155,
+    "low": 150,
+    "analysts": 2,
+    "rating": "none",
+    "upside_pct": 26,
+    "mean_change": 0,
+    "below_low": true
+   },
+   {
+    "code": "2357",
+    "name": "華碩",
+    "price": 798,
+    "target_median": 1000,
+    "target_mean": 1021.5,
+    "high": 1200,
+    "low": 750,
+    "analysts": 13,
+    "rating": "buy",
+    "upside_pct": 25.3,
+    "mean_change": -15,
     "below_low": false
    },
    {
     "code": "2002",
     "name": "中鋼",
-    "price": 17.65,
+    "price": 17.4,
     "target_median": 21.5,
     "target_mean": 20.6,
     "high": 23,
     "low": 15.7,
     "analysts": 9,
     "rating": "buy",
-    "upside_pct": 21.8,
+    "upside_pct": 23.6,
     "mean_change": 0.3,
     "below_low": false
    },
    {
-    "code": "2609",
-    "name": "陽明",
-    "price": 58.3,
-    "target_median": 70,
-    "target_mean": 68.6,
-    "high": 73,
-    "low": 65,
-    "analysts": 5,
-    "rating": "buy",
-    "upside_pct": 20.1,
-    "mean_change": -0.6,
-    "below_low": true
-   },
-   {
     "code": "1101",
     "name": "台泥",
-    "price": 25,
+    "price": 24.7,
     "target_median": 30,
     "target_mean": 29.2,
     "high": 30,
     "low": 27.5,
     "analysts": 3,
     "rating": "none",
-    "upside_pct": 20,
+    "upside_pct": 21.5,
     "mean_change": 0.4,
     "below_low": true
    },
    {
     "code": "2610",
     "name": "華航",
-    "price": 21.65,
+    "price": 21.15,
     "target_median": 25.7,
     "target_mean": 25.5,
     "high": 28,
     "low": 22,
     "analysts": 9,
     "rating": "buy",
-    "upside_pct": 18.7,
+    "upside_pct": 21.5,
     "mean_change": -0.1,
+    "below_low": true
+   },
+   {
+    "code": "2609",
+    "name": "陽明",
+    "price": 57.7,
+    "target_median": 70,
+    "target_mean": 68.6,
+    "high": 73,
+    "low": 65,
+    "analysts": 5,
+    "rating": "buy",
+    "upside_pct": 21.3,
+    "mean_change": -0.6,
     "below_low": true
    },
    {
     "code": "2891",
     "name": "中信金",
-    "price": 65.2,
-    "target_median": 77,
-    "target_mean": 75,
+    "price": 63.6,
+    "target_median": 76.5,
+    "target_mean": 75.3,
     "high": 82,
     "low": 65,
-    "analysts": 11,
+    "analysts": 12,
     "rating": "strong_buy",
-    "upside_pct": 18.1,
-    "mean_change": 1.1,
-    "below_low": false
-   },
-   {
-    "code": "2379",
-    "name": "瑞昱",
-    "price": 709,
-    "target_median": 800,
-    "target_mean": 799.9,
-    "high": 950,
-    "low": 540,
-    "analysts": 17,
-    "rating": "buy",
-    "upside_pct": 12.8,
-    "mean_change": 18.3,
-    "below_low": false
-   },
-   {
-    "code": "4904",
-    "name": "遠傳",
-    "price": 102.5,
-    "target_median": 115,
-    "target_mean": 110.5,
-    "high": 121,
-    "low": 91,
-    "analysts": 4,
-    "rating": "buy",
-    "upside_pct": 12.2,
-    "mean_change": 3.5,
-    "below_low": false
+    "upside_pct": 20.3,
+    "mean_change": 0.3,
+    "below_low": true
    },
    {
     "code": "2618",
     "name": "長榮航",
-    "price": 46.75,
+    "price": 44.85,
     "target_median": 52,
     "target_mean": 51.5,
     "high": 54.5,
     "low": 48.9,
     "analysts": 9,
     "rating": "strong_buy",
-    "upside_pct": 11.2,
+    "upside_pct": 15.9,
     "mean_change": 0.6,
     "below_low": true
    },
    {
-    "code": "3034",
-    "name": "聯詠",
-    "price": 456,
-    "target_median": 505,
-    "target_mean": 508.1,
-    "high": 640,
-    "low": 300,
+    "code": "2379",
+    "name": "瑞昱",
+    "price": 696,
+    "target_median": 806,
+    "target_mean": 800.6,
+    "high": 950,
+    "low": 540,
     "analysts": 18,
-    "rating": "hold",
-    "upside_pct": 10.7,
-    "mean_change": -6.1,
+    "rating": "buy",
+    "upside_pct": 15.8,
+    "mean_change": 0.7,
+    "below_low": false
+   },
+   {
+    "code": "2881",
+    "name": "富邦金",
+    "price": 130.5,
+    "target_median": 150,
+    "target_mean": 141.3,
+    "high": 173,
+    "low": 85.8,
+    "analysts": 11,
+    "rating": "buy",
+    "upside_pct": 14.9,
+    "mean_change": 1.6,
     "below_low": false
    },
    {
     "code": "6789",
     "name": "采鈺",
-    "price": 367,
+    "price": 350,
     "target_median": 397.5,
     "target_mean": 398.8,
     "high": 500,
     "low": 300,
     "analysts": 4,
     "rating": "none",
-    "upside_pct": 8.3,
+    "upside_pct": 13.6,
     "mean_change": -18.7,
     "below_low": false
    },
    {
-    "code": "2881",
-    "name": "富邦金",
-    "price": 136,
-    "target_median": 145,
-    "target_mean": 139.7,
-    "high": 169,
-    "low": 85.8,
-    "analysts": 11,
+    "code": "4904",
+    "name": "遠傳",
+    "price": 103,
+    "target_median": 115,
+    "target_mean": 110.5,
+    "high": 121,
+    "low": 91,
+    "analysts": 4,
     "rating": "buy",
-    "upside_pct": 6.6,
-    "mean_change": -0.2,
+    "upside_pct": 11.7,
+    "mean_change": 3.5,
+    "below_low": false
+   },
+   {
+    "code": "3034",
+    "name": "聯詠",
+    "price": 449,
+    "target_median": 500,
+    "target_mean": 506.8,
+    "high": 640,
+    "low": 300,
+    "analysts": 19,
+    "rating": "hold",
+    "upside_pct": 11.4,
+    "mean_change": -1.3,
     "below_low": false
    },
    {
     "code": "2885",
     "name": "元大金",
-    "price": 66,
+    "price": 63.7,
     "target_median": 70,
     "target_mean": 68.7,
     "high": 82,
     "low": 54.5,
     "analysts": 5,
     "rating": "hold",
-    "upside_pct": 6.1,
+    "upside_pct": 9.9,
     "mean_change": 0.4,
     "below_low": false
    },
    {
     "code": "3105",
     "name": "穩懋",
-    "price": 612,
+    "price": 584,
     "target_median": 620,
     "target_mean": 524.4,
     "high": 800,
     "low": 162,
     "analysts": 15,
     "rating": "buy",
-    "upside_pct": 1.3,
+    "upside_pct": 6.2,
     "mean_change": 20,
     "below_low": false
    },
    {
     "code": "2603",
     "name": "長榮",
-    "price": 269.5,
+    "price": 266.5,
     "target_median": 272.5,
     "target_mean": 279.7,
     "high": 380,
     "low": 190,
     "analysts": 10,
     "rating": "buy",
-    "upside_pct": 1.1,
+    "upside_pct": 2.3,
     "mean_change": 1.8,
     "below_low": false
    },
    {
     "code": "2409",
     "name": "友達",
-    "price": 26.8,
+    "price": 26,
     "target_median": 25,
     "target_mean": 26.5,
     "high": 38,
     "low": 15,
     "analysts": 7,
     "rating": "none",
-    "upside_pct": -6.7,
+    "upside_pct": -3.8,
     "mean_change": 3.7,
     "below_low": false
    },
    {
     "code": "2412",
     "name": "中華電",
-    "price": 159.5,
+    "price": 161,
     "target_median": 146.5,
     "target_mean": 144.5,
     "high": 160,
     "low": 129,
     "analysts": 6,
     "rating": "hold",
-    "upside_pct": -8.2,
+    "upside_pct": -9,
     "mean_change": 4.7,
     "below_low": false
    },
    {
     "code": "4906",
     "name": "正文",
-    "price": 33.35,
+    "price": 31.9,
     "target_median": 27,
     "target_mean": 27,
     "high": 27,
     "low": 27,
     "analysts": 1,
     "rating": "none",
-    "upside_pct": -19,
+    "upside_pct": -15.4,
     "mean_change": 0,
     "below_low": false
    },
    {
     "code": "3374",
     "name": "精材",
-    "price": 381,
+    "price": 362,
     "target_median": 278.5,
     "target_mean": 278.5,
     "high": 357,
     "low": 200,
     "analysts": 2,
     "rating": "none",
-    "upside_pct": -26.9,
+    "upside_pct": -23.1,
     "mean_change": 74.5,
     "below_low": false
    }
@@ -1856,62 +1812,62 @@
     "code": "2330",
     "name": "台積電",
     "theme": "晶圓代工",
-    "price": 2315,
-    "change_pct": 0.22,
-    "ma5": 2273,
-    "ma20": 2216,
-    "ma60": 2365.2,
-    "above_ma5": true,
+    "price": 2260,
+    "change_pct": -2.38,
+    "ma5": 2289,
+    "ma20": 2222.3,
+    "ma60": 2361.8,
+    "above_ma5": false,
     "above_ma20": true,
     "above_ma60": false,
     "inst": {
-     "foreign": -68,
-     "trust": 92.2,
-     "dealer": 58.1
+     "foreign": 118.3,
+     "trust": -32.7,
+     "dealer": -64.6
     },
     "foreign_holding_pct": {
      "shares": 25932364970,
-     "fh": 67.59
+     "fh": 67.56
     }
    },
    {
     "code": "2303",
     "name": "聯電",
     "theme": "晶圓代工",
-    "price": 94.7,
-    "change_pct": 1.94,
-    "ma5": 92.3,
+    "price": 91.5,
+    "change_pct": -3.38,
+    "ma5": 93.1,
     "ma20": 93.4,
-    "ma60": 123.1,
-    "above_ma5": true,
-    "above_ma20": true,
+    "ma60": 122.2,
+    "above_ma5": false,
+    "above_ma20": false,
     "above_ma60": false,
     "inst": {
-     "foreign": -5819.2,
-     "trust": 7239.7,
-     "dealer": -85.4
+     "foreign": -4620,
+     "trust": 5336.9,
+     "dealer": -109.5
     },
     "foreign_holding_pct": {
      "shares": 12569520480,
-     "fh": 38.1
+     "fh": 38.09
     }
    },
    {
     "code": "5347",
     "name": "世界先進",
     "theme": "晶圓代工",
-    "price": 127,
-    "change_pct": 2.42,
-    "ma5": 125.5,
-    "ma20": 124.1,
-    "ma60": 151.5,
-    "above_ma5": true,
-    "above_ma20": true,
+    "price": 123.5,
+    "change_pct": -2.76,
+    "ma5": 125.9,
+    "ma20": 124.3,
+    "ma60": 151,
+    "above_ma5": false,
+    "above_ma20": false,
     "above_ma60": false,
     "inst": {
-     "foreign": 1011,
-     "trust": -1368,
-     "dealer": 2.5
+     "foreign": 930.3,
+     "trust": -1070.8,
+     "dealer": -3.3
     },
     "foreign_holding_pct": null
    },
@@ -1919,194 +1875,194 @@
     "code": "6789",
     "name": "采鈺",
     "theme": "光學",
-    "price": 367,
-    "change_pct": 6.07,
-    "ma5": 346.9,
-    "ma20": 346.3,
-    "ma60": 415.8,
-    "above_ma5": true,
+    "price": 350,
+    "change_pct": -4.63,
+    "ma5": 352.2,
+    "ma20": 347.4,
+    "ma60": 413.7,
+    "above_ma5": false,
     "above_ma20": true,
     "above_ma60": false,
     "inst": {
-     "foreign": 46.7,
-     "trust": 0.3,
-     "dealer": 1.3
+     "foreign": 36.9,
+     "trust": 0.1,
+     "dealer": -0.6
     },
     "foreign_holding_pct": {
      "shares": 318398419,
-     "fh": 4.74
+     "fh": 4.72
     }
    },
    {
     "code": "2454",
     "name": "聯發科",
     "theme": "IC設計",
-    "price": 3995,
-    "change_pct": 1.78,
-    "ma5": 3951,
-    "ma20": 3819.5,
-    "ma60": 4268,
-    "above_ma5": true,
+    "price": 3850,
+    "change_pct": -3.63,
+    "ma5": 3985,
+    "ma20": 3842.5,
+    "ma60": 4252.8,
+    "above_ma5": false,
     "above_ma20": true,
     "above_ma60": false,
     "inst": {
-     "foreign": 133.4,
-     "trust": 157.9,
-     "dealer": -32.5
+     "foreign": 80.8,
+     "trust": 132.3,
+     "dealer": -34.6
     },
     "foreign_holding_pct": {
      "shares": 1604923907,
-     "fh": 51.48
+     "fh": 51.44
     }
    },
    {
     "code": "3661",
     "name": "世芯-KY",
     "theme": "IC設計",
-    "price": 4200,
-    "change_pct": 6.87,
-    "ma5": 3981,
-    "ma20": 3673.5,
-    "ma60": 3696,
+    "price": 4220,
+    "change_pct": 0.48,
+    "ma5": 4106,
+    "ma20": 3743,
+    "ma60": 3699,
     "above_ma5": true,
     "above_ma20": true,
     "above_ma60": true,
     "inst": {
-     "foreign": 121.3,
-     "trust": 53.7,
-     "dealer": 8.6
+     "foreign": 203.7,
+     "trust": 89.5,
+     "dealer": 16.8
     },
     "foreign_holding_pct": {
      "shares": 86383514,
-     "fh": 51.13
+     "fh": 51.89
     }
    },
    {
     "code": "3034",
     "name": "聯詠",
     "theme": "IC設計",
-    "price": 456,
-    "change_pct": 0.33,
-    "ma5": 452,
-    "ma20": 454.7,
-    "ma60": 521.3,
-    "above_ma5": true,
-    "above_ma20": true,
+    "price": 449,
+    "change_pct": -1.54,
+    "ma5": 453.2,
+    "ma20": 452.4,
+    "ma60": 519.8,
+    "above_ma5": false,
+    "above_ma20": false,
     "above_ma60": false,
     "inst": {
-     "foreign": 617,
-     "trust": -420.8,
-     "dealer": 22.6
+     "foreign": 590.6,
+     "trust": -370.8,
+     "dealer": 19.1
     },
     "foreign_holding_pct": {
      "shares": 611511469,
-     "fh": 46.73
+     "fh": 46.89
     }
    },
    {
     "code": "2379",
     "name": "瑞昱",
     "theme": "IC設計",
-    "price": 709,
-    "change_pct": -2.74,
-    "ma5": 731.8,
-    "ma20": 723.3,
-    "ma60": 741.9,
+    "price": 696,
+    "change_pct": -1.83,
+    "ma5": 720,
+    "ma20": 722.7,
+    "ma60": 741.3,
     "above_ma5": false,
     "above_ma20": false,
     "above_ma60": false,
     "inst": {
-     "foreign": 590.2,
-     "trust": -371.5,
-     "dealer": 46.4
+     "foreign": 499.9,
+     "trust": -301,
+     "dealer": 37.5
     },
     "foreign_holding_pct": {
      "shares": 515512641,
-     "fh": 49.29
+     "fh": 49.42
     }
    },
    {
     "code": "3443",
     "name": "創意",
     "theme": "IC設計",
-    "price": 6620,
-    "change_pct": 3.76,
-    "ma5": 5967,
-    "ma20": 6413.5,
-    "ma60": 7099.3,
+    "price": 6730,
+    "change_pct": 1.66,
+    "ma5": 6295,
+    "ma20": 6439.8,
+    "ma60": 7112.6,
     "above_ma5": true,
     "above_ma20": true,
     "above_ma60": false,
     "inst": {
-     "foreign": -16.5,
-     "trust": 37,
-     "dealer": -0.9
+     "foreign": 6,
+     "trust": 77.6,
+     "dealer": -6.2
     },
     "foreign_holding_pct": {
      "shares": 134011911,
-     "fh": 27.13
+     "fh": 26.9
     }
    },
    {
     "code": "3711",
     "name": "日月光投控",
     "theme": "半導體封測",
-    "price": 588,
-    "change_pct": 4.26,
-    "ma5": 560,
-    "ma20": 544.2,
-    "ma60": 628.6,
+    "price": 579,
+    "change_pct": -1.53,
+    "ma5": 573,
+    "ma20": 546.8,
+    "ma60": 627.9,
     "above_ma5": true,
     "above_ma20": true,
     "above_ma60": false,
     "inst": {
-     "foreign": -483.9,
-     "trust": 1649.8,
-     "dealer": -188.3
+     "foreign": -716.8,
+     "trust": 1833.9,
+     "dealer": -262.1
     },
     "foreign_holding_pct": {
      "shares": 4488089243,
-     "fh": 74.32
+     "fh": 74.28
     }
    },
    {
     "code": "2449",
     "name": "京元電",
     "theme": "半導體封測",
-    "price": 209,
-    "change_pct": 7.46,
-    "ma5": 196.4,
-    "ma20": 193.5,
-    "ma60": 250,
+    "price": 201,
+    "change_pct": -3.83,
+    "ma5": 199.8,
+    "ma20": 193.2,
+    "ma60": 248.8,
     "above_ma5": true,
     "above_ma20": true,
     "above_ma60": false,
     "inst": {
-     "foreign": 80,
-     "trust": -69.8,
-     "dealer": 67
+     "foreign": -681,
+     "trust": -59.7,
+     "dealer": -34.6
     },
     "foreign_holding_pct": {
      "shares": 1283882318,
-     "fh": 21.25
+     "fh": 20.86
     }
    },
    {
     "code": "6223",
     "name": "旺矽",
     "theme": "半導體封測",
-    "price": 5060,
-    "change_pct": 10,
-    "ma5": 4532,
-    "ma20": 4188.5,
-    "ma60": 4901.8,
+    "price": 4955,
+    "change_pct": -2.08,
+    "ma5": 4737,
+    "ma20": 4264,
+    "ma60": 4892.8,
     "above_ma5": true,
     "above_ma20": true,
     "above_ma60": true,
     "inst": {
-     "foreign": 30.3,
-     "trust": 30.7,
-     "dealer": 0.4
+     "foreign": 37.3,
+     "trust": 42.9,
+     "dealer": -3.3
     },
     "foreign_holding_pct": null
    },
@@ -2114,40 +2070,40 @@
     "code": "6239",
     "name": "力成",
     "theme": "半導體封測",
-    "price": 225.5,
-    "change_pct": 4.64,
-    "ma5": 216.4,
-    "ma20": 215.9,
-    "ma60": 256.2,
-    "above_ma5": true,
+    "price": 217,
+    "change_pct": -3.77,
+    "ma5": 219.1,
+    "ma20": 216.5,
+    "ma60": 255.1,
+    "above_ma5": false,
     "above_ma20": true,
     "above_ma60": false,
     "inst": {
-     "foreign": 395.2,
-     "trust": -91.5,
-     "dealer": 37
+     "foreign": 312.9,
+     "trust": -85.7,
+     "dealer": 32.1
     },
     "foreign_holding_pct": {
      "shares": 759146634,
-     "fh": 30.96
+     "fh": 31.13
     }
    },
    {
     "code": "3374",
     "name": "精材",
     "theme": "半導體封測",
-    "price": 381,
-    "change_pct": 5.25,
-    "ma5": 363.8,
-    "ma20": 391.3,
-    "ma60": 438.1,
-    "above_ma5": true,
+    "price": 362,
+    "change_pct": -4.99,
+    "ma5": 370.1,
+    "ma20": 390.6,
+    "ma60": 436.3,
+    "above_ma5": false,
     "above_ma20": false,
     "above_ma60": false,
     "inst": {
-     "foreign": 490.5,
-     "trust": -18.2,
-     "dealer": -91.7
+     "foreign": 369.4,
+     "trust": -44.8,
+     "dealer": 21.1
     },
     "foreign_holding_pct": null
    },
@@ -2155,62 +2111,62 @@
     "code": "2344",
     "name": "華邦電",
     "theme": "記憶體",
-    "price": 120,
-    "change_pct": 5.26,
-    "ma5": 114.8,
-    "ma20": 113.4,
-    "ma60": 149.4,
+    "price": 118,
+    "change_pct": -1.67,
+    "ma5": 117.6,
+    "ma20": 113.3,
+    "ma60": 148.4,
     "above_ma5": true,
     "above_ma20": true,
     "above_ma60": false,
     "inst": {
-     "foreign": 1002.9,
-     "trust": 298.5,
-     "dealer": -87.4
+     "foreign": 113.6,
+     "trust": 29.9,
+     "dealer": -215
     },
     "foreign_holding_pct": {
      "shares": 4720490802,
-     "fh": 18.81
+     "fh": 18.75
     }
    },
    {
     "code": "2408",
     "name": "南亞科",
     "theme": "記憶體",
-    "price": 369,
-    "change_pct": 3.22,
-    "ma5": 348.4,
-    "ma20": 335.8,
-    "ma60": 432,
-    "above_ma5": true,
+    "price": 358.5,
+    "change_pct": -2.85,
+    "ma5": 358.5,
+    "ma20": 336.5,
+    "ma60": 429.4,
+    "above_ma5": false,
     "above_ma20": true,
     "above_ma60": false,
     "inst": {
-     "foreign": 2670.4,
-     "trust": -207,
-     "dealer": -143
+     "foreign": 2006.8,
+     "trust": -350.6,
+     "dealer": -183.6
     },
     "foreign_holding_pct": {
      "shares": 3098627894,
-     "fh": 16.13
+     "fh": 15.97
     }
    },
    {
     "code": "6488",
     "name": "環球晶",
     "theme": "矽晶圓",
-    "price": 602,
-    "change_pct": 6.55,
-    "ma5": 571.6,
-    "ma20": 549.6,
-    "ma60": 803,
-    "above_ma5": true,
+    "price": 578,
+    "change_pct": -3.99,
+    "ma5": 585,
+    "ma20": 552.9,
+    "ma60": 796.4,
+    "above_ma5": false,
     "above_ma20": true,
     "above_ma60": false,
     "inst": {
-     "foreign": -248.4,
-     "trust": -24.2,
-     "dealer": -11.2
+     "foreign": -333,
+     "trust": 1.1,
+     "dealer": -19.5
     },
     "foreign_holding_pct": null
    },
@@ -2218,18 +2174,18 @@
     "code": "6182",
     "name": "合晶科技",
     "theme": "矽晶圓",
-    "price": 74.1,
-    "change_pct": 4.81,
-    "ma5": 69.9,
+    "price": 69.8,
+    "change_pct": -5.8,
+    "ma5": 71.2,
     "ma20": 70.4,
-    "ma60": 97.7,
-    "above_ma5": true,
-    "above_ma20": true,
+    "ma60": 97,
+    "above_ma5": false,
+    "above_ma20": false,
     "above_ma60": false,
     "inst": {
-     "foreign": 394.9,
+     "foreign": -144.8,
      "trust": 0.5,
-     "dealer": -103.2
+     "dealer": -110.6
     },
     "foreign_holding_pct": null
    },
@@ -2237,18 +2193,18 @@
     "code": "3105",
     "name": "穩懋",
     "theme": "化合物半導體",
-    "price": 612,
-    "change_pct": 8.51,
-    "ma5": 529.2,
-    "ma20": 478.1,
-    "ma60": 501.7,
+    "price": 584,
+    "change_pct": -4.58,
+    "ma5": 557.1,
+    "ma20": 487,
+    "ma60": 503.9,
     "above_ma5": true,
     "above_ma20": true,
     "above_ma60": true,
     "inst": {
-     "foreign": 1226.2,
-     "trust": 1158.2,
-     "dealer": 121.1
+     "foreign": 1084.5,
+     "trust": 1417.1,
+     "dealer": 79.9
     },
     "foreign_holding_pct": null
    },
@@ -2256,40 +2212,40 @@
     "code": "2455",
     "name": "全新",
     "theme": "化合物半導體",
-    "price": 361,
-    "change_pct": 7.12,
-    "ma5": 329.5,
-    "ma20": 327,
-    "ma60": 450,
+    "price": 348,
+    "change_pct": -3.6,
+    "ma5": 341.7,
+    "ma20": 328.5,
+    "ma60": 447.4,
     "above_ma5": true,
     "above_ma20": true,
     "above_ma60": false,
     "inst": {
-     "foreign": -431.8,
-     "trust": 436.9,
-     "dealer": -76.5
+     "foreign": -547.4,
+     "trust": 471,
+     "dealer": -82.6
     },
     "foreign_holding_pct": {
      "shares": 184905918,
-     "fh": 30.05
+     "fh": 29.41
     }
    },
    {
     "code": "3081",
     "name": "聯亞",
     "theme": "光通訊",
-    "price": 1830,
-    "change_pct": 9.91,
-    "ma5": 1620,
-    "ma20": 1718.3,
-    "ma60": 2358.3,
-    "above_ma5": true,
-    "above_ma20": true,
+    "price": 1670,
+    "change_pct": -8.74,
+    "ma5": 1675,
+    "ma20": 1714.3,
+    "ma60": 2335,
+    "above_ma5": false,
+    "above_ma20": false,
     "above_ma60": false,
     "inst": {
-     "foreign": 48.9,
-     "trust": -16.4,
-     "dealer": -14.4
+     "foreign": 63.1,
+     "trust": -39.3,
+     "dealer": -9.8
     },
     "foreign_holding_pct": null
    },
@@ -2297,282 +2253,282 @@
     "code": "6442",
     "name": "光聖",
     "theme": "光通訊",
-    "price": 1200,
-    "change_pct": 9.59,
-    "ma5": 1084.2,
-    "ma20": 1038.1,
-    "ma60": 1357.5,
-    "above_ma5": true,
+    "price": 1115,
+    "change_pct": -7.08,
+    "ma5": 1118,
+    "ma20": 1043.6,
+    "ma60": 1347.8,
+    "above_ma5": false,
     "above_ma20": true,
     "above_ma60": false,
     "inst": {
-     "foreign": -19.4,
-     "trust": 41.4,
-     "dealer": 9.7
+     "foreign": -46.8,
+     "trust": 40.7,
+     "dealer": 6.3
     },
     "foreign_holding_pct": {
      "shares": 81862552,
-     "fh": 31.9
+     "fh": 31.19
     }
    },
    {
     "code": "2404",
     "name": "漢唐",
     "theme": "半導體設備",
-    "price": 1010,
-    "change_pct": 4.55,
-    "ma5": 977.2,
-    "ma20": 934.9,
-    "ma60": 1066.4,
-    "above_ma5": true,
+    "price": 975,
+    "change_pct": -3.47,
+    "ma5": 986.6,
+    "ma20": 939.3,
+    "ma60": 1064.6,
+    "above_ma5": false,
     "above_ma20": true,
     "above_ma60": false,
     "inst": {
-     "foreign": 42.4,
-     "trust": 26.7,
-     "dealer": 0.7
+     "foreign": 37.6,
+     "trust": 10.6,
+     "dealer": -0.8
     },
     "foreign_holding_pct": {
      "shares": 190586698,
-     "fh": 36.87
+     "fh": 37.07
     }
    },
    {
     "code": "3583",
     "name": "辛耘",
     "theme": "半導體設備",
-    "price": 480,
-    "change_pct": 5.73,
-    "ma5": 445.7,
-    "ma20": 436.7,
-    "ma60": 589,
+    "price": 467,
+    "change_pct": -2.71,
+    "ma5": 458.2,
+    "ma20": 438.8,
+    "ma60": 584.7,
     "above_ma5": true,
     "above_ma20": true,
     "above_ma60": false,
     "inst": {
-     "foreign": -83.9,
+     "foreign": -106.5,
      "trust": 0,
-     "dealer": 1.3
+     "dealer": 0.5
     },
     "foreign_holding_pct": {
      "shares": 80346080,
-     "fh": 20.27
+     "fh": 20.26
     }
    },
    {
     "code": "2383",
     "name": "台光電",
     "theme": "ABF載板",
-    "price": 4595,
-    "change_pct": 9.93,
-    "ma5": 4099,
-    "ma20": 3790,
-    "ma60": 4688,
+    "price": 4470,
+    "change_pct": -2.72,
+    "ma5": 4272,
+    "ma20": 3822.5,
+    "ma60": 4670.9,
     "above_ma5": true,
     "above_ma20": true,
     "above_ma60": false,
     "inst": {
-     "foreign": -282,
-     "trust": 320.9,
-     "dealer": -6.6
+     "foreign": -307.8,
+     "trust": 377.8,
+     "dealer": -5.9
     },
     "foreign_holding_pct": {
      "shares": 358321114,
-     "fh": 39.24
+     "fh": 39.01
     }
    },
    {
     "code": "3037",
     "name": "欣興",
     "theme": "ABF載板",
-    "price": 826,
-    "change_pct": 8.83,
-    "ma5": 744.4,
-    "ma20": 700.7,
-    "ma60": 954.1,
+    "price": 788,
+    "change_pct": -4.6,
+    "ma5": 772.8,
+    "ma20": 703.7,
+    "ma60": 951.4,
     "above_ma5": true,
     "above_ma20": true,
     "above_ma60": false,
     "inst": {
-     "foreign": 177.7,
-     "trust": 128.1,
-     "dealer": 7.1
+     "foreign": 366.9,
+     "trust": -150.2,
+     "dealer": -24.5
     },
     "foreign_holding_pct": {
      "shares": 1643873216,
-     "fh": 38.54
+     "fh": 38.64
     }
    },
    {
     "code": "2382",
     "name": "廣達",
     "theme": "AI伺服器ODM",
-    "price": 278,
-    "change_pct": 1.65,
-    "ma5": 276.7,
-    "ma20": 275.5,
-    "ma60": 311,
-    "above_ma5": true,
-    "above_ma20": true,
+    "price": 270,
+    "change_pct": -2.88,
+    "ma5": 275.1,
+    "ma20": 274.5,
+    "ma60": 309.7,
+    "above_ma5": false,
+    "above_ma20": false,
     "above_ma60": false,
     "inst": {
-     "foreign": -294.6,
-     "trust": 88,
-     "dealer": 34.9
+     "foreign": -369.1,
+     "trust": 176,
+     "dealer": 67.2
     },
     "foreign_holding_pct": {
      "shares": 4107627432,
-     "fh": 21.86
+     "fh": 21.88
     }
    },
    {
     "code": "6669",
     "name": "緯穎",
     "theme": "AI伺服器ODM",
-    "price": 1640,
-    "change_pct": 5.47,
-    "ma5": 1652,
-    "ma20": 1554.3,
-    "ma60": 1900.6,
+    "price": 1550,
+    "change_pct": -5.49,
+    "ma5": 1628,
+    "ma20": 1554,
+    "ma60": 1884.9,
     "above_ma5": false,
-    "above_ma20": true,
+    "above_ma20": false,
     "above_ma60": false,
     "inst": {
-     "foreign": 63.7,
-     "trust": -94,
-     "dealer": -9.3
+     "foreign": 192.2,
+     "trust": -232.8,
+     "dealer": -12.6
     },
     "foreign_holding_pct": {
      "shares": 560199772,
-     "fh": 27.05
+     "fh": 27.2
     }
    },
    {
     "code": "2356",
     "name": "英業達",
     "theme": "伺服器兼營廠",
-    "price": 43,
-    "change_pct": 2.38,
+    "price": 41.85,
+    "change_pct": -2.67,
     "ma5": 42.3,
-    "ma20": 44.4,
-    "ma60": 54.9,
-    "above_ma5": true,
+    "ma20": 43.9,
+    "ma60": 54.5,
+    "above_ma5": false,
     "above_ma20": false,
     "above_ma60": false,
     "inst": {
-     "foreign": 1799.5,
-     "trust": -1908,
-     "dealer": 23.1
+     "foreign": 1660.6,
+     "trust": -2062,
+     "dealer": -12.1
     },
     "foreign_holding_pct": {
      "shares": 3587475066,
-     "fh": 18.58
+     "fh": 18.53
     }
    },
    {
     "code": "2376",
     "name": "技嘉",
     "theme": "伺服器兼營廠",
-    "price": 270.5,
-    "change_pct": 1.88,
-    "ma5": 270,
-    "ma20": 277.1,
-    "ma60": 328.7,
-    "above_ma5": true,
+    "price": 258.5,
+    "change_pct": -4.44,
+    "ma5": 267,
+    "ma20": 275.2,
+    "ma60": 326.9,
+    "above_ma5": false,
     "above_ma20": false,
     "above_ma60": false,
     "inst": {
-     "foreign": 192.1,
-     "trust": -395.6,
-     "dealer": 1
+     "foreign": 175.8,
+     "trust": -387.8,
+     "dealer": 0.5
     },
     "foreign_holding_pct": {
      "shares": 719888886,
-     "fh": 25.77
+     "fh": 25.8
     }
    },
    {
     "code": "3231",
     "name": "緯創",
     "theme": "AI伺服器ODM",
-    "price": 167,
-    "change_pct": 1.21,
-    "ma5": 165.6,
-    "ma20": 162.7,
-    "ma60": 177.9,
-    "above_ma5": true,
+    "price": 164,
+    "change_pct": -1.8,
+    "ma5": 166,
+    "ma20": 162.9,
+    "ma60": 177.3,
+    "above_ma5": false,
     "above_ma20": true,
     "above_ma60": false,
     "inst": {
-     "foreign": 1302.7,
-     "trust": -174.3,
-     "dealer": 114.1
+     "foreign": 1409.6,
+     "trust": 69.5,
+     "dealer": 82.1
     },
     "foreign_holding_pct": {
      "shares": 3429842250,
-     "fh": 33.69
+     "fh": 33.76
     }
    },
    {
     "code": "2357",
     "name": "華碩",
     "theme": "伺服器兼營廠",
-    "price": 818,
-    "change_pct": 1.49,
-    "ma5": 809.6,
-    "ma20": 826.6,
-    "ma60": 913.7,
-    "above_ma5": true,
+    "price": 798,
+    "change_pct": -2.44,
+    "ma5": 809.4,
+    "ma20": 823.5,
+    "ma60": 910.4,
+    "above_ma5": false,
     "above_ma20": false,
     "above_ma60": false,
     "inst": {
-     "foreign": 706.5,
-     "trust": -583.2,
-     "dealer": 10.7
+     "foreign": 517.5,
+     "trust": -393.4,
+     "dealer": -1.7
     },
     "foreign_holding_pct": {
      "shares": 742760280,
-     "fh": 39.9
+     "fh": 40.12
     }
    },
    {
     "code": "2324",
     "name": "仁寶",
     "theme": "伺服器兼營廠",
-    "price": 26.85,
-    "change_pct": 2.48,
-    "ma5": 26.7,
-    "ma20": 28.2,
-    "ma60": 33.8,
-    "above_ma5": true,
+    "price": 26.3,
+    "change_pct": -2.05,
+    "ma5": 26.6,
+    "ma20": 27.9,
+    "ma60": 33.6,
+    "above_ma5": false,
     "above_ma20": false,
     "above_ma60": false,
     "inst": {
-     "foreign": -3435.4,
-     "trust": -127.1,
-     "dealer": 20.9
+     "foreign": -4721.2,
+     "trust": -129.1,
+     "dealer": 60.8
     },
     "foreign_holding_pct": {
      "shares": 4407146625,
-     "fh": 29.03
+     "fh": 28.67
     }
    },
    {
     "code": "2308",
     "name": "台達電",
     "theme": "伺服器電源",
-    "price": 1235,
-    "change_pct": 9.78,
-    "ma5": 1163,
-    "ma20": 1123.3,
-    "ma60": 1505.1,
+    "price": 1200,
+    "change_pct": -2.83,
+    "ma5": 1178,
+    "ma20": 1130.5,
+    "ma60": 1494.3,
     "above_ma5": true,
     "above_ma20": true,
     "above_ma60": false,
     "inst": {
-     "foreign": 5.3,
-     "trust": -187.2,
-     "dealer": -10.2
+     "foreign": -29.8,
+     "trust": -66.6,
+     "dealer": -34.5
     },
     "foreign_holding_pct": {
      "shares": 2597543329,
@@ -2583,932 +2539,1040 @@
     "code": "2317",
     "name": "鴻海",
     "theme": "AI伺服器ODM",
-    "price": 228,
-    "change_pct": 1.79,
-    "ma5": 225,
-    "ma20": 224.9,
-    "ma60": 240.4,
-    "above_ma5": true,
-    "above_ma20": true,
+    "price": 223,
+    "change_pct": -2.19,
+    "ma5": 225.8,
+    "ma20": 224.8,
+    "ma60": 239.8,
+    "above_ma5": false,
+    "above_ma20": false,
     "above_ma60": false,
     "inst": {
-     "foreign": 2480.7,
-     "trust": -87.3,
-     "dealer": 14.6
+     "foreign": 1612.2,
+     "trust": -348.7,
+     "dealer": -111.5
     },
     "foreign_holding_pct": {
      "shares": 14028648626,
-     "fh": 39.53
+     "fh": 39.57
     }
    },
    {
     "code": "2301",
     "name": "光寶科",
     "theme": "伺服器電源",
-    "price": 230,
-    "change_pct": 9.79,
-    "ma5": 212.1,
-    "ma20": 209.1,
-    "ma60": 251.4,
+    "price": 218,
+    "change_pct": -5.22,
+    "ma5": 216.6,
+    "ma20": 210.1,
+    "ma60": 250,
     "above_ma5": true,
     "above_ma20": true,
     "above_ma60": false,
     "inst": {
-     "foreign": -1226.4,
-     "trust": 2099.2,
-     "dealer": 43.1
+     "foreign": -1643,
+     "trust": 1927.2,
+     "dealer": 1.1
     },
     "foreign_holding_pct": {
      "shares": 2276107763,
-     "fh": 40.51
+     "fh": 40.53
     }
    },
    {
     "code": "2059",
     "name": "川湖",
     "theme": "伺服器機構件",
-    "price": 7690,
-    "change_pct": 7.33,
-    "ma5": 7466,
-    "ma20": 7162.3,
-    "ma60": 9819.8,
-    "above_ma5": true,
+    "price": 7210,
+    "change_pct": -6.24,
+    "ma5": 7503,
+    "ma20": 7144.5,
+    "ma60": 9708.2,
+    "above_ma5": false,
     "above_ma20": true,
     "above_ma60": false,
     "inst": {
-     "foreign": -64.1,
-     "trust": 12.5,
-     "dealer": -4.1
+     "foreign": -42.8,
+     "trust": -3.6,
+     "dealer": -2.7
     },
     "foreign_holding_pct": {
      "shares": 95297072,
-     "fh": 21.53
+     "fh": 21.5
     }
    },
    {
     "code": "8210",
     "name": "勤誠",
     "theme": "伺服器機構件",
-    "price": 512,
-    "change_pct": 4.17,
-    "ma5": 495.9,
-    "ma20": 513.7,
-    "ma60": 726,
-    "above_ma5": true,
+    "price": 494,
+    "change_pct": -3.52,
+    "ma5": 499.9,
+    "ma20": 511.1,
+    "ma60": 718.6,
+    "above_ma5": false,
     "above_ma20": false,
     "above_ma60": false,
     "inst": {
-     "foreign": 7.5,
+     "foreign": 6,
      "trust": -6.8,
-     "dealer": 0.2
+     "dealer": -0.1
     },
     "foreign_holding_pct": {
      "shares": 125619146,
-     "fh": 6.71
+     "fh": 6.81
     }
    },
    {
     "code": "3017",
     "name": "奇鋐",
     "theme": "液冷散熱",
-    "price": 3045,
-    "change_pct": 7.6,
-    "ma5": 2920,
-    "ma20": 2698.8,
-    "ma60": 3090.8,
-    "above_ma5": true,
+    "price": 2855,
+    "change_pct": -6.24,
+    "ma5": 2930,
+    "ma20": 2726,
+    "ma60": 3081.4,
+    "above_ma5": false,
     "above_ma20": true,
     "above_ma60": false,
     "inst": {
-     "foreign": -134.6,
-     "trust": 183.4,
-     "dealer": -5.4
+     "foreign": -100.6,
+     "trust": 113.5,
+     "dealer": 10.1
     },
     "foreign_holding_pct": {
      "shares": 392543007,
-     "fh": 50.19
+     "fh": 50.27
     }
    },
    {
     "code": "8996",
     "name": "高力",
     "theme": "液冷散熱",
-    "price": 1340,
-    "change_pct": 9.84,
-    "ma5": 1120.2,
-    "ma20": 1148.6,
-    "ma60": 1377,
+    "price": 1305,
+    "change_pct": -2.61,
+    "ma5": 1197,
+    "ma20": 1154.8,
+    "ma60": 1378.1,
     "above_ma5": true,
     "above_ma20": true,
     "above_ma60": false,
     "inst": {
-     "foreign": 12.4,
-     "trust": -19.6,
-     "dealer": 5.2
+     "foreign": -24.5,
+     "trust": 135.2,
+     "dealer": 1.8
     },
     "foreign_holding_pct": {
      "shares": 93387429,
-     "fh": 21.5
+     "fh": 22.16
     }
    },
    {
     "code": "3653",
     "name": "健策",
     "theme": "液冷散熱",
-    "price": 5415,
-    "change_pct": 5.04,
-    "ma5": 5194,
-    "ma20": 4891.3,
-    "ma60": 5838.9,
-    "above_ma5": true,
+    "price": 5100,
+    "change_pct": -5.82,
+    "ma5": 5237,
+    "ma20": 4885,
+    "ma60": 5829.7,
+    "above_ma5": false,
     "above_ma20": true,
     "above_ma60": false,
     "inst": {
-     "foreign": -95.8,
-     "trust": 58.2,
-     "dealer": 2.9
+     "foreign": -127.5,
+     "trust": 69.8,
+     "dealer": 14.6
     },
     "foreign_holding_pct": {
      "shares": 147203558,
-     "fh": 23.26
+     "fh": 23.23
     }
    },
    {
     "code": "2345",
     "name": "智邦",
     "theme": "網通",
-    "price": 1720,
-    "change_pct": 7.84,
-    "ma5": 1628,
-    "ma20": 1481.5,
-    "ma60": 1739.4,
-    "above_ma5": true,
+    "price": 1565,
+    "change_pct": 0,
+    "ma5": 1624.9,
+    "ma20": 1493.6,
+    "ma60": 1729.8,
+    "above_ma5": false,
     "above_ma20": true,
     "above_ma60": false,
     "inst": {
-     "foreign": -171,
-     "trust": 297.4,
-     "dealer": 7.3
+     "foreign": -114.8,
+     "trust": 192,
+     "dealer": -1.5
     },
     "foreign_holding_pct": {
      "shares": 561117897,
-     "fh": 54.35
+     "fh": 54.41
     }
    },
    {
     "code": "4906",
     "name": "正文",
     "theme": "網通",
-    "price": 33.35,
-    "change_pct": 1.83,
-    "ma5": 31.9,
+    "price": 31.9,
+    "change_pct": -4.35,
+    "ma5": 32.3,
     "ma20": 31.4,
-    "ma60": 36.7,
-    "above_ma5": true,
+    "ma60": 36.6,
+    "above_ma5": false,
     "above_ma20": true,
     "above_ma60": false,
     "inst": {
-     "foreign": -139.4,
+     "foreign": -129.2,
      "trust": 0,
-     "dealer": 7.7
+     "dealer": -4.1
     },
     "foreign_holding_pct": {
      "shares": 451706232,
-     "fh": 8.7
+     "fh": 8.29
     }
    },
    {
     "code": "3481",
     "name": "群創",
     "theme": "面板",
-    "price": 37,
-    "change_pct": 3.93,
-    "ma5": 35.3,
+    "price": 35.75,
+    "change_pct": -3.38,
+    "ma5": 36,
     "ma20": 35.4,
-    "ma60": 44.1,
-    "above_ma5": true,
+    "ma60": 43.8,
+    "above_ma5": false,
     "above_ma20": true,
     "above_ma60": false,
     "inst": {
-     "foreign": 2425.9,
-     "trust": 609.8,
-     "dealer": 722.8
+     "foreign": 472.7,
+     "trust": 596.6,
+     "dealer": 520.5
     },
     "foreign_holding_pct": {
      "shares": 7989197337,
-     "fh": 20.3
+     "fh": 20.22
     }
    },
    {
     "code": "2409",
     "name": "友達",
     "theme": "面板",
-    "price": 26.8,
-    "change_pct": 3.47,
-    "ma5": 26.1,
+    "price": 26,
+    "change_pct": -2.99,
+    "ma5": 26.3,
     "ma20": 26.6,
     "ma60": 31.3,
-    "above_ma5": true,
-    "above_ma20": true,
+    "above_ma5": false,
+    "above_ma20": false,
     "above_ma60": false,
     "inst": {
-     "foreign": 1071.8,
-     "trust": -92.4,
-     "dealer": 192.3
+     "foreign": 623.8,
+     "trust": -107.8,
+     "dealer": 57.6
     },
     "foreign_holding_pct": {
      "shares": 7547098972,
-     "fh": 10.32
+     "fh": 10.34
     }
    },
    {
     "code": "2603",
     "name": "長榮",
     "theme": "海運",
-    "price": 269.5,
-    "change_pct": 5.27,
-    "ma5": 256.6,
-    "ma20": 252.3,
-    "ma60": 249.9,
+    "price": 266.5,
+    "change_pct": -1.11,
+    "ma5": 260.1,
+    "ma20": 253.3,
+    "ma60": 250.4,
     "above_ma5": true,
     "above_ma20": true,
     "above_ma60": true,
     "inst": {
-     "foreign": 7396.5,
-     "trust": -6795,
-     "dealer": 162.3
+     "foreign": 6281.6,
+     "trust": -5222.6,
+     "dealer": 127.8
     },
     "foreign_holding_pct": {
      "shares": 2165042996,
-     "fh": 31.54
+     "fh": 31.97
     }
    },
    {
     "code": "2609",
     "name": "陽明",
     "theme": "海運",
-    "price": 58.3,
-    "change_pct": 2.1,
-    "ma5": 56.6,
+    "price": 57.7,
+    "change_pct": -1.03,
+    "ma5": 57.1,
     "ma20": 57.4,
     "ma60": 59.8,
     "above_ma5": true,
     "above_ma20": true,
     "above_ma60": false,
     "inst": {
-     "foreign": -301.8,
-     "trust": 951.7,
-     "dealer": 22.5
+     "foreign": 125.8,
+     "trust": 800.9,
+     "dealer": 11.4
     },
     "foreign_holding_pct": {
      "shares": 3492104270,
-     "fh": 29.62
+     "fh": 29.73
     }
    },
    {
     "code": "2618",
     "name": "長榮航",
     "theme": "航空",
-    "price": 46.75,
-    "change_pct": -0.21,
-    "ma5": 47.4,
-    "ma20": 46.5,
-    "ma60": 43.8,
+    "price": 44.85,
+    "change_pct": -4.06,
+    "ma5": 47.3,
+    "ma20": 46.6,
+    "ma60": 43.9,
     "above_ma5": false,
-    "above_ma20": true,
+    "above_ma20": false,
     "above_ma60": true,
     "inst": {
-     "foreign": -1007.6,
-     "trust": 3212.3,
-     "dealer": 132.9
+     "foreign": -676.8,
+     "trust": 2364.8,
+     "dealer": 104.6
     },
     "foreign_holding_pct": {
      "shares": 5400444335,
-     "fh": 36.67
+     "fh": 36.46
     }
    },
    {
     "code": "2610",
     "name": "華航",
     "theme": "航空",
-    "price": 21.65,
-    "change_pct": -0.92,
-    "ma5": 22,
+    "price": 21.15,
+    "change_pct": -2.31,
+    "ma5": 21.9,
     "ma20": 22.3,
     "ma60": 21,
     "above_ma5": false,
     "above_ma20": false,
     "above_ma60": true,
     "inst": {
-     "foreign": -3463.3,
-     "trust": 3803.7,
-     "dealer": -213
+     "foreign": -4600.3,
+     "trust": 3808.4,
+     "dealer": -216.3
     },
     "foreign_holding_pct": {
      "shares": 6117941273,
-     "fh": 20.59
+     "fh": 20.2
     }
    },
    {
     "code": "2002",
     "name": "中鋼",
     "theme": "傳產",
-    "price": 17.65,
-    "change_pct": 1.15,
+    "price": 17.4,
+    "change_pct": -1.42,
     "ma5": 17.7,
-    "ma20": 17.9,
+    "ma20": 17.8,
     "ma60": 18.7,
     "above_ma5": false,
     "above_ma20": false,
     "above_ma60": false,
     "inst": {
-     "foreign": -190.2,
-     "trust": 4.5,
-     "dealer": 145.9
+     "foreign": -800.9,
+     "trust": -17.6,
+     "dealer": 1.1
     },
     "foreign_holding_pct": {
      "shares": 15734860997,
-     "fh": 15.49
+     "fh": 15.48
     }
    },
    {
     "code": "6505",
     "name": "台塑化",
     "theme": "傳產",
-    "price": 90.1,
-    "change_pct": 5.13,
+    "price": 85.9,
+    "change_pct": -4.66,
     "ma5": 88.4,
     "ma20": 87.1,
-    "ma60": 94.1,
-    "above_ma5": true,
-    "above_ma20": true,
+    "ma60": 94.2,
+    "above_ma5": false,
+    "above_ma20": false,
     "above_ma60": false,
     "inst": {
-     "foreign": 955.8,
-     "trust": -33.4,
-     "dealer": -35.6
+     "foreign": 501.4,
+     "trust": -249.2,
+     "dealer": -40.8
     },
     "foreign_holding_pct": {
      "shares": 9525959652,
-     "fh": 6.92
+     "fh": 6.94
     }
    },
    {
     "code": "1101",
     "name": "台泥",
     "theme": "傳產",
-    "price": 25,
-    "change_pct": -0.2,
-    "ma5": 25.2,
-    "ma20": 25.9,
+    "price": 24.7,
+    "change_pct": -1.2,
+    "ma5": 25.1,
+    "ma20": 25.8,
     "ma60": 26,
     "above_ma5": false,
     "above_ma20": false,
     "above_ma60": false,
     "inst": {
-     "foreign": -737.8,
-     "trust": 578.2,
-     "dealer": -75.1
+     "foreign": -1160.8,
+     "trust": 563.6,
+     "dealer": -18
     },
     "foreign_holding_pct": {
      "shares": 7523181742,
-     "fh": 13.84
+     "fh": 13.82
     }
    },
    {
     "code": "1301",
     "name": "台塑",
     "theme": "傳產",
-    "price": 63,
-    "change_pct": 2.61,
-    "ma5": 62.1,
-    "ma20": 63.6,
-    "ma60": 68.3,
-    "above_ma5": true,
+    "price": 61.4,
+    "change_pct": -2.54,
+    "ma5": 62.3,
+    "ma20": 63.5,
+    "ma60": 68.2,
+    "above_ma5": false,
     "above_ma20": false,
     "above_ma60": false,
     "inst": {
-     "foreign": 1413.5,
-     "trust": -347.6,
-     "dealer": 7.6
+     "foreign": 1179.8,
+     "trust": -354,
+     "dealer": -22.8
     },
     "foreign_holding_pct": {
      "shares": 6365740781,
-     "fh": 34.15
+     "fh": 34.22
     }
    },
    {
     "code": "2412",
     "name": "中華電",
     "theme": "電信",
-    "price": 159.5,
-    "change_pct": -0.93,
-    "ma5": 162.7,
-    "ma20": 163.2,
-    "ma60": 153.7,
+    "price": 161,
+    "change_pct": 0.94,
+    "ma5": 161.8,
+    "ma20": 163.1,
+    "ma60": 154.1,
     "above_ma5": false,
     "above_ma20": false,
     "above_ma60": true,
     "inst": {
-     "foreign": -1732.5,
-     "trust": 4587.4,
-     "dealer": 131.6
+     "foreign": 1684.8,
+     "trust": 2306,
+     "dealer": 36.9
     },
     "foreign_holding_pct": {
      "shares": 7757446545,
-     "fh": 18.65
+     "fh": 18.83
     }
    },
    {
     "code": "4904",
     "name": "遠傳",
     "theme": "電信",
-    "price": 102.5,
-    "change_pct": -0.49,
-    "ma5": 103.4,
-    "ma20": 106.1,
+    "price": 103,
+    "change_pct": 0.49,
+    "ma5": 103.2,
+    "ma20": 105.6,
     "ma60": 107.6,
     "above_ma5": false,
     "above_ma20": false,
     "above_ma60": false,
     "inst": {
-     "foreign": -148.3,
-     "trust": 232.6,
-     "dealer": -188.9
+     "foreign": -224.1,
+     "trust": 241.8,
+     "dealer": -131.2
     },
     "foreign_holding_pct": {
      "shares": 3607705357,
-     "fh": 20.41
+     "fh": 20.44
     }
    },
    {
     "code": "2881",
     "name": "富邦金",
     "theme": "金融",
-    "price": 136,
-    "change_pct": -1.45,
-    "ma5": 139.1,
-    "ma20": 145.6,
-    "ma60": 151.7,
+    "price": 130.5,
+    "change_pct": -4.04,
+    "ma5": 137.2,
+    "ma20": 144.7,
+    "ma60": 151.4,
     "above_ma5": false,
     "above_ma20": false,
     "above_ma60": false,
     "inst": {
-     "foreign": 1314.3,
-     "trust": -1429.9,
-     "dealer": -41.3
+     "foreign": 235.2,
+     "trust": -871.5,
+     "dealer": -68.6
     },
     "foreign_holding_pct": {
      "shares": 14007364952,
-     "fh": 18.77
+     "fh": 18.67
     }
    },
    {
     "code": "2882",
     "name": "國泰金",
     "theme": "金融",
-    "price": 100.5,
-    "change_pct": -1.47,
-    "ma5": 102.6,
-    "ma20": 105.8,
-    "ma60": 110.3,
+    "price": 96.6,
+    "change_pct": -3.88,
+    "ma5": 101.5,
+    "ma20": 105.3,
+    "ma60": 110.1,
     "above_ma5": false,
     "above_ma20": false,
     "above_ma60": false,
     "inst": {
-     "foreign": 10628.3,
-     "trust": -12044.6,
-     "dealer": -6.2
+     "foreign": 8697.3,
+     "trust": -11305.7,
+     "dealer": -33.3
     },
     "foreign_holding_pct": {
      "shares": 14669210128,
-     "fh": 23.74
+     "fh": 23.91
     }
    },
    {
     "code": "2891",
     "name": "中信金",
     "theme": "金融",
-    "price": 65.2,
-    "change_pct": -1.95,
-    "ma5": 67.4,
-    "ma20": 71.3,
-    "ma60": 71,
+    "price": 63.6,
+    "change_pct": -2.45,
+    "ma5": 66.4,
+    "ma20": 70.8,
+    "ma60": 70.9,
     "above_ma5": false,
     "above_ma20": false,
     "above_ma60": false,
     "inst": {
-     "foreign": 5882.1,
-     "trust": -8570.3,
-     "dealer": 63.9
+     "foreign": 3217.5,
+     "trust": -7168.5,
+     "dealer": 10.2
     },
     "foreign_holding_pct": {
      "shares": 19675932806,
-     "fh": 35.25
+     "fh": 35.19
     }
    },
    {
     "code": "2885",
     "name": "元大金",
     "theme": "金融",
-    "price": 66,
-    "change_pct": 0.3,
-    "ma5": 64.9,
-    "ma20": 65.9,
-    "ma60": 68.8,
-    "above_ma5": true,
-    "above_ma20": true,
+    "price": 63.7,
+    "change_pct": -3.48,
+    "ma5": 65,
+    "ma20": 65.7,
+    "ma60": 68.7,
+    "above_ma5": false,
+    "above_ma20": false,
     "above_ma60": false,
     "inst": {
-     "foreign": -740.7,
-     "trust": 420.9,
-     "dealer": 135.2
+     "foreign": -225.3,
+     "trust": -122.4,
+     "dealer": 91.9
     },
     "foreign_holding_pct": {
      "shares": 14110832053,
-     "fh": 27.25
+     "fh": 27.21
     }
    },
    {
     "code": "3008",
     "name": "大立光",
     "theme": "光學",
-    "price": 4650,
-    "change_pct": 5.56,
-    "ma5": 4527,
-    "ma20": 4510,
-    "ma60": 5665,
-    "above_ma5": true,
-    "above_ma20": true,
+    "price": 4425,
+    "change_pct": -4.84,
+    "ma5": 4565,
+    "ma20": 4507.3,
+    "ma60": 5627.8,
+    "above_ma5": false,
+    "above_ma20": false,
     "above_ma60": false,
     "inst": {
-     "foreign": -19,
-     "trust": -24.5,
-     "dealer": -1.9
+     "foreign": -36,
+     "trust": -25.5,
+     "dealer": 1.7
     },
     "foreign_holding_pct": {
      "shares": 131617842,
-     "fh": 23.64
+     "fh": 23.62
     }
    },
    {
     "code": "3019",
     "name": "亞光",
     "theme": "光學",
-    "price": 124,
-    "change_pct": 1.64,
-    "ma5": 121,
-    "ma20": 121.8,
-    "ma60": 129.9,
-    "above_ma5": true,
-    "above_ma20": true,
+    "price": 121,
+    "change_pct": -2.42,
+    "ma5": 122.9,
+    "ma20": 121.7,
+    "ma60": 129.6,
+    "above_ma5": false,
+    "above_ma20": false,
     "above_ma60": false,
     "inst": {
-     "foreign": 18.3,
+     "foreign": 28.7,
      "trust": 0,
-     "dealer": -12.3
+     "dealer": -6.3
     },
     "foreign_holding_pct": {
      "shares": 279243901,
-     "fh": 9.67
+     "fh": 9.5
     }
    },
    {
     "code": "2327",
     "name": "國巨",
     "theme": "被動元件",
-    "price": 399.5,
-    "change_pct": 6.82,
-    "ma5": 375.5,
-    "ma20": 366.3,
-    "ma60": 492.2,
+    "price": 384,
+    "change_pct": -3.88,
+    "ma5": 383.5,
+    "ma20": 366.8,
+    "ma60": 488.8,
     "above_ma5": true,
     "above_ma20": true,
     "above_ma60": false,
     "inst": {
-     "foreign": 213.3,
-     "trust": -335,
-     "dealer": 104.4
+     "foreign": 57.5,
+     "trust": -259.2,
+     "dealer": 60.8
     },
     "foreign_holding_pct": {
      "shares": 2063128462,
-     "fh": 41.75
+     "fh": 41.72
     }
    },
    {
     "code": "2492",
     "name": "華新科",
     "theme": "被動元件",
-    "price": 270.5,
-    "change_pct": 9.96,
-    "ma5": 241.1,
-    "ma20": 240.2,
-    "ma60": 313.7,
+    "price": 261,
+    "change_pct": -3.51,
+    "ma5": 251.6,
+    "ma20": 240.4,
+    "ma60": 312.7,
     "above_ma5": true,
     "above_ma20": true,
     "above_ma60": false,
     "inst": {
-     "foreign": -12.1,
-     "trust": 54.5,
-     "dealer": -49.2
+     "foreign": -470.6,
+     "trust": 101.7,
+     "dealer": -0.7
     },
     "foreign_holding_pct": {
      "shares": 485204774,
-     "fh": 13.25
+     "fh": 11.77
     }
    },
    {
     "code": "2472",
     "name": "立隆電",
     "theme": "被動元件",
-    "price": 162,
-    "change_pct": 6.23,
-    "ma5": 151.5,
-    "ma20": 148.6,
-    "ma60": 192.3,
-    "above_ma5": true,
+    "price": 153.5,
+    "change_pct": -5.25,
+    "ma5": 155.1,
+    "ma20": 148.8,
+    "ma60": 191.1,
+    "above_ma5": false,
     "above_ma20": true,
     "above_ma60": false,
     "inst": {
-     "foreign": 26.1,
-     "trust": -0.1,
-     "dealer": 5.4
+     "foreign": 32.2,
+     "trust": -0.2,
+     "dealer": 2.3
     },
     "foreign_holding_pct": {
      "shares": 164735137,
-     "fh": 13.41
+     "fh": 13.44
     }
    }
   ],
   "all_opportunities": [],
   "etf_flows": {
    "0050": {
-    "date": "2026/12/03",
-    "prev": "2026/12/01",
+    "date": "2026/12/04",
+    "prev": "2026/12/03",
     "changes": [
      {
-      "code": "4904",
-      "name": "遠傳",
-      "new": true,
-      "w": 0.33
-     },
-     {
-      "code": "2379",
-      "name": "瑞昱",
-      "out": true,
-      "w": 0.34
-     },
-     {
-      "code": "6446",
-      "name": "藥華藥",
-      "pct": -2.3,
-      "w": 0.48
+      "code": "2892",
+      "name": "第一金",
+      "pct": 3.9,
+      "w": 0.5
      },
      {
       "code": "2344",
       "name": "華邦電",
-      "pct": -2.2,
-      "w": 0.5
-     },
-     {
-      "code": "2892",
-      "name": "第一金",
-      "pct": -2.2,
-      "w": 0.48
-     },
-     {
-      "code": "7769",
-      "name": "鴻勁",
-      "pct": -2.1,
-      "w": 0.57
-     },
-     {
-      "code": "2327",
-      "name": "國巨",
-      "pct": -1.8,
-      "w": 0.73
-     },
-     {
-      "code": "4958",
-      "name": "臻鼎-KY",
-      "pct": -1.8,
-      "w": 0.43
-     },
-     {
-      "code": "2383",
-      "name": "台光電",
-      "pct": -1.6,
-      "w": 1.46
-     },
-     {
-      "code": "8046",
-      "name": "南電",
-      "pct": -1.6,
-      "w": 0.45
-     },
-     {
-      "code": "2382",
-      "name": "廣達",
-      "pct": -1.5,
-      "w": 1.01
-     },
-     {
-      "code": "2317",
-      "name": "鴻海",
-      "pct": -1.4,
-      "w": 2.85
-     },
-     {
-      "code": "2881",
-      "name": "富邦金",
-      "pct": -1.4,
-      "w": 1.69
-     },
-     {
-      "code": "2891",
-      "name": "中信金",
-      "pct": -1.4,
-      "w": 1.14
+      "pct": 3.7,
+      "w": 0.51
      },
      {
       "code": "2885",
       "name": "元大金",
-      "pct": -1.4,
+      "pct": 3.6,
       "w": 0.81
+     },
+     {
+      "code": "2395",
+      "name": "研華",
+      "pct": 3.6,
+      "w": 0.49
+     },
+     {
+      "code": "5880",
+      "name": "合庫金",
+      "pct": 3.6,
+      "w": 0.39
      },
      {
       "code": "6505",
       "name": "台塑化",
-      "pct": -1.4,
-      "w": 0.76
+      "pct": 3.5,
+      "w": 0.75
+     },
+     {
+      "code": "2059",
+      "name": "川湖",
+      "pct": 3.4,
+      "w": 0.63
+     },
+     {
+      "code": "3653",
+      "name": "健策",
+      "pct": 3.2,
+      "w": 0.69
+     },
+     {
+      "code": "6446",
+      "name": "藥華藥",
+      "pct": 3.2,
+      "w": 0.48
      },
      {
       "code": "3008",
       "name": "大立光",
-      "pct": -1.4,
-      "w": 0.54
-     },
-     {
-      "code": "2890",
-      "name": "永豐金",
-      "pct": -1.4,
+      "pct": 3.1,
       "w": 0.53
      },
      {
-      "code": "2357",
-      "name": "華碩",
-      "pct": -1.3,
-      "w": 0.54
+      "code": "2603",
+      "name": "長榮",
+      "pct": 3.1,
+      "w": 0.53
      },
      {
-      "code": "2308",
-      "name": "台達電",
-      "pct": -1.2,
-      "w": 2.85
-     }
-    ]
-   },
-   "00929": {
-    "date": "2026/12/03",
-    "prev": "2026/12/01",
-    "changes": [
-     {
-      "code": "2377",
-      "name": "微星",
-      "new": true,
-      "w": 2.42
+      "code": "2317",
+      "name": "鴻海",
+      "pct": 3,
+      "w": 2.87
      },
      {
-      "code": "3260",
-      "name": "威剛",
-      "out": true,
-      "w": 2.43
-     },
-     {
-      "code": "2404",
-      "name": "漢唐",
-      "pct": -1.6,
-      "w": 2.42
-     },
-     {
-      "code": "2474",
-      "name": "可成",
-      "pct": -1.5,
-      "w": 3.58
-     },
-     {
-      "code": "2347",
-      "name": "聯強",
-      "pct": -1.4,
-      "w": 2.97
-     },
-     {
-      "code": "3034",
-      "name": "聯詠",
-      "pct": -1.3,
-      "w": 3.87
-     },
-     {
-      "code": "3045",
-      "name": "台灣大",
-      "pct": -1.3,
-      "w": 3.56
-     },
-     {
-      "code": "2412",
-      "name": "中華電",
-      "pct": -1.3,
-      "w": 3.45
-     },
-     {
-      "code": "5434",
-      "name": "崇越",
-      "pct": -1.3,
-      "w": 2.5
-     },
-     {
-      "code": "2379",
-      "name": "瑞昱",
-      "pct": -1.2,
-      "w": 3.6
+      "code": "2881",
+      "name": "富邦金",
+      "pct": 3,
+      "w": 1.67
      },
      {
       "code": "2382",
       "name": "廣達",
-      "pct": -1.2,
-      "w": 2.79
+      "pct": 3,
+      "w": 1.01
      },
      {
-      "code": "2357",
-      "name": "華碩",
-      "pct": -1.1,
-      "w": 4.07
+      "code": "2890",
+      "name": "永豐金",
+      "pct": 3,
+      "w": 0.56
+     },
+     {
+      "code": "2880",
+      "name": "華南金",
+      "pct": 3,
+      "w": 0.54
+     },
+     {
+      "code": "2360",
+      "name": "致茂",
+      "pct": 3,
+      "w": 0.5
+     },
+     {
+      "code": "2368",
+      "name": "金像電",
+      "pct": 3,
+      "w": 0.42
+     },
+     {
+      "code": "2308",
+      "name": "台達電",
+      "pct": 2.9,
+      "w": 2.85
+     },
+     {
+      "code": "2408",
+      "name": "南亞科",
+      "pct": 2.9,
+      "w": 1.13
+     }
+    ]
+   },
+   "0056": {
+    "date": "2026/12/04",
+    "prev": "2026/12/03",
+    "changes": [
+     {
+      "code": "2884",
+      "name": "玉山金",
+      "pct": 2.2,
+      "w": 2.58
      },
      {
       "code": "3231",
       "name": "緯創",
-      "pct": -1.1,
-      "w": 2.79
+      "pct": 2.1,
+      "w": 3.7
+     },
+     {
+      "code": "2885",
+      "name": "元大金",
+      "pct": 2.1,
+      "w": 2.66
+     },
+     {
+      "code": "1216",
+      "name": "統一",
+      "pct": 2.1,
+      "w": 2.61
+     },
+     {
+      "code": "1303",
+      "name": "南亞",
+      "pct": 2,
+      "w": 9.76
+     },
+     {
+      "code": "2880",
+      "name": "華南金",
+      "pct": 2,
+      "w": 4.29
+     },
+     {
+      "code": "2886",
+      "name": "兆豐金",
+      "pct": 2,
+      "w": 3.74
+     },
+     {
+      "code": "2408",
+      "name": "南亞科",
+      "pct": 2,
+      "w": 3.45
+     },
+     {
+      "code": "2382",
+      "name": "廣達",
+      "pct": 2,
+      "w": 3.3
+     },
+     {
+      "code": "2890",
+      "name": "永豐金",
+      "pct": 1.9,
+      "w": 4.39
+     },
+     {
+      "code": "2603",
+      "name": "長榮",
+      "pct": 1.9,
+      "w": 3.77
+     },
+     {
+      "code": "2891",
+      "name": "中信金",
+      "pct": 1.8,
+      "w": 4.02
+     },
+     {
+      "code": "2883",
+      "name": "凱基金",
+      "pct": 1.8,
+      "w": 2.62
+     },
+     {
+      "code": "2357",
+      "name": "華碩",
+      "pct": 1.7,
+      "w": 3.98
+     },
+     {
+      "code": "2344",
+      "name": "華邦電",
+      "pct": 1.7,
+      "w": 2.88
+     }
+    ]
+   },
+   "00929": {
+    "date": "2026/12/04",
+    "prev": "2026/12/03",
+    "changes": [
+     {
+      "code": "3260",
+      "name": "威剛",
+      "new": true,
+      "w": 2.36
+     },
+     {
+      "code": "2377",
+      "name": "微星",
+      "out": true,
+      "w": 2.42
+     },
+     {
+      "code": "3231",
+      "name": "緯創",
+      "pct": 5.5,
+      "w": 2.89
+     },
+     {
+      "code": "5434",
+      "name": "崇越",
+      "pct": 4.4,
+      "w": 2.49
+     },
+     {
+      "code": "3034",
+      "name": "聯詠",
+      "pct": 2.9,
+      "w": 3.92
+     },
+     {
+      "code": "2357",
+      "name": "華碩",
+      "pct": 2.5,
+      "w": 4.07
+     },
+     {
+      "code": "2474",
+      "name": "可成",
+      "pct": 2.5,
+      "w": 3.66
+     },
+     {
+      "code": "2347",
+      "name": "聯強",
+      "pct": 2.3,
+      "w": 3
+     },
+     {
+      "code": "2404",
+      "name": "漢唐",
+      "pct": 2.3,
+      "w": 2.39
+     },
+     {
+      "code": "3045",
+      "name": "台灣大",
+      "pct": 2.2,
+      "w": 3.67
+     },
+     {
+      "code": "2412",
+      "name": "中華電",
+      "pct": 2.2,
+      "w": 3.56
+     },
+     {
+      "code": "2382",
+      "name": "廣達",
+      "pct": 2.2,
+      "w": 2.77
+     },
+     {
+      "code": "2379",
+      "name": "瑞昱",
+      "pct": 1.9,
+      "w": 3.6
      },
      {
       "code": "4904",
       "name": "遠傳",
-      "pct": -1,
-      "w": 2.95
+      "pct": 1.9,
+      "w": 3.02
      }
     ]
    },
    "00891": {
-    "date": "2026/12/03",
-    "prev": "2026/12/01",
+    "date": "2026/12/04",
+    "prev": "2026/12/03",
     "changes": [
      {
-      "code": "3443",
-      "name": "創意",
-      "pct": -7.1,
-      "w": 3.01
+      "code": "7769",
+      "name": "鴻勁",
+      "pct": 6.4,
+      "w": 2.29
      },
      {
-      "code": "6223",
-      "name": "旺矽",
-      "pct": -6.1,
-      "w": 2.11
+      "code": "3653",
+      "name": "健策",
+      "pct": 6.2,
+      "w": 3.22
+     },
+     {
+      "code": "5274",
+      "name": "信驊",
+      "pct": -5,
+      "w": 2.92
      },
      {
       "code": "2449",
       "name": "京元電",
-      "pct": -4.3,
+      "pct": 4,
       "w": 1.75
      },
      {
       "code": "2454",
       "name": "聯發科",
-      "pct": 4.1,
+      "pct": 3.8,
       "w": 11.67
+     },
+     {
+      "code": "2303",
+      "name": "聯電",
+      "pct": 3.5,
+      "w": 2.76
+     },
+     {
+      "code": "2408",
+      "name": "南亞科",
+      "pct": 2.9,
+      "w": 1.7
+     },
+     {
+      "code": "2330",
+      "name": "台積電",
+      "pct": 2.4,
+      "w": 43.33
+     },
+     {
+      "code": "6223",
+      "name": "旺矽",
+      "pct": 2.1,
+      "w": 2.11
      },
      {
       "code": "2379",
       "name": "瑞昱",
-      "pct": 3,
+      "pct": 1.9,
       "w": 2.17
-     },
-     {
-      "code": "3711",
-      "name": "日月光投控",
-      "pct": -2.9,
-      "w": 4.81
-     },
-     {
-      "code": "5274",
-      "name": "信驊",
-      "pct": -2.9,
-      "w": 2.92
-     },
-     {
-      "code": "3653",
-      "name": "健策",
-      "pct": -2,
-      "w": 3.22
      },
      {
       "code": "2344",
@@ -3517,21 +3581,36 @@
       "w": 2.7
      },
      {
-      "code": "2330",
-      "name": "台積電",
-      "pct": -1.5,
-      "w": 43.33
+      "code": "3711",
+      "name": "日月光投控",
+      "pct": 1.6,
+      "w": 4.81
+     },
+     {
+      "code": "3443",
+      "name": "創意",
+      "pct": -1.6,
+      "w": 3.01
      },
      {
       "code": "3034",
       "name": "聯詠",
-      "pct": -1.3,
+      "pct": 1.6,
       "w": 1.86
      }
     ]
    }
   },
-  "warnings": []
+  "warnings": [
+   {
+    "level": "warn",
+    "msg": "交易所與 Yahoo 報價有 1 檔不一致，已採用交易所數字：智邦(2345) 交易所 1565.0 +0.00%／Yahoo 1565.0 -8.66%"
+   },
+   {
+    "level": "warn",
+    "msg": "單日漲跌幅有 1 檔和歷史收盤對不上，題材回顧「一天」與漲跌家數可能有誤：智邦 顯示 +0.00% 應為 -8.66%"
+   }
+  ]
  },
  "us": {
   "updated_at": "2026/12/04 11:32",
