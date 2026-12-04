@@ -1,6 +1,6 @@
 {
  "_readme": "給排程／自動化讀的精簡摘要。網頁上看得到的分析在這裡都已算好，不需要跑瀏覽器。由 build_daily_summary.js 在 GitHub Actions 中產生。",
- "generated_at": "2026-12-04T02:32:28.341Z",
+ "generated_at": "2026-12-04T11:32:39.224Z",
  "source": "https://github.com/abcdefgpeter123-ctrl/stock",
  "tw": {
   "updated_at": "2026/12/03 20:44",
@@ -3534,8 +3534,8 @@
   "warnings": []
  },
  "us": {
-  "updated_at": "2026/12/04 02:32",
-  "market_summary": "今日美股 S&P500 小幅收紅 +0.06%，收 7,406 點（+5）；那斯達克 +0.34%，道瓊 -0.20%。VIX 18.5（+0.08），恐慌情緒升溫。 題材面以網路安全（+13.8%）、AI半導體（+2.9%）、消費電子（+2.1%）表現較強；社群媒體（-3.1%）、企業軟體（-2.8%）、雲端運算（-1.1%）相對落後。 個股亮點為 戴爾（+5.3%）、超微（+7.1%），漲幅顯著。 大盤方向未明，宜觀望等待訊號明朗化。",
+  "updated_at": "2026/12/04 11:32",
+  "market_summary": "今日美股 S&P500 小幅收紅 +0.06%，收 7,406 點（+5）；那斯達克 +0.34%，道瓊 -0.20%。VIX 20.2（+1.70），恐慌情緒升溫。 題材面以網路安全（+13.8%）、AI半導體（+2.9%）、消費電子（+2.1%）表現較強；社群媒體（-3.1%）、企業軟體（-2.8%）、雲端運算（-1.1%）相對落後。 個股亮點為 戴爾（+5.3%）、超微（+7.1%），漲幅顯著。 大盤方向未明，宜觀望等待訊號明朗化。",
   "indices": {
    "sp500": {
     "price": 7405.98,
@@ -3554,9 +3554,9 @@
    }
   },
   "vix": {
-   "price": 18.46,
-   "chg": 0.08,
-   "chgP": 0.44
+   "price": 20.16,
+   "chg": 1.7,
+   "chgP": 9.21
   },
   "cheat_sheet": {
    "expert_below_low": {
@@ -3643,12 +3643,12 @@
     "code": "NOW",
     "name": "ServiceNow",
     "price": 87.75,
-    "target_mean": 154.88,
+    "target_mean": 154.23,
     "high": 266,
     "low": 72,
     "analysts": 46,
     "rating": "strong_buy",
-    "upside_pct": 76.5
+    "upside_pct": 75.8
    },
    {
     "code": "NVDA",
@@ -3684,17 +3684,6 @@
     "upside_pct": 45.4
    },
    {
-    "code": "CRM",
-    "name": "Salesforce",
-    "price": 182.88,
-    "target_mean": 262.07,
-    "high": 475,
-    "low": 165,
-    "analysts": 50,
-    "rating": "buy",
-    "upside_pct": 43.3
-   },
-   {
     "code": "NFLX",
     "name": "Netflix",
     "price": 59.78,
@@ -3704,6 +3693,17 @@
     "analysts": 43,
     "rating": "buy",
     "upside_pct": 41.4
+   },
+   {
+    "code": "CRM",
+    "name": "Salesforce",
+    "price": 182.88,
+    "target_mean": 255.31,
+    "high": 475,
+    "low": 165,
+    "analysts": 50,
+    "rating": "buy",
+    "upside_pct": 39.6
    },
    {
     "code": "MSFT",
@@ -3841,12 +3841,12 @@
     "code": "V",
     "name": "Visa",
     "price": 430.33,
-    "target_mean": 454.89,
+    "target_mean": 456.24,
     "high": 500,
     "low": 330,
     "analysts": 38,
     "rating": "strong_buy",
-    "upside_pct": 5.7
+    "upside_pct": 6
    },
    {
     "code": "DIS",
@@ -3874,7 +3874,7 @@
     "code": "COST",
     "name": "好市多",
     "price": 1095.26,
-    "target_mean": 1095.5,
+    "target_mean": 1095.58,
     "high": 1315,
     "low": 770,
     "analysts": 36,
@@ -3896,23 +3896,23 @@
     "code": "CRWD",
     "name": "CrowdStrike",
     "price": 271.62,
-    "target_mean": 250.31,
+    "target_mean": 250.83,
     "high": 320,
     "low": 174,
     "analysts": 48,
     "rating": "buy",
-    "upside_pct": -7.8
+    "upside_pct": -7.7
    },
    {
     "code": "PANW",
     "name": "Palo Alto",
     "price": 461.91,
-    "target_mean": 413.69,
-    "high": 510,
+    "target_mean": 415.13,
+    "high": 517,
     "low": 190,
     "analysts": 52,
     "rating": "buy",
-    "upside_pct": -10.4
+    "upside_pct": -10.1
    }
   ]
  }
