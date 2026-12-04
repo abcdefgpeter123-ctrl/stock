@@ -214,6 +214,8 @@ def test_parse_twse_rwd_direction():
     eq(p['1101']['changeP'], 0.53, "HTML 紅色 '+' → 上漲")
     eq(p['2330']['changeP'], 0.0, "平盤")
     eq(p['9999']['changeP'], 0.0, "X（不比價）當作 0")
+    eq(p['9999'].get('nocmp'), True, "X 會標記 nocmp，合併時改用 Yahoo（2026/12/04 智邦）")
+    eq(p['2454'].get('nocmp'), None, "一般漲跌不標記")
 
 
 # ── 盤中判斷與交易日換算（排程延遲的防護）─────────────────────────

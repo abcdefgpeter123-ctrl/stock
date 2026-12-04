@@ -1898,6 +1898,8 @@ def _parse_twse_rwd_rows(resp):
                 "low":     safe_float(row[idx_low])  if idx_low  >= 0 else 0,
                 "vol":     vol,
             }
+            if direction == "X":
+                prices[code]["nocmp"] = True   # 不比價：0.00 不是真的漲跌，合併時改用 Yahoo
         except Exception:
             continue
     return prices
@@ -3184,6 +3186,16 @@ def main():
         v.setdefault("src", "TWSE")
     for v in yf_prices.values():
         v.setdefault("src", "Yahoo")
+    # 交易所標「X 不比價」（除權息等）時漲跌價差是 0.00，不是真的沒動：
+    # 2026/12/04 智邦 1,720 → 1,565，交易所寫 0.00%，Yahoo（以調整後昨收計）−8.66%。
+    # 有 Yahoo 就用它的漲跌；沒有就整筆不填，不能讓 0.00% 冒充平盤。
+    for c, e in exch.items():
+        if e.pop("nocmp", False):
+            y = yf_prices.get(c)
+            if y and y.get("changeP") is not None:
+                e["change"], e["changeP"] = y.get("change"), y["changeP"]
+            else:
+                e["change"] = e["changeP"] = None
     all_prices = {**yf_prices, **exch}
     for code, v in all_prices.items():
         # 交易所的名稱是簡稱且常帶記號（「國巨*」「世界」「京元電子」），
