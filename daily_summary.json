@@ -1,6 +1,6 @@
 {
  "_readme": "給排程／自動化讀的精簡摘要。網頁上看得到的分析在這裡都已算好，不需要跑瀏覽器。由 build_daily_summary.js 在 GitHub Actions 中產生。",
- "generated_at": "2026-12-07T04:15:47.130Z",
+ "generated_at": "2026-12-07T10:31:13.139Z",
  "source": "https://github.com/abcdefgpeter123-ctrl/stock",
  "tw": {
   "updated_at": "2026/12/05 03:37",
@@ -3609,8 +3609,8 @@
   "warnings": []
  },
  "us": {
-  "updated_at": "2026/12/07 04:15",
-  "market_summary": "今日美股 S&P500 下跌 -1.47%，收 7,297 點（-109）；那斯達克 -2.37%，道瓊 -0.77%。VIX 21.7（+3.21），恐慌情緒升溫。 題材面以醫療科技（+1.5%）、金融消費（+0.5%）、網路安全（-0.3%）表現較強；AI半導體（-6.1%）、消費電子（-2.9%）、雲端運算（-2.5%）相對落後。 留意 戴爾（-5.6%）、輝達（-7.8%） 等個股壓力。 整體走勢偏向盤整，可逢低留意具題材支撐的個股機會。",
+  "updated_at": "2026/12/07 10:31",
+  "market_summary": "今日美股 S&P500 下跌 -1.47%，收 7,297 點（-109）；那斯達克 -2.37%，道瓊 -0.77%。VIX 21.9（+0.19），恐慌情緒升溫。 題材面以醫療科技（+1.5%）、金融消費（+0.5%）、網路安全（-0.3%）表現較強；AI半導體（-6.1%）、消費電子（-2.9%）、雲端運算（-2.5%）相對落後。 留意 戴爾（-5.6%）、輝達（-7.8%） 等個股壓力。 整體走勢偏向盤整，可逢低留意具題材支撐的個股機會。",
   "indices": {
    "sp500": {
     "price": 7297.07,
@@ -3629,9 +3629,9 @@
    }
   },
   "vix": {
-   "price": 21.67,
-   "chg": 3.21,
-   "chgP": 17.39
+   "price": 21.86,
+   "chg": 0.19,
+   "chgP": 0.88
   },
   "cheat_sheet": {
    "expert_below_low": {
@@ -3707,34 +3707,34 @@
     "code": "MU",
     "name": "美光",
     "price": 727.08,
-    "target_mean": 1499.69,
+    "target_mean": 1481.02,
     "high": 3000,
     "low": 361,
     "analysts": 45,
     "rating": "strong_buy",
-    "upside_pct": 106.3
+    "upside_pct": 103.7
    },
    {
     "code": "NOW",
     "name": "ServiceNow",
     "price": 84.46,
-    "target_mean": 153.36,
+    "target_mean": 152.61,
     "high": 266,
     "low": 72,
     "analysts": 46,
     "rating": "strong_buy",
-    "upside_pct": 81.6
+    "upside_pct": 80.7
    },
    {
     "code": "NVDA",
     "name": "輝達",
     "price": 138.81,
-    "target_mean": 239.11,
+    "target_mean": 238.25,
     "high": 369,
     "low": 130,
     "analysts": 58,
     "rating": "buy",
-    "upside_pct": 72.3
+    "upside_pct": 71.6
    },
    {
     "code": "AVGO",
@@ -3795,12 +3795,12 @@
     "code": "CRM",
     "name": "Salesforce",
     "price": 180.23,
-    "target_mean": 254.55,
+    "target_mean": 254.71,
     "high": 475,
     "low": 165,
     "analysts": 50,
     "rating": "buy",
-    "upside_pct": 41.2
+    "upside_pct": 41.3
    },
    {
     "code": "GOOGL",
@@ -3828,12 +3828,12 @@
     "code": "DELL",
     "name": "戴爾",
     "price": 355.17,
-    "target_mean": 476.16,
+    "target_mean": 477.24,
     "high": 700,
     "low": 325,
     "analysts": 25,
     "rating": "buy",
-    "upside_pct": 34.1
+    "upside_pct": 34.4
    },
    {
     "code": "SNAP",
@@ -3861,12 +3861,12 @@
     "code": "AMZN",
     "name": "亞馬遜",
     "price": 254.52,
-    "target_mean": 326.34,
+    "target_mean": 326.67,
     "high": 405,
     "low": 230,
     "analysts": 60,
     "rating": "strong_buy",
-    "upside_pct": 28.2
+    "upside_pct": 28.3
    },
    {
     "code": "ANET",
@@ -3883,12 +3883,12 @@
     "code": "ADBE",
     "name": "Adobe",
     "price": 218.6,
-    "target_mean": 264.64,
+    "target_mean": 263.88,
     "high": 373,
     "low": 140,
     "analysts": 33,
     "rating": "hold",
-    "upside_pct": 21.1
+    "upside_pct": 20.7
    },
    {
     "code": "ISRG",
@@ -3971,12 +3971,12 @@
     "code": "CRWD",
     "name": "CrowdStrike",
     "price": 267.31,
-    "target_mean": 251.27,
+    "target_mean": 252.55,
     "high": 320,
     "low": 174,
     "analysts": 47,
     "rating": "buy",
-    "upside_pct": -6
+    "upside_pct": -5.5
    },
    {
     "code": "PANW",
