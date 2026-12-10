@@ -1,6 +1,6 @@
 {
  "_readme": "給排程／自動化讀的精簡摘要。網頁上看得到的分析在這裡都已算好，不需要跑瀏覽器。由 build_daily_summary.js 在 GitHub Actions 中產生。",
- "generated_at": "2026-12-10T10:41:37.562Z",
+ "generated_at": "2026-12-10T11:17:29.317Z",
  "source": "https://github.com/abcdefgpeter123-ctrl/stock",
  "tw": {
   "updated_at": "2026/12/10 18:41",
@@ -3710,8 +3710,8 @@
   "warnings": []
  },
  "us": {
-  "updated_at": "2026/12/09 23:27",
-  "market_summary": "今日美股 S&P500 小幅收紅 +0.01%，收 7,258 點（+1）；那斯達克 +0.16%，道瓊 -0.01%。VIX 20.7（-1.10），恐慌情緒緩解。 題材面以AI半導體（+4.0%）、消費電子（+1.5%）、串流媒體（+0.4%）表現較強；電動車（-6.5%）、網路安全（-3.7%）、企業軟體（-3.1%）相對落後。 個股表現分化，美光（+11.1%） 等強勢，Rivian（-8.7%） 等承壓。 大盤方向未明，宜觀望等待訊號明朗化。",
+  "updated_at": "2026/12/10 11:17",
+  "market_summary": "今日美股 S&P500 小幅收紅 +0.01%，收 7,258 點（+1）；那斯達克 +0.16%，道瓊 -0.01%。VIX 21.4（+0.67），恐慌情緒升溫。 題材面以AI半導體（+4.0%）、消費電子（+1.5%）、串流媒體（+0.4%）表現較強；電動車（-6.5%）、網路安全（-3.7%）、企業軟體（-3.1%）相對落後。 個股表現分化，美光（+11.1%） 等強勢，Rivian（-8.7%） 等承壓。 大盤方向未明，宜觀望等待訊號明朗化。",
   "indices": {
    "sp500": {
     "price": 7258.07,
@@ -3730,9 +3730,9 @@
    }
   },
   "vix": {
-   "price": 20.73,
-   "chg": -1.1,
-   "chgP": -5.04
+   "price": 21.4,
+   "chg": 0.67,
+   "chgP": 3.23
   },
   "cheat_sheet": {
    "expert_below_low": {
@@ -3758,9 +3758,9 @@
       "code": "AVGO",
       "name": "博通",
       "price": 316.37,
-      "low": 398.47,
+      "low": 350,
       "analysts": 47,
-      "gap_pct": 26
+      "gap_pct": 10.6
      },
      {
       "code": "AMD",
@@ -3830,12 +3830,12 @@
     "code": "NVDA",
     "name": "輝達",
     "price": 132.82,
-    "target_mean": 236.59,
+    "target_mean": 235.63,
     "high": 369,
     "low": 130,
-    "analysts": 58,
+    "analysts": 59,
     "rating": "buy",
-    "upside_pct": 78.1
+    "upside_pct": 77.4
    },
    {
     "code": "RIVN",
@@ -3852,12 +3852,12 @@
     "code": "AVGO",
     "name": "博通",
     "price": 316.37,
-    "target_mean": 516.62,
+    "target_mean": 507.43,
     "high": 660,
-    "low": 398.47,
+    "low": 350,
     "analysts": 47,
     "rating": "strong_buy",
-    "upside_pct": 63.3
+    "upside_pct": 60.4
    },
    {
     "code": "AMD",
@@ -3970,17 +3970,6 @@
     "upside_pct": 26.8
    },
    {
-    "code": "ADBE",
-    "name": "Adobe",
-    "price": 208.1,
-    "target_mean": 262.91,
-    "high": 373,
-    "low": 140,
-    "analysts": 32,
-    "rating": "hold",
-    "upside_pct": 26.3
-   },
-   {
     "code": "INTU",
     "name": "Intuit",
     "price": 284.44,
@@ -3990,6 +3979,17 @@
     "analysts": 32,
     "rating": "buy",
     "upside_pct": 25.2
+   },
+   {
+    "code": "ADBE",
+    "name": "Adobe",
+    "price": 208.1,
+    "target_mean": 246.13,
+    "high": 365,
+    "low": 140,
+    "analysts": 32,
+    "rating": "hold",
+    "upside_pct": 18.3
    },
    {
     "code": "ISRG",
@@ -4054,30 +4054,30 @@
     "high": 1315,
     "low": 770,
     "analysts": 36,
-    "rating": "none",
-    "upside_pct": 2.1
-   },
-   {
-    "code": "AAPL",
-    "name": "蘋果",
-    "price": 352.27,
-    "target_mean": 348.62,
-    "high": 425,
-    "low": 250,
-    "analysts": 38,
     "rating": "buy",
-    "upside_pct": -1
+    "upside_pct": 2.1
    },
    {
     "code": "DIS",
     "name": "迪士尼",
     "price": 133.17,
-    "target_mean": 131.34,
-    "high": 144,
+    "target_mean": 133.15,
+    "high": 150,
     "low": 86,
     "analysts": 31,
     "rating": "buy",
-    "upside_pct": -1.4
+    "upside_pct": 0
+   },
+   {
+    "code": "AAPL",
+    "name": "蘋果",
+    "price": 352.27,
+    "target_mean": 349.41,
+    "high": 425,
+    "low": 250,
+    "analysts": 38,
+    "rating": "buy",
+    "upside_pct": -0.8
    },
    {
     "code": "PANW",
