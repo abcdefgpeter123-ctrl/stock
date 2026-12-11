@@ -1,6 +1,6 @@
 {
  "_readme": "給排程／自動化讀的精簡摘要。網頁上看得到的分析在這裡都已算好，不需要跑瀏覽器。由 build_daily_summary.js 在 GitHub Actions 中產生。",
- "generated_at": "2026-12-11T10:40:42.103Z",
+ "generated_at": "2026-12-11T12:01:28.104Z",
  "source": "https://github.com/abcdefgpeter123-ctrl/stock",
  "tw": {
   "updated_at": "2026/12/11 18:40",
@@ -3892,8 +3892,8 @@
   "warnings": []
  },
  "us": {
-  "updated_at": "2026/12/10 23:27",
-  "market_summary": "今日美股 S&P500 大跌 -2.91%，收 7,047 點（-212）；那斯達克 -3.03%，道瓊 -3.13%。VIX 26.2（+5.50），恐慌情緒升溫。 題材面以電動車（+0.8%）、串流媒體（-0.2%）、社群媒體（-1.0%）表現較強；消費電子（-4.9%）、網路安全（-4.2%）、AI半導體（-3.6%）相對落後。 留意 戴爾（-6.8%）、輝達（-5.5%） 等個股壓力。 市場避險情緒升高，短線需注意支撐能否守穩，建議控管部位風險。",
+  "updated_at": "2026/12/11 12:01",
+  "market_summary": "今日美股 S&P500 大跌 -2.91%，收 7,047 點（-212）；那斯達克 -3.03%，道瓊 -3.13%。VIX 25.3（-0.90），恐慌情緒緩解。 題材面以電動車（+0.8%）、串流媒體（-0.2%）、社群媒體（-1.0%）表現較強；消費電子（-4.9%）、網路安全（-4.2%）、AI半導體（-3.6%）相對落後。 留意 戴爾（-6.8%）、輝達（-5.5%） 等個股壓力。 市場避險情緒升高，短線需注意支撐能否守穩，建議控管部位風險。",
   "indices": {
    "sp500": {
     "price": 7046.57,
@@ -3912,9 +3912,9 @@
    }
   },
   "vix": {
-   "price": 26.23,
-   "chg": 5.5,
-   "chgP": 26.53
+   "price": 25.33,
+   "chg": -0.9,
+   "chgP": -3.43
   },
   "cheat_sheet": {
    "expert_below_low": {
@@ -4053,12 +4053,12 @@
     "code": "AVGO",
     "name": "博通",
     "price": 322.66,
-    "target_mean": 507.43,
+    "target_mean": 501.75,
     "high": 660,
     "low": 350,
     "analysts": 47,
     "rating": "strong_buy",
-    "upside_pct": 57.3
+    "upside_pct": 55.5
    },
    {
     "code": "CRM",
@@ -4108,7 +4108,7 @@
     "code": "NFLX",
     "name": "Netflix",
     "price": 59.99,
-    "target_mean": 84.08,
+    "target_mean": 84.1,
     "high": 126,
     "low": 57,
     "analysts": 44,
@@ -4182,17 +4182,6 @@
     "upside_pct": 23.3
    },
    {
-    "code": "ADBE",
-    "name": "Adobe",
-    "price": 204.01,
-    "target_mean": 246.13,
-    "high": 365,
-    "low": 140,
-    "analysts": 32,
-    "rating": "hold",
-    "upside_pct": 20.6
-   },
-   {
     "code": "TSLA",
     "name": "特斯拉",
     "price": 347.87,
@@ -4202,6 +4191,17 @@
     "analysts": 42,
     "rating": "buy",
     "upside_pct": 17.8
+   },
+   {
+    "code": "ADBE",
+    "name": "Adobe",
+    "price": 204.02,
+    "target_mean": 236.75,
+    "high": 365,
+    "low": 140,
+    "analysts": 32,
+    "rating": "hold",
+    "upside_pct": 16
    },
    {
     "code": "LLY",
@@ -4262,12 +4262,12 @@
     "code": "DIS",
     "name": "迪士尼",
     "price": 132.41,
-    "target_mean": 133.15,
-    "high": 150,
+    "target_mean": 134.3,
+    "high": 170,
     "low": 86,
-    "analysts": 31,
+    "analysts": 32,
     "rating": "buy",
-    "upside_pct": 0.6
+    "upside_pct": 1.4
    },
    {
     "code": "PANW",
