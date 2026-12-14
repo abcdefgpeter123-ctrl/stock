@@ -1,6 +1,6 @@
 {
  "_readme": "給排程／自動化讀的精簡摘要。網頁上看得到的分析在這裡都已算好，不需要跑瀏覽器。由 build_daily_summary.js 在 GitHub Actions 中產生。",
- "generated_at": "2026-12-14T10:43:45.994Z",
+ "generated_at": "2026-12-14T16:21:46.485Z",
  "source": "https://github.com/abcdefgpeter123-ctrl/stock",
  "tw": {
   "updated_at": "2026/12/14 18:41",
@@ -3776,29 +3776,29 @@
   "warnings": []
  },
  "us": {
-  "updated_at": "2026/12/14 10:43",
-  "market_summary": "今日美股 S&P500 小幅收紅 +0.28%，收 7,066 點（+20）；那斯達克 +1.09%，道瓊 -0.31%。VIX 24.0（+0.71），恐慌情緒升溫。 題材面以電動車（+4.6%）、社群媒體（+4.5%）、AI半導體（+4.2%）表現較強；消費電子（-4.8%）、企業軟體（-1.8%）、金融消費（-0.9%）相對落後。 個股表現分化，Meta（+5.8%） 等強勢，戴爾（-8.8%） 等承壓。 大盤方向未明，宜觀望等待訊號明朗化。",
+  "updated_at": "2026/12/14 16:21",
+  "market_summary": "今日美股 S&P500 上漲 +0.47%，收 7,100 點（+33）；那斯達克 +0.83%，道瓊 +0.11%。VIX 22.4（-0.86），恐慌情緒緩解。 題材面以電動車（+2.6%）、AI半導體（+2.6%）、消費電子（+1.7%）表現較強；串流媒體（-1.5%）、金融消費（-0.2%）、社群媒體（+0.3%）相對落後。 監控個股漲跌幅度溫和，無明顯異常波動。 整體走勢偏向盤整，可逢低留意具題材支撐的個股機會。",
   "indices": {
    "sp500": {
-    "price": 7066.17,
-    "chg": 19.6,
-    "chgP": 0.28
+    "price": 7099.53,
+    "chg": 33.36,
+    "chgP": 0.47
    },
    "nasdaq": {
-    "price": 23587.96,
-    "chg": 253.62,
-    "chgP": 1.09
+    "price": 23783.61,
+    "chg": 195.65,
+    "chgP": 0.83
    },
    "dow": {
-    "price": 48993.88,
-    "chg": -154.71,
-    "chgP": -0.31
+    "price": 49046.19,
+    "chg": 52.31,
+    "chgP": 0.11
    }
   },
   "vix": {
-   "price": 23.96,
-   "chg": 0.71,
-   "chgP": 3.05
+   "price": 22.39,
+   "chg": -0.86,
+   "chgP": -3.7
   },
   "cheat_sheet": {
    "expert_below_low": {
@@ -3807,309 +3807,298 @@
      {
       "code": "MSFT",
       "name": "微軟",
-      "price": 439.91,
+      "price": 437.23,
       "low": 440,
       "analysts": 54,
-      "gap_pct": 0
+      "gap_pct": 0.6
      },
      {
       "code": "GOOGL",
       "name": "Alphabet",
-      "price": 268.85,
+      "price": 272.27,
       "low": 300,
       "analysts": 55,
-      "gap_pct": 11.6
+      "gap_pct": 10.2
+     },
+     {
+      "code": "META",
+      "name": "Meta",
+      "price": 678.22,
+      "low": 685,
+      "analysts": 59,
+      "gap_pct": 1
      },
      {
       "code": "NVDA",
       "name": "輝達",
-      "price": 127.53,
+      "price": 128.26,
       "low": 135,
       "analysts": 58,
-      "gap_pct": 5.9
+      "gap_pct": 5.3
      },
      {
       "code": "AMD",
       "name": "超微",
-      "price": 420.28,
+      "price": 428.83,
       "low": 500,
       "analysts": 49,
-      "gap_pct": 19
+      "gap_pct": 16.6
      },
      {
       "code": "ANET",
       "name": "Arista網路",
-      "price": 189.56,
+      "price": 195.8,
       "low": 201.73,
       "analysts": 29,
-      "gap_pct": 6.4
-     },
-     {
-      "code": "CRM",
-      "name": "Salesforce",
-      "price": 164.55,
-      "low": 165,
-      "analysts": 52,
-      "gap_pct": 0.3
+      "gap_pct": 3
      },
      {
       "code": "DELL",
       "name": "戴爾",
-      "price": 300.8,
+      "price": 312.23,
       "low": 325,
       "analysts": 25,
-      "gap_pct": 8
+      "gap_pct": 4.1
      }
     ]
    },
    "trust_megacaps": {
     "index": "NASDAQ 100 (^NDX)",
-    "price": 26312.8,
+    "price": 26538,
     "ma": [
      {
       "period": 5,
-      "ma": 26458.2,
-      "broken": true
+      "ma": 26474.9,
+      "broken": false
      },
      {
       "period": 10,
-      "ma": 26875.4,
+      "ma": 26822.7,
       "broken": true
      },
      {
       "period": 20,
-      "ma": 26764.6,
+      "ma": 26694.4,
       "broken": true
      }
     ],
-    "broken_count": 3
+    "broken_count": 2
    }
   },
   "analyst_targets": [
    {
     "code": "NOW",
     "name": "ServiceNow",
-    "price": 75.55,
+    "price": 77.89,
     "target_mean": 152.61,
     "high": 266,
     "low": 72,
     "analysts": 46,
     "rating": "strong_buy",
-    "upside_pct": 102
-   },
-   {
-    "code": "MU",
-    "name": "美光",
-    "price": 756.75,
-    "target_mean": 1417.91,
-    "high": 3000,
-    "low": 361,
-    "analysts": 45,
-    "rating": "strong_buy",
-    "upside_pct": 87.4
+    "upside_pct": 95.9
    },
    {
     "code": "NVDA",
     "name": "輝達",
-    "price": 127.53,
+    "price": 128.26,
     "target_mean": 232.59,
     "high": 350,
     "low": 135,
     "analysts": 58,
     "rating": "buy",
-    "upside_pct": 82.4
+    "upside_pct": 81.3
+   },
+   {
+    "code": "MU",
+    "name": "美光",
+    "price": 786.66,
+    "target_mean": 1417.91,
+    "high": 3000,
+    "low": 361,
+    "analysts": 45,
+    "rating": "strong_buy",
+    "upside_pct": 80.2
    },
    {
     "code": "DELL",
     "name": "戴爾",
-    "price": 300.8,
+    "price": 312.23,
     "target_mean": 477.24,
     "high": 700,
     "low": 325,
     "analysts": 25,
     "rating": "buy",
-    "upside_pct": 58.7
+    "upside_pct": 52.8
    },
    {
     "code": "AMD",
     "name": "超微",
-    "price": 420.28,
+    "price": 428.83,
     "target_mean": 646.19,
     "high": 1250,
     "low": 500,
     "analysts": 49,
     "rating": "strong_buy",
-    "upside_pct": 53.8
+    "upside_pct": 50.7
    },
    {
     "code": "CRM",
     "name": "Salesforce",
-    "price": 164.55,
+    "price": 167.04,
     "target_mean": 250.41,
     "high": 475,
     "low": 165,
     "analysts": 52,
     "rating": "buy",
-    "upside_pct": 52.2
+    "upside_pct": 49.9
    },
    {
     "code": "RIVN",
     "name": "Rivian",
-    "price": 11.98,
+    "price": 12.06,
     "target_mean": 17.79,
     "high": 25,
     "low": 10,
     "analysts": 26,
     "rating": "buy",
-    "upside_pct": 48.5
-   },
-   {
-    "code": "GOOGL",
-    "name": "Alphabet",
-    "price": 268.85,
-    "target_mean": 392.16,
-    "high": 500,
-    "low": 300,
-    "analysts": 55,
-    "rating": "strong_buy",
-    "upside_pct": 45.9
+    "upside_pct": 47.5
    },
    {
     "code": "MSFT",
     "name": "微軟",
-    "price": 439.91,
+    "price": 437.23,
     "target_mean": 636.55,
     "high": 870,
     "low": 440,
     "analysts": 54,
     "rating": "strong_buy",
-    "upside_pct": 44.7
+    "upside_pct": 45.6
    },
    {
-    "code": "AVGO",
-    "name": "博通",
-    "price": 350.8,
-    "target_mean": 503.98,
-    "high": 690,
-    "low": 350,
-    "analysts": 47,
+    "code": "GOOGL",
+    "name": "Alphabet",
+    "price": 272.27,
+    "target_mean": 392.16,
+    "high": 500,
+    "low": 300,
+    "analysts": 55,
     "rating": "strong_buy",
-    "upside_pct": 43.7
+    "upside_pct": 44
    },
    {
     "code": "NFLX",
     "name": "Netflix",
-    "price": 61.89,
+    "price": 59.53,
     "target_mean": 83.81,
     "high": 126,
     "low": 57,
     "analysts": 44,
     "rating": "buy",
-    "upside_pct": 35.4
+    "upside_pct": 40.8
    },
    {
-    "code": "ANET",
-    "name": "Arista網路",
-    "price": 189.56,
-    "target_mean": 249.3,
-    "high": 305,
-    "low": 201.73,
-    "analysts": 29,
+    "code": "AVGO",
+    "name": "博通",
+    "price": 361.8,
+    "target_mean": 503.98,
+    "high": 690,
+    "low": 350,
+    "analysts": 47,
     "rating": "strong_buy",
-    "upside_pct": 31.5
+    "upside_pct": 39.3
    },
    {
     "code": "AMZN",
     "name": "亞馬遜",
-    "price": 252.39,
+    "price": 255.07,
     "target_mean": 326.65,
     "high": 405,
     "low": 230,
     "analysts": 61,
     "rating": "strong_buy",
-    "upside_pct": 29.4
+    "upside_pct": 28.1
+   },
+   {
+    "code": "ANET",
+    "name": "Arista網路",
+    "price": 195.8,
+    "target_mean": 249.3,
+    "high": 305,
+    "low": 201.73,
+    "analysts": 29,
+    "rating": "strong_buy",
+    "upside_pct": 27.3
    },
    {
     "code": "INTU",
     "name": "Intuit",
-    "price": 277.49,
+    "price": 280.84,
     "target_mean": 356.21,
     "high": 670,
     "low": 270,
     "analysts": 32,
     "rating": "buy",
-    "upside_pct": 28.4
+    "upside_pct": 26.8
    },
    {
     "code": "SNAP",
     "name": "Snap",
-    "price": 5.41,
+    "price": 5.52,
     "target_mean": 6.88,
     "high": 15,
     "low": 4.5,
     "analysts": 36,
     "rating": "hold",
-    "upside_pct": 27.2
+    "upside_pct": 24.6
    },
    {
     "code": "META",
     "name": "Meta",
-    "price": 687.34,
+    "price": 678.22,
     "target_mean": 842.92,
     "high": 1050,
     "low": 685,
     "analysts": 59,
     "rating": "strong_buy",
-    "upside_pct": 22.6
+    "upside_pct": 24.3
    },
    {
     "code": "ISRG",
     "name": "直覺外科",
-    "price": 402.67,
+    "price": 415.51,
     "target_mean": 487.72,
     "high": 685,
     "low": 324,
     "analysts": 31,
     "rating": "buy",
-    "upside_pct": 21.1
-   },
-   {
-    "code": "TSLA",
-    "name": "特斯拉",
-    "price": 349.17,
-    "target_mean": 406.72,
-    "high": 600,
-    "low": 128.11,
-    "analysts": 43,
-    "rating": "buy",
-    "upside_pct": 16.5
+    "upside_pct": 17.4
    },
    {
     "code": "ADBE",
     "name": "Adobe",
-    "price": 207.89,
+    "price": 208.16,
     "target_mean": 233.03,
     "high": 360,
     "low": 140,
     "analysts": 33,
     "rating": "hold",
-    "upside_pct": 12.1
+    "upside_pct": 11.9
    },
    {
-    "code": "CRWD",
-    "name": "CrowdStrike",
-    "price": 231.4,
-    "target_mean": 256.24,
-    "high": 320,
-    "low": 174,
-    "analysts": 48,
+    "code": "TSLA",
+    "name": "特斯拉",
+    "price": 364.95,
+    "target_mean": 406.72,
+    "high": 600,
+    "low": 128.11,
+    "analysts": 43,
     "rating": "buy",
-    "upside_pct": 10.7
+    "upside_pct": 11.4
    },
    {
     "code": "LLY",
     "name": "禮來",
-    "price": 1374.86,
+    "price": 1375.41,
     "target_mean": 1509.59,
     "high": 1750,
     "low": 940,
@@ -4118,59 +4107,70 @@
     "upside_pct": 9.8
    },
    {
+    "code": "CRWD",
+    "name": "CrowdStrike",
+    "price": 234.31,
+    "target_mean": 256.24,
+    "high": 320,
+    "low": 174,
+    "analysts": 48,
+    "rating": "buy",
+    "upside_pct": 9.4
+   },
+   {
+    "code": "COST",
+    "name": "好市多",
+    "price": 1041.93,
+    "target_mean": 1114.39,
+    "high": 1315,
+    "low": 770,
+    "analysts": 36,
+    "rating": "buy",
+    "upside_pct": 7
+   },
+   {
     "code": "V",
     "name": "Visa",
-    "price": 429.4,
+    "price": 430.51,
     "target_mean": 458.29,
     "high": 500,
     "low": 358,
     "analysts": 38,
     "rating": "strong_buy",
-    "upside_pct": 6.7
-   },
-   {
-    "code": "COST",
-    "name": "好市多",
-    "price": 1048.88,
-    "target_mean": 1109.06,
-    "high": 1315,
-    "low": 770,
-    "analysts": 36,
-    "rating": "buy",
-    "upside_pct": 5.7
+    "upside_pct": 6.5
    },
    {
     "code": "AAPL",
     "name": "蘋果",
-    "price": 338.65,
+    "price": 337.46,
     "target_mean": 349.41,
     "high": 425,
     "low": 250,
     "analysts": 38,
     "rating": "buy",
-    "upside_pct": 3.2
+    "upside_pct": 3.5
    },
    {
     "code": "DIS",
     "name": "迪士尼",
-    "price": 131.7,
+    "price": 132.77,
     "target_mean": 135.21,
     "high": 170,
     "low": 86,
     "analysts": 32,
     "rating": "buy",
-    "upside_pct": 2.7
+    "upside_pct": 1.8
    },
    {
     "code": "PANW",
     "name": "Palo Alto",
-    "price": 439.82,
+    "price": 446.11,
     "target_mean": 419.94,
     "high": 525,
     "low": 190,
     "analysts": 52,
     "rating": "buy",
-    "upside_pct": -4.5
+    "upside_pct": -5.9
    }
   ]
  }
