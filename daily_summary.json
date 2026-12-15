@@ -1,12 +1,12 @@
 {
  "_readme": "給排程／自動化讀的精簡摘要。網頁上看得到的分析在這裡都已算好，不需要跑瀏覽器。由 build_daily_summary.js 在 GitHub Actions 中產生。",
- "generated_at": "2026-12-15T10:21:01.072Z",
+ "generated_at": "2026-12-15T10:40:27.149Z",
  "source": "https://github.com/abcdefgpeter123-ctrl/stock",
  "tw": {
-  "updated_at": "2026/12/15 15:48",
+  "updated_at": "2026/12/15 18:40",
   "prices_date": "2026/12/15",
   "market_summary": "今日加權指數大跌 -2.50%，收 36,102 點（-926），外資賣超 90 億，三大法人合計賣超 299 億，籌碼略顯鬆動。 題材面以電信（+1.3%）、被動元件（+0.8%）、半導體設備（+0.1%）表現較強；液冷散熱（-5.6%）、伺服器機構件（-5.0%）、ABF載板（-4.9%）相對落後。 留意 京元電(2449) -5.0%、旺矽(6223) -5.7% 等個股壓力。 法人持續調節，短線需注意支撐能否守穩，建議控管部位風險。",
-  "weekly_summary": "本週加權指數收跌 -2.50%，收 36,102 點，市場偏弱整理。 題材面以網通（平均+5.0%）表現最佳；光通訊（-17.1%）、ABF載板（-13.8%）相對落後。外資本週賣超 90 億。 本週個股亮點為台灣大(3045)（+6.1%）、智邦(2345)（+5.0%）、中華電(2412)（+4.9%）、啟碁(6285)（+4.7%）、兆豐金(2886)（+3.3%）；跌幅較深者有臻鼎-KY(4958)（-26.4%）、精材(3374)（-22.4%）、金像電(2368)（-20.8%）、南亞(1303)（-20.1%）、愛普(6531)（-18.5%）。",
+  "weekly_summary": "本週加權指數收跌 -2.50%，收 36,102 點，市場偏弱整理。 題材面以網通（平均+5.0%）表現最佳；光通訊（-17.1%）、ABF載板（-13.8%）相對落後。外資本週賣超 90 億。 本週個股亮點為力旺(3529)（+9.0%）、台灣大(3045)（+6.1%）、智邦(2345)（+5.0%）、中華電(2412)（+4.9%）、啟碁(6285)（+4.7%）；跌幅較深者有臻鼎-KY(4958)（-26.4%）、精材(3374)（-22.4%）、金像電(2368)（-20.8%）、南亞(1303)（-20.1%）、愛普(6531)（-18.5%）。",
   "index": {
    "price": 36102.06,
    "chg": -926.11,
@@ -19,20 +19,20 @@
    "trust": -21399049116,
    "dealer": 533154576,
    "date": "2026/12/15",
-   "turnover": 622553203688,
-   "foreignPct": -1.44,
-   "trustPct": -3.44,
-   "dealerPct": 0.09
+   "turnover": 628025862366,
+   "foreignPct": -1.43,
+   "trustPct": -3.41,
+   "dealerPct": 0.08
   },
   "vix": {
-   "price": 24.61,
-   "chg": 1.36,
-   "chgP": 5.85
+   "price": 23.93,
+   "chg": -0.68,
+   "chgP": -2.76
   },
   "usdtwd": {
-   "price": 33.14,
-   "chg": 0.096,
-   "chgP": 0.29
+   "price": 33.101,
+   "chg": 0.057,
+   "chgP": 0.17
   },
   "margin": {
    "balance_today": 8468589,
@@ -275,42 +275,42 @@
    "2449": {
     "name": "京元電",
     "changeP": -5.03,
-    "reason": "今日大跌 -5.0%，近30日已跌40% / 外資近5日買超 372.7 億 / 下跌趨勢留意支撐"
+    "reason": "今日大跌 -5.0%，近30日已跌40% / 外資近5日賣超 148.1 億 / 下跌趨勢留意支撐"
    },
    "2885": {
     "name": "元大金",
     "changeP": -5.17,
-    "reason": "今日大跌 -5.2%，近30日已跌20% / 外資近5日賣超 920.9 億 / 下跌趨勢留意支撐"
+    "reason": "今日大跌 -5.2%，近30日已跌20% / 外資近5日賣超 1010.1 億 / 下跌趨勢留意支撐"
    },
    "3017": {
     "name": "奇鋐",
     "changeP": -5.57,
-    "reason": "今日大跌 -5.6%，近30日已跌25% / 外資近5日買超 4.9 億 / 下跌趨勢留意支撐"
+    "reason": "今日大跌 -5.6%，近30日已跌25% / 外資近5日買超 76.6 億 / 下跌趨勢留意支撐"
    },
    "3037": {
     "name": "欣興",
     "changeP": -6.78,
-    "reason": "今日大跌 -6.8%，近30日已跌38% / 外資近5日買超 302.1 億 / 下跌趨勢留意支撐"
+    "reason": "今日大跌 -6.8%，近30日已跌38% / 外資近5日買超 387.4 億 / 下跌趨勢留意支撐"
    },
    "3374": {
     "name": "精材",
     "changeP": -6.83,
-    "reason": "今日大跌 -6.8%，近30日已跌43% / 外資近5日買超 223.2 億 / 下跌趨勢留意支撐"
+    "reason": "今日大跌 -6.8%，近30日已跌43% / 外資近5日買超 422.9 億 / 下跌趨勢留意支撐"
    },
    "6223": {
     "name": "旺矽",
     "changeP": -5.73,
-    "reason": "今日大跌 -5.7%，近30日已跌12% / 外資近5日買超 11.4 億 / 下跌趨勢留意支撐"
+    "reason": "今日大跌 -5.7%，近30日已跌12% / 外資近5日買超 24.5 億 / 下跌趨勢留意支撐"
    },
    "6442": {
     "name": "光聖",
     "changeP": -5.06,
-    "reason": "今日大跌 -5.1%，近30日已跌28% / 外資近5日買超 77.0 億 / 下跌趨勢留意支撐"
+    "reason": "今日大跌 -5.1%，近30日已跌28% / 外資近5日買超 76.3 億 / 下跌趨勢留意支撐"
    },
    "8996": {
     "name": "高力",
     "changeP": -5.58,
-    "reason": "今日大跌 -5.6%，近30日已跌19% / 外資近5日賣超 43.6 億 / 下跌趨勢留意支撐"
+    "reason": "今日大跌 -5.6%，近30日已跌19% / 外資近5日賣超 1.1 億 / 下跌趨勢留意支撐"
    }
   },
   "cheat_sheet": {
@@ -1900,9 +1900,9 @@
     "above_ma20": false,
     "above_ma60": false,
     "inst": {
-     "foreign": -2501,
-     "trust": -58.7,
-     "dealer": 235.1
+     "foreign": -2318.6,
+     "trust": -154.7,
+     "dealer": 319.4
     },
     "foreign_holding_pct": {
      "shares": 25932364970,
@@ -1922,9 +1922,9 @@
     "above_ma20": false,
     "above_ma60": false,
     "inst": {
-     "foreign": 766.9,
-     "trust": -39.9,
-     "dealer": 445.7
+     "foreign": -74.2,
+     "trust": -366.9,
+     "dealer": 231.5
     },
     "foreign_holding_pct": {
      "shares": 12569520480,
@@ -1944,9 +1944,9 @@
     "above_ma20": false,
     "above_ma60": false,
     "inst": {
-     "foreign": 296.2,
-     "trust": 213.6,
-     "dealer": -0.4
+     "foreign": -58.3,
+     "trust": 573.1,
+     "dealer": -8.9
     },
     "foreign_holding_pct": null
    },
@@ -1963,8 +1963,8 @@
     "above_ma20": false,
     "above_ma60": false,
     "inst": {
-     "foreign": -5.6,
-     "trust": 0.2,
+     "foreign": -23.7,
+     "trust": 0.1,
      "dealer": -3.8
     },
     "foreign_holding_pct": {
@@ -1985,9 +1985,9 @@
     "above_ma20": false,
     "above_ma60": false,
     "inst": {
-     "foreign": -164.2,
-     "trust": -177.2,
-     "dealer": 36.4
+     "foreign": -110.4,
+     "trust": -254.1,
+     "dealer": 52.3
     },
     "foreign_holding_pct": {
      "shares": 1604923907,
@@ -2007,9 +2007,9 @@
     "above_ma20": true,
     "above_ma60": true,
     "inst": {
-     "foreign": 52.2,
-     "trust": 36.7,
-     "dealer": -7.5
+     "foreign": 65.8,
+     "trust": 32.4,
+     "dealer": -5.7
     },
     "foreign_holding_pct": {
      "shares": 86383514,
@@ -2029,9 +2029,9 @@
     "above_ma20": false,
     "above_ma60": false,
     "inst": {
-     "foreign": -18.1,
-     "trust": 37.5,
-     "dealer": 10.4
+     "foreign": -57,
+     "trust": 38.3,
+     "dealer": 19.2
     },
     "foreign_holding_pct": {
      "shares": 611511469,
@@ -2051,9 +2051,9 @@
     "above_ma20": false,
     "above_ma60": false,
     "inst": {
-     "foreign": 188.1,
-     "trust": -326.1,
-     "dealer": 16.5
+     "foreign": 473.6,
+     "trust": -647,
+     "dealer": 29.8
     },
     "foreign_holding_pct": {
      "shares": 515512641,
@@ -2073,9 +2073,9 @@
     "above_ma20": true,
     "above_ma60": false,
     "inst": {
-     "foreign": -39.6,
-     "trust": 60.6,
-     "dealer": -8.5
+     "foreign": -3.5,
+     "trust": 46.8,
+     "dealer": -9.1
     },
     "foreign_holding_pct": {
      "shares": 134011911,
@@ -2095,9 +2095,9 @@
     "above_ma20": false,
     "above_ma60": false,
     "inst": {
-     "foreign": -260.3,
-     "trust": -327.6,
-     "dealer": 130.4
+     "foreign": -69.6,
+     "trust": -457.7,
+     "dealer": 86.5
     },
     "foreign_holding_pct": {
      "shares": 4488089243,
@@ -2117,9 +2117,9 @@
     "above_ma20": false,
     "above_ma60": false,
     "inst": {
-     "foreign": 372.7,
-     "trust": -78.1,
-     "dealer": 77.5
+     "foreign": -148.1,
+     "trust": -104.8,
+     "dealer": 59.2
     },
     "foreign_holding_pct": {
      "shares": 1283882318,
@@ -2139,9 +2139,9 @@
     "above_ma20": false,
     "above_ma60": false,
     "inst": {
-     "foreign": 11.4,
-     "trust": 6.9,
-     "dealer": -0.6
+     "foreign": 24.5,
+     "trust": -8.9,
+     "dealer": 0.9
     },
     "foreign_holding_pct": null
    },
@@ -2158,9 +2158,9 @@
     "above_ma20": false,
     "above_ma60": false,
     "inst": {
-     "foreign": 429.8,
-     "trust": -158.3,
-     "dealer": 8.3
+     "foreign": 213,
+     "trust": -103.7,
+     "dealer": -8.1
     },
     "foreign_holding_pct": {
      "shares": 759146634,
@@ -2180,9 +2180,9 @@
     "above_ma20": false,
     "above_ma60": false,
     "inst": {
-     "foreign": 223.2,
-     "trust": -19.3,
-     "dealer": -30.7
+     "foreign": 422.9,
+     "trust": -16.7,
+     "dealer": -30.5
     },
     "foreign_holding_pct": null
    },
@@ -2199,9 +2199,9 @@
     "above_ma20": false,
     "above_ma60": false,
     "inst": {
-     "foreign": -926.2,
-     "trust": 79.4,
-     "dealer": -232.6
+     "foreign": -416.8,
+     "trust": 91.8,
+     "dealer": 432.1
     },
     "foreign_holding_pct": {
      "shares": 4720490802,
@@ -2221,9 +2221,9 @@
     "above_ma20": false,
     "above_ma60": false,
     "inst": {
-     "foreign": -343.8,
-     "trust": -365,
-     "dealer": 11.8
+     "foreign": -17.5,
+     "trust": -390.7,
+     "dealer": 89.7
     },
     "foreign_holding_pct": {
      "shares": 3098627894,
@@ -2243,9 +2243,9 @@
     "above_ma20": false,
     "above_ma60": false,
     "inst": {
-     "foreign": 102.1,
-     "trust": -93.6,
-     "dealer": -2.4
+     "foreign": 240,
+     "trust": -134.5,
+     "dealer": -24.1
     },
     "foreign_holding_pct": null
    },
@@ -2262,9 +2262,9 @@
     "above_ma20": false,
     "above_ma60": false,
     "inst": {
-     "foreign": -15.9,
-     "trust": 0.8,
-     "dealer": 148.7
+     "foreign": -66.9,
+     "trust": 0.5,
+     "dealer": 168.1
     },
     "foreign_holding_pct": null
    },
@@ -2281,9 +2281,9 @@
     "above_ma20": true,
     "above_ma60": false,
     "inst": {
-     "foreign": -1340.1,
-     "trust": 803,
-     "dealer": -46.5
+     "foreign": -1164.4,
+     "trust": 962.4,
+     "dealer": -86.1
     },
     "foreign_holding_pct": null
    },
@@ -2300,9 +2300,9 @@
     "above_ma20": false,
     "above_ma60": false,
     "inst": {
-     "foreign": -30.6,
-     "trust": 120.8,
-     "dealer": -38.9
+     "foreign": 35.4,
+     "trust": 41.7,
+     "dealer": -33.9
     },
     "foreign_holding_pct": {
      "shares": 184905918,
@@ -2322,9 +2322,9 @@
     "above_ma20": false,
     "above_ma60": false,
     "inst": {
-     "foreign": 78.6,
-     "trust": -0.4,
-     "dealer": -2.5
+     "foreign": 80.4,
+     "trust": -7.9,
+     "dealer": -5.1
     },
     "foreign_holding_pct": null
    },
@@ -2341,9 +2341,9 @@
     "above_ma20": false,
     "above_ma60": false,
     "inst": {
-     "foreign": 77,
-     "trust": -58.7,
-     "dealer": -5.3
+     "foreign": 76.3,
+     "trust": -60.3,
+     "dealer": -4.4
     },
     "foreign_holding_pct": {
      "shares": 81862552,
@@ -2363,9 +2363,9 @@
     "above_ma20": false,
     "above_ma60": false,
     "inst": {
-     "foreign": 179.2,
-     "trust": -243.4,
-     "dealer": 0.6
+     "foreign": 171.8,
+     "trust": -244.3,
+     "dealer": -1.6
     },
     "foreign_holding_pct": {
      "shares": 190586698,
@@ -2385,9 +2385,9 @@
     "above_ma20": false,
     "above_ma60": false,
     "inst": {
-     "foreign": -27.5,
+     "foreign": -29,
      "trust": 0,
-     "dealer": -2
+     "dealer": -1.7
     },
     "foreign_holding_pct": {
      "shares": 80346080,
@@ -2407,9 +2407,9 @@
     "above_ma20": false,
     "above_ma60": false,
     "inst": {
-     "foreign": -35,
-     "trust": 24.2,
-     "dealer": -4.3
+     "foreign": 25.6,
+     "trust": 5.9,
+     "dealer": -3.9
     },
     "foreign_holding_pct": {
      "shares": 358321114,
@@ -2429,9 +2429,9 @@
     "above_ma20": false,
     "above_ma60": false,
     "inst": {
-     "foreign": 302.1,
-     "trust": -750.2,
-     "dealer": 57.5
+     "foreign": 387.4,
+     "trust": -629.8,
+     "dealer": 11.5
     },
     "foreign_holding_pct": {
      "shares": 1643873216,
@@ -2451,9 +2451,9 @@
     "above_ma20": false,
     "above_ma60": false,
     "inst": {
-     "foreign": 240.4,
-     "trust": 265.2,
-     "dealer": 116.1
+     "foreign": 86,
+     "trust": 258.5,
+     "dealer": 193.1
     },
     "foreign_holding_pct": {
      "shares": 4107627432,
@@ -2473,9 +2473,9 @@
     "above_ma20": false,
     "above_ma60": false,
     "inst": {
-     "foreign": 165.2,
-     "trust": -20.1,
-     "dealer": -40.6
+     "foreign": 200.1,
+     "trust": -25.4,
+     "dealer": -39.7
     },
     "foreign_holding_pct": {
      "shares": 560199772,
@@ -2495,9 +2495,9 @@
     "above_ma20": false,
     "above_ma60": false,
     "inst": {
-     "foreign": 201.2,
-     "trust": -31.2,
-     "dealer": 58.9
+     "foreign": -245.4,
+     "trust": 32.9,
+     "dealer": 83.4
     },
     "foreign_holding_pct": {
      "shares": 3587475066,
@@ -2517,9 +2517,9 @@
     "above_ma20": false,
     "above_ma60": false,
     "inst": {
-     "foreign": 307.4,
-     "trust": -30.6,
-     "dealer": 11.4
+     "foreign": 305.3,
+     "trust": -18.1,
+     "dealer": 3.7
     },
     "foreign_holding_pct": {
      "shares": 719888886,
@@ -2539,9 +2539,9 @@
     "above_ma20": false,
     "above_ma60": false,
     "inst": {
-     "foreign": 240.4,
-     "trust": 1.2,
-     "dealer": -259
+     "foreign": 888.4,
+     "trust": -774.2,
+     "dealer": -325.8
     },
     "foreign_holding_pct": {
      "shares": 3429842250,
@@ -2561,9 +2561,9 @@
     "above_ma20": false,
     "above_ma60": false,
     "inst": {
-     "foreign": -232.5,
-     "trust": 288.7,
-     "dealer": 19.8
+     "foreign": -271.2,
+     "trust": 334.3,
+     "dealer": 41.4
     },
     "foreign_holding_pct": {
      "shares": 742760280,
@@ -2583,9 +2583,9 @@
     "above_ma20": false,
     "above_ma60": false,
     "inst": {
-     "foreign": -1699.8,
-     "trust": -1.7,
-     "dealer": 58
+     "foreign": -2862.8,
+     "trust": -2.5,
+     "dealer": 87.3
     },
     "foreign_holding_pct": {
      "shares": 4407146625,
@@ -2605,9 +2605,9 @@
     "above_ma20": false,
     "above_ma60": false,
     "inst": {
-     "foreign": -182,
-     "trust": -548,
-     "dealer": 19.2
+     "foreign": -66.2,
+     "trust": -530.6,
+     "dealer": -23.1
     },
     "foreign_holding_pct": {
      "shares": 2597543329,
@@ -2627,9 +2627,9 @@
     "above_ma20": false,
     "above_ma60": false,
     "inst": {
-     "foreign": 532.7,
-     "trust": -127.6,
-     "dealer": 133.8
+     "foreign": 189.1,
+     "trust": -277.3,
+     "dealer": 136.1
     },
     "foreign_holding_pct": {
      "shares": 14028648626,
@@ -2649,9 +2649,9 @@
     "above_ma20": false,
     "above_ma60": false,
     "inst": {
-     "foreign": 86.1,
-     "trust": 51.6,
-     "dealer": 60
+     "foreign": 7.8,
+     "trust": 21.9,
+     "dealer": 74.7
     },
     "foreign_holding_pct": {
      "shares": 2276107763,
@@ -2671,9 +2671,9 @@
     "above_ma20": false,
     "above_ma60": false,
     "inst": {
-     "foreign": 23.4,
-     "trust": -13.2,
-     "dealer": 6
+     "foreign": 45.8,
+     "trust": -23.5,
+     "dealer": 7.1
     },
     "foreign_holding_pct": {
      "shares": 95297072,
@@ -2693,9 +2693,9 @@
     "above_ma20": false,
     "above_ma60": false,
     "inst": {
-     "foreign": 33.7,
-     "trust": -29.3,
-     "dealer": -1.2
+     "foreign": 42.2,
+     "trust": -29.4,
+     "dealer": -1.9
     },
     "foreign_holding_pct": {
      "shares": 125601946,
@@ -2715,9 +2715,9 @@
     "above_ma20": false,
     "above_ma60": false,
     "inst": {
-     "foreign": 4.9,
-     "trust": -27.6,
-     "dealer": 7.4
+     "foreign": 76.6,
+     "trust": -95.5,
+     "dealer": 5.1
     },
     "foreign_holding_pct": {
      "shares": 392543007,
@@ -2737,9 +2737,9 @@
     "above_ma20": false,
     "above_ma60": false,
     "inst": {
-     "foreign": -43.6,
-     "trust": 47,
-     "dealer": 2.1
+     "foreign": -1.1,
+     "trust": 19.2,
+     "dealer": 4.6
     },
     "foreign_holding_pct": {
      "shares": 93387429,
@@ -2759,9 +2759,9 @@
     "above_ma20": true,
     "above_ma60": false,
     "inst": {
-     "foreign": -63.1,
-     "trust": 124.2,
-     "dealer": -4.7
+     "foreign": -121,
+     "trust": 133.8,
+     "dealer": -4.5
     },
     "foreign_holding_pct": {
      "shares": 147203558,
@@ -2781,9 +2781,9 @@
     "above_ma20": true,
     "above_ma60": false,
     "inst": {
-     "foreign": -695,
-     "trust": 700.7,
-     "dealer": -15
+     "foreign": -735.1,
+     "trust": 698.1,
+     "dealer": -10.1
     },
     "foreign_holding_pct": {
      "shares": 561117897,
@@ -2803,9 +2803,9 @@
     "above_ma20": false,
     "above_ma60": false,
     "inst": {
-     "foreign": 15.4,
+     "foreign": -12,
      "trust": 0,
-     "dealer": -11.9
+     "dealer": -15.8
     },
     "foreign_holding_pct": {
      "shares": 451706232,
@@ -2825,9 +2825,9 @@
     "above_ma20": false,
     "above_ma60": false,
     "inst": {
-     "foreign": -121.6,
-     "trust": -18.7,
-     "dealer": -424.2
+     "foreign": -1167.4,
+     "trust": -32,
+     "dealer": -447.5
     },
     "foreign_holding_pct": {
      "shares": 7989197337,
@@ -2847,9 +2847,9 @@
     "above_ma20": false,
     "above_ma60": false,
     "inst": {
-     "foreign": -551,
-     "trust": -15.4,
-     "dealer": -360.3
+     "foreign": -582.6,
+     "trust": -62.4,
+     "dealer": -313
     },
     "foreign_holding_pct": {
      "shares": 7547098972,
@@ -2869,9 +2869,9 @@
     "above_ma20": false,
     "above_ma60": false,
     "inst": {
-     "foreign": -877.8,
-     "trust": 522.2,
-     "dealer": 42.7
+     "foreign": -1219.8,
+     "trust": 831.5,
+     "dealer": 78.2
     },
     "foreign_holding_pct": {
      "shares": 2165042996,
@@ -2891,9 +2891,9 @@
     "above_ma20": false,
     "above_ma60": false,
     "inst": {
-     "foreign": 643.3,
-     "trust": -379.2,
-     "dealer": -75
+     "foreign": 665.8,
+     "trust": -554.3,
+     "dealer": -91.2
     },
     "foreign_holding_pct": {
      "shares": 3492104270,
@@ -2913,9 +2913,9 @@
     "above_ma20": false,
     "above_ma60": false,
     "inst": {
-     "foreign": 2875.4,
-     "trust": -4240.6,
-     "dealer": 105.9
+     "foreign": 4413.8,
+     "trust": -6436.9,
+     "dealer": 172
     },
     "foreign_holding_pct": {
      "shares": 5400444335,
@@ -2935,9 +2935,9 @@
     "above_ma20": false,
     "above_ma60": true,
     "inst": {
-     "foreign": -1075.7,
-     "trust": 2240.3,
-     "dealer": -16.1
+     "foreign": -934.3,
+     "trust": 2211.3,
+     "dealer": -26.5
     },
     "foreign_holding_pct": {
      "shares": 6117941273,
@@ -2957,9 +2957,9 @@
     "above_ma20": false,
     "above_ma60": false,
     "inst": {
-     "foreign": 347.2,
-     "trust": -7,
-     "dealer": -128.5
+     "foreign": -479.8,
+     "trust": -52.2,
+     "dealer": -167.7
     },
     "foreign_holding_pct": {
      "shares": 15734860997,
@@ -2979,9 +2979,9 @@
     "above_ma20": false,
     "above_ma60": false,
     "inst": {
-     "foreign": 2189,
-     "trust": -2357,
-     "dealer": -90.1
+     "foreign": 3119.4,
+     "trust": -3426.8,
+     "dealer": -91
     },
     "foreign_holding_pct": {
      "shares": 9525959652,
@@ -3001,9 +3001,9 @@
     "above_ma20": false,
     "above_ma60": false,
     "inst": {
-     "foreign": -2156.3,
-     "trust": -6.1,
-     "dealer": 57.5
+     "foreign": -1975.2,
+     "trust": -731.8,
+     "dealer": 180
     },
     "foreign_holding_pct": {
      "shares": 7523181742,
@@ -3023,9 +3023,9 @@
     "above_ma20": false,
     "above_ma60": false,
     "inst": {
-     "foreign": 2887.2,
-     "trust": -4358.4,
-     "dealer": -81.7
+     "foreign": 2968.4,
+     "trust": -5171.3,
+     "dealer": -75.8
     },
     "foreign_holding_pct": {
      "shares": 6365740781,
@@ -3045,9 +3045,9 @@
     "above_ma20": true,
     "above_ma60": true,
     "inst": {
-     "foreign": 1695.3,
-     "trust": 237.9,
-     "dealer": 11.4
+     "foreign": 1518,
+     "trust": 352.7,
+     "dealer": 40.4
     },
     "foreign_holding_pct": {
      "shares": 7757446545,
@@ -3067,9 +3067,9 @@
     "above_ma20": true,
     "above_ma60": false,
     "inst": {
-     "foreign": 67,
-     "trust": -12.8,
-     "dealer": 109.4
+     "foreign": 73.1,
+     "trust": -17.7,
+     "dealer": 160
     },
     "foreign_holding_pct": {
      "shares": 3607705357,
@@ -3089,9 +3089,9 @@
     "above_ma20": false,
     "above_ma60": false,
     "inst": {
-     "foreign": -2006,
-     "trust": 1399.3,
-     "dealer": 127.3
+     "foreign": -1940.1,
+     "trust": 1369.8,
+     "dealer": 251.9
     },
     "foreign_holding_pct": {
      "shares": 14007364952,
@@ -3111,9 +3111,9 @@
     "above_ma20": false,
     "above_ma60": false,
     "inst": {
-     "foreign": -1020.3,
-     "trust": 808.2,
-     "dealer": 92.6
+     "foreign": -1529.9,
+     "trust": 829.3,
+     "dealer": 175.6
     },
     "foreign_holding_pct": {
      "shares": 14669210128,
@@ -3133,9 +3133,9 @@
     "above_ma20": false,
     "above_ma60": false,
     "inst": {
-     "foreign": -2586.4,
-     "trust": -345.5,
-     "dealer": 516.5
+     "foreign": -2883.8,
+     "trust": -1737.3,
+     "dealer": 875.4
     },
     "foreign_holding_pct": {
      "shares": 19675932806,
@@ -3155,9 +3155,9 @@
     "above_ma20": false,
     "above_ma60": false,
     "inst": {
-     "foreign": -920.9,
-     "trust": 303.4,
-     "dealer": 400.1
+     "foreign": -1010.1,
+     "trust": 201.3,
+     "dealer": 520.9
     },
     "foreign_holding_pct": {
      "shares": 14110832053,
@@ -3177,9 +3177,9 @@
     "above_ma20": false,
     "above_ma60": false,
     "inst": {
-     "foreign": 13.6,
-     "trust": 12.4,
-     "dealer": -1.7
+     "foreign": 29.4,
+     "trust": -8.4,
+     "dealer": 1.5
     },
     "foreign_holding_pct": {
      "shares": 131617842,
@@ -3199,9 +3199,9 @@
     "above_ma20": false,
     "above_ma60": false,
     "inst": {
-     "foreign": -23.8,
+     "foreign": -61.2,
      "trust": 0.1,
-     "dealer": -8.9
+     "dealer": -5
     },
     "foreign_holding_pct": {
      "shares": 279243901,
@@ -3221,9 +3221,9 @@
     "above_ma20": false,
     "above_ma60": false,
     "inst": {
-     "foreign": -455.4,
-     "trust": -128.3,
-     "dealer": 1.1
+     "foreign": -271.8,
+     "trust": -57.5,
+     "dealer": -20.8
     },
     "foreign_holding_pct": {
      "shares": 2063128462,
@@ -3243,9 +3243,9 @@
     "above_ma20": false,
     "above_ma60": false,
     "inst": {
-     "foreign": -266.4,
-     "trust": -0.2,
-     "dealer": -16.8
+     "foreign": -158.7,
+     "trust": -0.3,
+     "dealer": 18
     },
     "foreign_holding_pct": {
      "shares": 485204774,
@@ -3265,9 +3265,9 @@
     "above_ma20": false,
     "above_ma60": false,
     "inst": {
-     "foreign": 84,
-     "trust": -69,
-     "dealer": -3.5
+     "foreign": 90.5,
+     "trust": -88.1,
+     "dealer": -3.2
     },
     "foreign_holding_pct": {
      "shares": 164735137,
@@ -3540,10 +3540,34 @@
       "w": 2.24
      },
      {
+      "code": "5536",
+      "name": "聖暉",
+      "pct": -10.4,
+      "w": 0.9
+     },
+     {
       "code": "5469",
       "name": "瀚宇博",
       "pct": 8.3,
       "w": 0.86
+     },
+     {
+      "code": "6548",
+      "name": "長科",
+      "pct": 7.8,
+      "w": 0.94
+     },
+     {
+      "code": "3260",
+      "name": "威剛",
+      "pct": -7.4,
+      "w": 2.22
+     },
+     {
+      "code": "8069",
+      "name": "元太",
+      "pct": 7.3,
+      "w": 1.63
      },
      {
       "code": "2379",
@@ -3570,6 +3594,12 @@
       "w": 4
      },
      {
+      "code": "6121",
+      "name": "新普",
+      "pct": 4.7,
+      "w": 1.5
+     },
+     {
       "code": "2357",
       "name": "華碩",
       "pct": 4.6,
@@ -3586,6 +3616,12 @@
       "name": "緯創",
       "pct": 4.3,
       "w": 2.73
+     },
+     {
+      "code": "4966",
+      "name": "譜瑞-KY",
+      "pct": 4.2,
+      "w": 1.01
      },
      {
       "code": "2382",
@@ -3612,46 +3648,10 @@
       "w": 2.23
      },
      {
-      "code": "2303",
-      "name": "聯電",
-      "pct": 2.7,
-      "w": 1.2
-     },
-     {
-      "code": "2377",
-      "name": "微星",
-      "pct": 2.6,
-      "w": 2.33
-     },
-     {
-      "code": "2317",
-      "name": "鴻海",
-      "pct": 2.6,
-      "w": 1.78
-     },
-     {
-      "code": "3023",
-      "name": "信邦",
-      "pct": 2.4,
-      "w": 2.43
-     },
-     {
-      "code": "3706",
-      "name": "神達",
-      "pct": 2.3,
-      "w": 2.07
-     },
-     {
-      "code": "5347",
-      "name": "世界先進",
-      "pct": 2.3,
-      "w": 1.69
-     },
-     {
-      "code": "8112",
-      "name": "至上",
-      "pct": 1.9,
-      "w": 1.46
+      "code": "3227",
+      "name": "原相",
+      "pct": 2.8,
+      "w": 0.87
      }
     ]
    },
@@ -3664,6 +3664,12 @@
       "name": "旺矽",
       "pct": 6.1,
       "w": 2.11
+     },
+     {
+      "code": "3529",
+      "name": "力旺",
+      "pct": 5.8,
+      "w": 0.87
      },
      {
       "code": "2449",
@@ -3714,6 +3720,18 @@
       "w": 0.92
      },
      {
+      "code": "6147",
+      "name": "頎邦",
+      "pct": 4.2,
+      "w": 0.61
+     },
+     {
+      "code": "5274",
+      "name": "信驊",
+      "pct": 4,
+      "w": 2.92
+     },
+     {
       "code": "3081",
       "name": "聯亞",
       "pct": 4,
@@ -3760,34 +3778,11 @@
       "name": "南亞科",
       "pct": 2.9,
       "w": 1.7
-     },
-     {
-      "code": "2454",
-      "name": "聯發科",
-      "pct": 2.8,
-      "w": 11.67
-     },
-     {
-      "code": "3034",
-      "name": "聯詠",
-      "pct": 2.7,
-      "w": 1.86
-     },
-     {
-      "code": "6789",
-      "name": "采鈺",
-      "pct": 2.7,
-      "w": 0.22
      }
     ]
    }
   },
-  "warnings": [
-   {
-    "level": "warn",
-    "msg": "單日漲跌幅有 1 檔和歷史收盤對不上，題材回顧「一天」與漲跌家數可能有誤：0056 顯示 -2.74% 應為 -3.78%"
-   }
-  ]
+  "warnings": []
  },
  "us": {
   "updated_at": "2026/12/14 23:27",
