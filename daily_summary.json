@@ -1,6 +1,6 @@
 {
  "_readme": "給排程／自動化讀的精簡摘要。網頁上看得到的分析在這裡都已算好，不需要跑瀏覽器。由 build_daily_summary.js 在 GitHub Actions 中產生。",
- "generated_at": "2026-12-16T07:35:50.811Z",
+ "generated_at": "2026-12-16T10:12:14.820Z",
  "source": "https://github.com/abcdefgpeter123-ctrl/stock",
  "tw": {
   "updated_at": "2026/12/16 15:35",
@@ -3835,8 +3835,8 @@
   ]
  },
  "us": {
-  "updated_at": "2026/12/15 23:27",
-  "market_summary": "今日美股 S&P500 下跌 -1.30%，收 6,893 點（-91）；那斯達克 -0.87%，道瓊 -1.62%。VIX 25.4（+0.79），恐慌情緒升溫。 題材面以網路安全（+2.1%）、AI半導體（-0.0%）、消費電子（-0.8%）表現較強；金融消費（-2.5%）、企業軟體（-1.9%）、串流媒體（-1.6%）相對落後。 監控個股漲跌幅度溫和，無明顯異常波動。 市場避險情緒升高，短線需注意支撐能否守穩，建議控管部位風險。",
+  "updated_at": "2026/12/16 10:12",
+  "market_summary": "今日美股 S&P500 下跌 -1.30%，收 6,893 點（-91）；那斯達克 -0.87%，道瓊 -1.62%。VIX 24.4（-0.17），恐慌情緒緩解。 題材面以網路安全（+2.1%）、AI半導體（-0.0%）、消費電子（-0.8%）表現較強；金融消費（-2.5%）、企業軟體（-1.9%）、串流媒體（-1.6%）相對落後。 監控個股漲跌幅度溫和，無明顯異常波動。 市場避險情緒升高，短線需注意支撐能否守穩，建議控管部位風險。",
   "indices": {
    "sp500": {
     "price": 6893.46,
@@ -3855,13 +3855,13 @@
    }
   },
   "vix": {
-   "price": 25.4,
-   "chg": 0.79,
-   "chgP": 3.21
+   "price": 24.44,
+   "chg": -0.17,
+   "chgP": -0.69
   },
   "cheat_sheet": {
    "expert_below_low": {
-    "count": 9,
+    "count": 8,
     "stocks": [
      {
       "code": "MSFT",
@@ -3920,14 +3920,6 @@
       "gap_pct": 5.9
      },
      {
-      "code": "CRM",
-      "name": "Salesforce",
-      "price": 161.1,
-      "low": 165,
-      "analysts": 53,
-      "gap_pct": 2.4
-     },
-     {
       "code": "DELL",
       "name": "戴爾",
       "price": 298.3,
@@ -3939,21 +3931,21 @@
    },
    "trust_megacaps": {
     "index": "NASDAQ 100 (^NDX)",
-    "price": 25728.5,
+    "price": 25951.6,
     "ma": [
      {
       "period": 5,
-      "ma": 26165.1,
+      "ma": 26357.7,
       "broken": true
      },
      {
       "period": 10,
-      "ma": 26584.5,
+      "ma": 26764,
       "broken": true
      },
      {
       "period": 20,
-      "ma": 26591.6,
+      "ma": 26665,
       "broken": true
      }
     ],
@@ -3976,12 +3968,12 @@
     "code": "NOW",
     "name": "ServiceNow",
     "price": 77.27,
-    "target_mean": 150.32,
+    "target_mean": 149.78,
     "high": 266,
-    "low": 72,
+    "low": 70,
     "analysts": 46,
     "rating": "strong_buy",
-    "upside_pct": 94.5
+    "upside_pct": 93.8
    },
    {
     "code": "MU",
@@ -4017,17 +4009,6 @@
     "upside_pct": 54.7
    },
    {
-    "code": "CRM",
-    "name": "Salesforce",
-    "price": 161.1,
-    "target_mean": 249.08,
-    "high": 475,
-    "low": 165,
-    "analysts": 53,
-    "rating": "buy",
-    "upside_pct": 54.6
-   },
-   {
     "code": "RIVN",
     "name": "Rivian",
     "price": 11.61,
@@ -4039,15 +4020,26 @@
     "upside_pct": 53.2
    },
    {
+    "code": "CRM",
+    "name": "Salesforce",
+    "price": 161.1,
+    "target_mean": 246.42,
+    "high": 475,
+    "low": 145,
+    "analysts": 54,
+    "rating": "buy",
+    "upside_pct": 53
+   },
+   {
     "code": "MSFT",
     "name": "微軟",
     "price": 422.28,
-    "target_mean": 636.55,
+    "target_mean": 634.7,
     "high": 870,
     "low": 440,
     "analysts": 54,
     "rating": "strong_buy",
-    "upside_pct": 50.7
+    "upside_pct": 50.3
    },
    {
     "code": "GOOGL",
@@ -4152,12 +4144,12 @@
     "code": "ADBE",
     "name": "Adobe",
     "price": 198.12,
-    "target_mean": 230.42,
+    "target_mean": 232,
     "high": 360,
     "low": 140,
-    "analysts": 33,
+    "analysts": 32,
     "rating": "hold",
-    "upside_pct": 16.3
+    "upside_pct": 17.1
    },
    {
     "code": "LLY",
@@ -4185,12 +4177,12 @@
     "code": "CRWD",
     "name": "CrowdStrike",
     "price": 231.75,
-    "target_mean": 256.24,
+    "target_mean": 256.87,
     "high": 320,
     "low": 174,
     "analysts": 48,
     "rating": "buy",
-    "upside_pct": 10.6
+    "upside_pct": 10.8
    },
    {
     "code": "COST",
@@ -4229,23 +4221,23 @@
     "code": "DIS",
     "name": "迪士尼",
     "price": 129.72,
-    "target_mean": 137.55,
+    "target_mean": 138.43,
     "high": 195,
     "low": 86,
     "analysts": 32,
     "rating": "buy",
-    "upside_pct": 6
+    "upside_pct": 6.7
    },
    {
     "code": "PANW",
     "name": "Palo Alto",
     "price": 439.64,
-    "target_mean": 421.96,
-    "high": 525,
+    "target_mean": 425.71,
+    "high": 550,
     "low": 190,
     "analysts": 52,
     "rating": "buy",
-    "upside_pct": -4
+    "upside_pct": -3.2
    }
   ]
  }
