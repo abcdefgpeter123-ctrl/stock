@@ -1,6 +1,6 @@
 {
  "_readme": "給排程／自動化讀的精簡摘要。網頁上看得到的分析在這裡都已算好，不需要跑瀏覽器。由 build_daily_summary.js 在 GitHub Actions 中產生。",
- "generated_at": "2026-12-21T23:27:51.813Z",
+ "generated_at": "2026-12-22T03:55:19.895Z",
  "source": "https://github.com/abcdefgpeter123-ctrl/stock",
  "tw": {
   "updated_at": "2026/12/21 18:42",
@@ -3708,8 +3708,8 @@
   "warnings": []
  },
  "us": {
-  "updated_at": "2026/12/21 23:27",
-  "market_summary": "今日美股 S&P500 上漲 +0.66%，收 7,349 點（+48）；那斯達克 +0.52%，道瓊 +0.45%。VIX 17.0（-0.39），恐慌情緒緩解。 題材面以電動車（+4.9%）、社群媒體（+3.0%）、雲端運算（+2.0%）表現較強；企業軟體（-1.1%）、金融消費（+0.0%）、AI半導體（+0.4%）相對落後。 個股亮點為 Rivian（+10.3%），漲幅顯著。 整體走勢偏向盤整，可逢低留意具題材支撐的個股機會。",
+  "updated_at": "2026/12/22 03:55",
+  "market_summary": "今日美股 S&P500 上漲 +0.66%，收 7,349 點（+48）；那斯達克 +0.52%，道瓊 +0.45%。VIX 17.0（-0.39），恐慌情緒緩解。 題材面以電動車（+4.9%）、社群媒體（+3.0%）、雲端運算（+2.0%）表現較強；企業軟體（-1.1%）、金融消費（+0.0%）、AI半導體（+0.5%）相對落後。 個股亮點為 Rivian（+10.3%），漲幅顯著。 整體走勢偏向盤整，可逢低留意具題材支撐的個股機會。",
   "indices": {
    "sp500": {
     "price": 7349.16,
@@ -3741,7 +3741,7 @@
       "name": "Alphabet",
       "price": 290.16,
       "low": 300,
-      "analysts": 55,
+      "analysts": 56,
       "gap_pct": 3.4
      }
     ]
@@ -3829,12 +3829,12 @@
     "code": "GOOGL",
     "name": "Alphabet",
     "price": 290.16,
-    "target_mean": 391.43,
+    "target_mean": 391.76,
     "high": 500,
     "low": 300,
-    "analysts": 55,
+    "analysts": 56,
     "rating": "strong_buy",
-    "upside_pct": 34.9
+    "upside_pct": 35
    },
    {
     "code": "DELL",
@@ -3925,6 +3925,17 @@
     "upside_pct": 18.4
    },
    {
+    "code": "LLY",
+    "name": "禮來",
+    "price": 1314.47,
+    "target_mean": 1531.43,
+    "high": 1795,
+    "low": 960,
+    "analysts": 30,
+    "rating": "buy",
+    "upside_pct": 16.5
+   },
+   {
     "code": "META",
     "name": "Meta",
     "price": 722.49,
@@ -3934,17 +3945,6 @@
     "analysts": 59,
     "rating": "strong_buy",
     "upside_pct": 16.4
-   },
-   {
-    "code": "LLY",
-    "name": "禮來",
-    "price": 1314.47,
-    "target_mean": 1528.23,
-    "high": 1795,
-    "low": 960,
-    "analysts": 30,
-    "rating": "buy",
-    "upside_pct": 16.3
    },
    {
     "code": "ADBE",
@@ -4038,23 +4038,23 @@
     "code": "CRWD",
     "name": "CrowdStrike",
     "price": 256.12,
-    "target_mean": 256.73,
+    "target_mean": 257.89,
     "high": 320,
     "low": 174,
-    "analysts": 49,
+    "analysts": 50,
     "rating": "buy",
-    "upside_pct": 0.2
+    "upside_pct": 0.7
    },
    {
     "code": "PANW",
     "name": "Palo Alto",
     "price": 493.26,
-    "target_mean": 434.15,
+    "target_mean": 436.18,
     "high": 560,
     "low": 190,
     "analysts": 54,
     "rating": "buy",
-    "upside_pct": -12
+    "upside_pct": -11.6
    }
   ]
  }
