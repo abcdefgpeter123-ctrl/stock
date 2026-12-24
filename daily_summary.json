@@ -1,6 +1,6 @@
 {
  "_readme": "給排程／自動化讀的精簡摘要。網頁上看得到的分析在這裡都已算好，不需要跑瀏覽器。由 build_daily_summary.js 在 GitHub Actions 中產生。",
- "generated_at": "2026-12-24T03:14:44.742Z",
+ "generated_at": "2026-12-24T07:51:45.760Z",
  "source": "https://github.com/abcdefgpeter123-ctrl/stock",
  "tw": {
   "updated_at": "2026/12/23 18:40",
@@ -3847,8 +3847,8 @@
   "warnings": []
  },
  "us": {
-  "updated_at": "2026/12/24 03:14",
-  "market_summary": "今日美股 S&P500 上漲 +0.82%，收 7,378 點（+60）；那斯達克 +1.14%，道瓊 +0.65%。VIX 15.7（-1.67），恐慌情緒緩解。 題材面以串流媒體（+2.3%）、AI半導體（+1.9%）、消費電子（+0.8%）表現較強；電動車（-2.6%）、企業軟體（-0.3%）、雲端運算（+0.1%）相對落後。 留意 Rivian（-5.6%） 等個股壓力。 整體走勢偏向盤整，可逢低留意具題材支撐的個股機會。",
+  "updated_at": "2026/12/24 07:51",
+  "market_summary": "今日美股 S&P500 上漲 +0.82%，收 7,378 點（+60）；那斯達克 +1.14%，道瓊 +0.65%。VIX 15.7（-1.67），恐慌情緒緩解。 題材面以AI半導體（+2.3%）、串流媒體（+2.3%）、消費電子（+1.9%）表現較強；社群媒體（-0.6%）、企業軟體（-0.4%）、電動車（+0.0%）相對落後。 監控個股漲跌幅度溫和，無明顯異常波動。 整體走勢偏向盤整，可逢低留意具題材支撐的個股機會。",
   "indices": {
    "sp500": {
     "price": 7378.44,
@@ -3943,12 +3943,12 @@
     "code": "NVDA",
     "name": "輝達",
     "price": 140.81,
-    "target_mean": 231.21,
-    "high": 350,
+    "target_mean": 233.39,
+    "high": 360,
     "low": 135,
-    "analysts": 58,
+    "analysts": 59,
     "rating": "buy",
-    "upside_pct": 64.2
+    "upside_pct": 65.7
    },
    {
     "code": "CRM",
@@ -4031,12 +4031,12 @@
     "code": "INTU",
     "name": "Intuit",
     "price": 279,
-    "target_mean": 356.21,
+    "target_mean": 355.49,
     "high": 670,
     "low": 270,
     "analysts": 32,
     "rating": "buy",
-    "upside_pct": 27.7
+    "upside_pct": 27.4
    },
    {
     "code": "AVGO",
@@ -4149,6 +4149,17 @@
     "upside_pct": 4.5
    },
    {
+    "code": "DIS",
+    "name": "迪士尼",
+    "price": 134.94,
+    "target_mean": 139.9,
+    "high": 195,
+    "low": 86,
+    "analysts": 32,
+    "rating": "buy",
+    "upside_pct": 3.7
+   },
+   {
     "code": "TSLA",
     "name": "特斯拉",
     "price": 394.02,
@@ -4158,17 +4169,6 @@
     "analysts": 43,
     "rating": "buy",
     "upside_pct": 3.4
-   },
-   {
-    "code": "DIS",
-    "name": "迪士尼",
-    "price": 134.94,
-    "target_mean": 138.43,
-    "high": 195,
-    "low": 86,
-    "analysts": 32,
-    "rating": "buy",
-    "upside_pct": 2.6
    },
    {
     "code": "AAPL",
