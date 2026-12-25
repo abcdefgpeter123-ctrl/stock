@@ -5,7 +5,7 @@
     "industry": "半導體業",
     "major_clients": "Apple、NVIDIA、AMD、Qualcomm",
     "generated": "2026/05/22",
-    "pe": 21.2,
+    "pe": 21.8,
     "eps": 97.47,
     "quarterly_eps": [
       {
@@ -133,7 +133,7 @@
     "industry": "半導體業",
     "major_clients": "Qualcomm、MediaTek、Apple",
     "generated": "2026/05/22",
-    "pe": 30.2,
+    "pe": 30.9,
     "eps": 16.42,
     "quarterly_eps": [
       {
@@ -277,7 +277,7 @@
     "industry": "半導體業",
     "major_clients": "Amazon、Google",
     "generated": "2026/05/22",
-    "pe": 46.7,
+    "pe": 45.9,
     "eps": 89.9,
     "quarterly_eps": [
       {
@@ -578,8 +578,8 @@
     "industry": "半導體業",
     "major_clients": "手機廠、IoT 裝置廠",
     "generated": "2026/05/22",
-    "pe": 6.0,
-    "eps": 16.32,
+    "pe": 6.1,
+    "eps": 16.0,
     "quarterly_eps": [
       {
         "q": "2024Q4",
@@ -1721,8 +1721,8 @@
     "industry": "金融業",
     "major_clients": "一般消費者、企業",
     "generated": "2026/05/22",
-    "pe": 11.5,
-    "eps": 10.79,
+    "pe": 11.6,
+    "eps": 10.7,
     "quarterly_eps": [
       {
         "q": "2024Q4",
@@ -1918,7 +1918,7 @@
     "industry": "半導體材料業",
     "major_clients": "台積電、三星、英特爾",
     "generated": "2026/05/22",
-    "pe": 26.4,
+    "pe": 26.8,
     "eps": 19.58,
     "quarterly_eps": [
       {
@@ -2198,7 +2198,7 @@
     "industry": "半導體業",
     "major_clients": "三星、SK海力士、美光",
     "generated": "2026/05/31",
-    "pe": 16.0,
+    "pe": 16.4,
     "eps": 11.53,
     "quarterly_eps": [
       {
@@ -2217,42 +2217,47 @@
         "date": "2025-06-30"
       },
       {
+        "q": "2025Q3",
+        "eps": 2.08,
+        "date": "2025-09-30"
+      },
+      {
         "q": "2025Q4",
-        "eps": 2.56,
+        "eps": 2.51,
         "date": "2025-12-31"
       },
       {
         "q": "2026Q1",
-        "eps": 2.53,
+        "eps": 2.49,
         "date": "2026-03-31"
       },
       {
         "q": "2026Q2",
-        "eps": 3.04,
+        "eps": 3.0,
         "date": "2026-06-30"
       },
       {
         "q": "2026Q3",
-        "eps": 3.58,
+        "eps": 3.54,
         "date": "2026-09-30"
       }
     ],
     "annual_eps": [
       {
         "y": "2022",
-        "eps": 11.92
+        "eps": 11.47
       },
       {
         "y": "2023",
-        "eps": 10.99
+        "eps": 10.64
       },
       {
         "y": "2024",
-        "eps": 9.31
+        "eps": 9.03
       },
       {
         "y": "2025",
-        "eps": 7.6
+        "eps": 7.45
       }
     ]
   },
@@ -2262,7 +2267,7 @@
     "industry": "半導體業",
     "major_clients": "台積電、聯電",
     "generated": "2026/05/31",
-    "pe": 12.2,
+    "pe": 12.3,
     "eps": 73.79,
     "quarterly_eps": [
       {
@@ -2600,7 +2605,7 @@
     "industry": "金融業",
     "major_clients": "零售與法人投資人",
     "generated": "2026/05/31",
-    "pe": 21.9,
+    "pe": 22.1,
     "eps": 2.63,
     "quarterly_eps": [
       {
@@ -2668,8 +2673,8 @@
   },
   "2308": {
     "generated": "2026/06/05",
-    "pe": 29.5,
-    "eps": 35.14,
+    "pe": 31.1,
+    "eps": 33.24,
     "quarterly_eps": [
       {
         "q": "2024Q4",
@@ -2987,7 +2992,7 @@
   },
   "6173": {
     "generated": "2026/06/05",
-    "pe": 20.2,
+    "pe": 18.5,
     "eps": 6.99,
     "quarterly_eps": [
       {
@@ -3111,7 +3116,7 @@
   },
   "2356": {
     "generated": "2026/06/05",
-    "pe": 13.1,
+    "pe": 13.2,
     "eps": 3.03,
     "quarterly_eps": [
       {
@@ -3485,7 +3490,7 @@
   },
   "2472": {
     "generated": "2026/06/05",
-    "pe": 12.6,
+    "pe": 12.7,
     "eps": 10.42,
     "quarterly_eps": [
       {
@@ -3665,7 +3670,7 @@
   },
   "6505": {
     "generated": "2026/06/05",
-    "pe": 9.7,
+    "pe": 10.1,
     "eps": 7.61,
     "quarterly_eps": [
       {
@@ -3975,7 +3980,7 @@
   },
   "1101": {
     "generated": "2026/07/30",
-    "pe": 80.9,
+    "pe": 83.6,
     "eps": 0.29,
     "quarterly_eps": [
       {
@@ -4035,7 +4040,7 @@
   },
   "2409": {
     "generated": "2026/07/30",
-    "pe": 281.2,
+    "pe": 265.0,
     "eps": 0.08,
     "quarterly_eps": [
       {
@@ -4476,7 +4481,7 @@
   },
   "3583": {
     "generated": "2026/07/30",
-    "pe": 18.7,
+    "pe": 19.0,
     "eps": 18.04,
     "quarterly_eps": [
       {
