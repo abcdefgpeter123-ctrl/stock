@@ -5,7 +5,7 @@
     "industry": "半導體業",
     "major_clients": "Apple、NVIDIA、AMD、Qualcomm",
     "generated": "2026/05/22",
-    "pe": 22.3,
+    "pe": 22.1,
     "eps": 97.47,
     "quarterly_eps": [
       {
@@ -1283,8 +1283,8 @@
     "industry": "航運業",
     "major_clients": "全球貿易商",
     "generated": "2026/05/22",
-    "pe": 7.6,
-    "eps": 8.22,
+    "pe": 7.8,
+    "eps": 8.05,
     "quarterly_eps": [
       {
         "q": "2025Q1",
@@ -2932,7 +2932,7 @@
   },
   "3374": {
     "generated": "2026/06/05",
-    "pe": 39.5,
+    "pe": 39.6,
     "eps": 6.99,
     "quarterly_eps": [
       {
@@ -4352,7 +4352,7 @@
   },
   "3481": {
     "generated": "2026/07/30",
-    "pe": 17.9,
+    "pe": 17.4,
     "eps": 1.73,
     "quarterly_eps": [
       {

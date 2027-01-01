@@ -1,9 +1,9 @@
 {
  "_readme": "給排程／自動化讀的精簡摘要。網頁上看得到的分析在這裡都已算好，不需要跑瀏覽器。由 build_daily_summary.js 在 GitHub Actions 中產生。",
- "generated_at": "2027-01-01T10:41:35.900Z",
+ "generated_at": "2027-01-01T18:19:19.854Z",
  "source": "https://github.com/abcdefgpeter123-ctrl/stock",
  "tw": {
-  "updated_at": "2027/01/01 18:41",
+  "updated_at": "2027/01/02 02:19",
   "prices_date": "2026/12/31",
   "market_summary": "今日加權指數下跌 -0.62%，收 38,835 點（-241），外資賣超 215 億，三大法人合計賣超 200 億，籌碼略顯鬆動。 題材面以網通（+6.2%）、矽晶圓（+5.8%）、航空（+3.6%）表現較強；記憶體（-3.7%）、面板（-2.1%）、傳產（-1.6%）相對落後。 個股亮點為 環球晶(6488) +5.8%、智邦(2345) +10.0%，漲幅顯著。 整體走勢偏向盤堅，可逢低留意具題材支撐的個股機會。",
   "weekly_summary": "本週加權指數小幅波動，週收 38,835 點（-0.62%），方向不明朗。 題材面以網通（平均+25.4%）、液冷散熱（平均+15.4%）、ABF載板（平均+13.5%）表現最佳。外資本週賣超 215 億。 本週個股亮點為智邦(2345)（+25.4%）、健策(3653)（+21.9%）、川湖(2059)（+18.8%）、群聯(8299)（+18.3%）、欣興(3037)（+17.9%）；跌幅較深者有祥碩(5269)（-13.9%）、威剛(3260)（-13.5%）、義隆(2458)（-11.2%）、信驊(5274)（-6.6%）、世芯-KY(3661)（-5.6%）。",
@@ -39,14 +39,9 @@
    "balance_prev": 8533190,
    "change_lots": 13624,
    "change_pct": 0.16,
-   "date": "2027/01/01",
+   "date": "2027/01/02",
    "ratio": null,
    "history": [
-    {
-     "date": "2026/11/20",
-     "balance": 8947619,
-     "ratio": 25.5
-    },
     {
      "date": "2026/11/23",
      "balance": 8530233,
@@ -191,6 +186,11 @@
      "date": "2027/01/01",
      "balance": 8546814,
      "ratio": null
+    },
+    {
+     "date": "2027/01/02",
+     "balance": 8546814,
+     "ratio": null
     }
    ],
    "ratios": [
@@ -282,7 +282,7 @@
    "6488": {
     "name": "環球晶",
     "changeP": 5.78,
-    "reason": "今日大漲 +5.8%，近30日已漲11% / 外資近5日賣超 131.8 億"
+    "reason": "今日大漲 +5.8%，近30日已漲11% / 外資近5日賣超 459.3 億"
    }
   },
   "cheat_sheet": {
@@ -1834,9 +1834,9 @@
     "above_ma20": true,
     "above_ma60": false,
     "inst": {
-     "foreign": -1058.6,
-     "trust": 1125.2,
-     "dealer": 31.1
+     "foreign": -1579.7,
+     "trust": 1729.2,
+     "dealer": 34.9
     },
     "foreign_holding_pct": null
    },
@@ -2029,9 +2029,9 @@
     "above_ma20": false,
     "above_ma60": false,
     "inst": {
-     "foreign": 56.8,
-     "trust": -20.8,
-     "dealer": 2.5
+     "foreign": -0.2,
+     "trust": 9.8,
+     "dealer": 1.1
     },
     "foreign_holding_pct": null
    },
@@ -2070,9 +2070,9 @@
     "above_ma20": false,
     "above_ma60": false,
     "inst": {
-     "foreign": 69.3,
+     "foreign": -37.1,
      "trust": -0.8,
-     "dealer": -40.3
+     "dealer": -7.2
     },
     "foreign_holding_pct": null
    },
@@ -2133,9 +2133,9 @@
     "above_ma20": true,
     "above_ma60": false,
     "inst": {
-     "foreign": -131.8,
-     "trust": 436.4,
-     "dealer": -29.6
+     "foreign": -459.3,
+     "trust": 769.2,
+     "dealer": -7
     },
     "foreign_holding_pct": null
    },
@@ -2152,9 +2152,9 @@
     "above_ma20": true,
     "above_ma60": false,
     "inst": {
-     "foreign": -314,
+     "foreign": -614.8,
      "trust": 0,
-     "dealer": -106.2
+     "dealer": -164.5
     },
     "foreign_holding_pct": null
    },
@@ -2171,9 +2171,9 @@
     "above_ma20": true,
     "above_ma60": true,
     "inst": {
-     "foreign": -307.1,
-     "trust": 259,
-     "dealer": 15.2
+     "foreign": 112.7,
+     "trust": 236.8,
+     "dealer": 75
     },
     "foreign_holding_pct": null
    },
@@ -2212,9 +2212,9 @@
     "above_ma20": false,
     "above_ma60": false,
     "inst": {
-     "foreign": 43.2,
-     "trust": -186.2,
-     "dealer": 8.5
+     "foreign": 118.5,
+     "trust": -179.4,
+     "dealer": 6.7
     },
     "foreign_holding_pct": null
    },
