@@ -1365,7 +1365,7 @@
     "industry": "航空業",
     "major_clients": "旅客、電商平台",
     "generated": "2026/05/22",
-    "pe": 9.4,
+    "pe": 10.0,
     "eps": 4.88,
     "quarterly_eps": [
       {
@@ -4100,8 +4100,8 @@
   },
   "2880": {
     "generated": "2026/07/30",
-    "pe": 15.3,
-    "eps": 2.31,
+    "pe": 15.1,
+    "eps": 2.35,
     "quarterly_eps": [
       {
         "q": "2024Q4",
