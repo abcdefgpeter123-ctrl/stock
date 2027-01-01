@@ -133,7 +133,7 @@
     "industry": "半導體業",
     "major_clients": "Qualcomm、MediaTek、Apple",
     "generated": "2026/05/22",
-    "pe": 31.3,
+    "pe": 31.1,
     "eps": 16.42,
     "quarterly_eps": [
       {
@@ -277,7 +277,7 @@
     "industry": "半導體業",
     "major_clients": "Amazon、Google",
     "generated": "2026/05/22",
-    "pe": 43.6,
+    "pe": 44.1,
     "eps": 89.9,
     "quarterly_eps": [
       {
@@ -1033,8 +1033,8 @@
     "industry": "半導體業",
     "major_clients": "Samsung、LG、BOE",
     "generated": "2026/05/22",
-    "pe": 13.7,
-    "eps": 32.12,
+    "pe": 13.6,
+    "eps": 32.6,
     "quarterly_eps": [
       {
         "q": "2024Q4",
@@ -1790,7 +1790,7 @@
     "industry": "金融業",
     "major_clients": "一般消費者、企業",
     "generated": "2026/05/22",
-    "pe": 10.7,
+    "pe": 10.6,
     "eps": 8.89,
     "quarterly_eps": [
       {
@@ -1854,8 +1854,8 @@
     "industry": "電信業",
     "major_clients": "一般消費者、企業用戶",
     "generated": "2026/05/22",
-    "pe": 31.6,
-    "eps": 5.53,
+    "pe": 32.2,
+    "eps": 5.42,
     "quarterly_eps": [
       {
         "q": "2025Q1",
@@ -2061,7 +2061,7 @@
     "industry": "半導體業",
     "major_clients": "三星、小米、OPPO、vivo",
     "generated": "2026/05/31",
-    "pe": 59.8,
+    "pe": 60.1,
     "eps": 62.2,
     "quarterly_eps": [
       {
@@ -2605,7 +2605,7 @@
     "industry": "金融業",
     "major_clients": "零售與法人投資人",
     "generated": "2026/05/31",
-    "pe": 22.6,
+    "pe": 22.1,
     "eps": 2.63,
     "quarterly_eps": [
       {
@@ -3300,8 +3300,8 @@
   },
   "3026": {
     "generated": "2026/06/05",
-    "pe": 24.1,
-    "eps": 12.84,
+    "pe": 24.5,
+    "eps": 12.64,
     "quarterly_eps": [
       {
         "q": "2024Q4",
@@ -3315,7 +3315,7 @@
       },
       {
         "q": "2025Q2",
-        "eps": 1.39,
+        "eps": 1.37,
         "date": "2025-06-30"
       },
       {
@@ -3430,7 +3430,7 @@
   },
   "2382": {
     "generated": "2026/06/05",
-    "pe": 13.4,
+    "pe": 12.9,
     "eps": 22.06,
     "quarterly_eps": [
       {
@@ -3550,7 +3550,7 @@
   },
   "2324": {
     "generated": "2026/06/05",
-    "pe": 12.7,
+    "pe": 12.6,
     "eps": 2.08,
     "quarterly_eps": [
       {
@@ -3800,8 +3800,8 @@
   },
   "2303": {
     "generated": "2026/06/05",
-    "pe": 11.9,
-    "eps": 6.96,
+    "pe": 12.4,
+    "eps": 6.7,
     "quarterly_eps": [
       {
         "q": "2025Q1",
@@ -3920,7 +3920,7 @@
   },
   "3231": {
     "generated": "2026/06/05",
-    "pe": 10.2,
+    "pe": 10.3,
     "eps": 14.6,
     "quarterly_eps": [
       {
@@ -4100,8 +4100,8 @@
   },
   "2880": {
     "generated": "2026/07/30",
-    "pe": 15.1,
-    "eps": 2.35,
+    "pe": 15.3,
+    "eps": 2.31,
     "quarterly_eps": [
       {
         "q": "2024Q4",
@@ -4288,7 +4288,7 @@
   },
   "2887": {
     "generated": "2026/07/30",
-    "pe": 10.3,
+    "pe": 10.0,
     "eps": 3.07,
     "quarterly_eps": [
       {
@@ -4481,7 +4481,7 @@
   },
   "3583": {
     "generated": "2026/07/30",
-    "pe": 19.7,
+    "pe": 20.1,
     "eps": 18.04,
     "quarterly_eps": [
       {
@@ -4541,8 +4541,8 @@
   },
   "4904": {
     "generated": "2026/07/30",
-    "pe": 24.8,
-    "eps": 4.15,
+    "pe": 24.7,
+    "eps": 4.17,
     "quarterly_eps": [
       {
         "q": "2025Q1",
@@ -4601,7 +4601,7 @@
   },
   "4906": {
     "generated": "2026/07/30",
-    "pe": 750.0,
+    "pe": 769.0,
     "eps": 0.05,
     "quarterly_eps": [
       {
@@ -4665,7 +4665,7 @@
   },
   "6182": {
     "generated": "2026/07/30",
-    "pe": 194.1,
+    "pe": 196.6,
     "eps": 0.32,
     "quarterly_eps": [
       {
